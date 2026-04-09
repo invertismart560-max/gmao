@@ -1,0 +1,33 @@
+============================================================
+PROCESADOR DE ORDENES DBF
+============================================================
+
+
+Procesando: ordenes.dbf
+Periodo: 04/2026
+Leyendo archivo: ordenes.dbf
+3018 registros leidos
+Filtrando para: 04/2026
+25 ordenes encontradas
+JSON guardado: ordenes\ordenes_2026_04.json
+
+============================================================
+RESUMEN DEL MES
+============================================================
+Total ordenes:     25
+Pendientes:        25
+Completadas:       0
+Eficiencia:        0.0 %
+============================================================
+
+ORDENES URGENTES: 10
+   OT #3125 - Comedor: TANQUILLA EXTERNA DEL COMEDOR REVOSADA...
+   OT #3129 - Comedor: CONGELADOR FRIGIDAIRE DAÑADO...
+   OT #3135 - Comedor: VENTILADOR DE LA COCINA DAÑADO...
+
+AREAS CRITICAS:
+   Destilacion Columnas: 7 ordenes
+   Administracion: 5 ordenes
+   Fermentacion: 4 ordenes
+
+Archivo guardado: ordenes\ordenes_2026_04.json

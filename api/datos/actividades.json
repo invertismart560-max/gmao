@@ -1,0 +1,882 @@
+[
+    {
+        "id": 1774543447616,
+        "fecha": "2026-03-25",
+        "equipoId": 205,
+        "equipoNombre": "P-0201 - Bomba de Achique Fosa de la Romana (Monobloc)",
+        "actividad": "Se achica fosa de agua residual y queda en servicio",
+        "timestamp": "2026-03-26T16:44:07.616Z"
+    },
+    {
+        "id": 1774550009298,
+        "fecha": "2026-03-23",
+        "equipoId": 143,
+        "equipoNombre": "CP-6701 - Compresor Hidroneumatico de Oficinas",
+        "actividad": "Se realizó cambio de Válvula 3\/4 a la tubería de riego en el Hidroneumático",
+        "timestamp": "2026-03-26T18:33:29.298Z"
+    },
+    {
+        "id": 1774550406821,
+        "fecha": "2026-03-23",
+        "equipoId": 170,
+        "equipoNombre": "P-1203 - Bomba de Soda Caustica B",
+        "actividad": "Se le realizó mantenimiento, cambio de sello y de rodamientos",
+        "timestamp": "2026-03-26T18:40:06.821Z"
+    },
+    {
+        "id": 1774550557055,
+        "fecha": "2026-03-23",
+        "equipoId": 62,
+        "equipoNombre": "F12-1 - Cuba Fermentativa F12-1",
+        "actividad": "Se realizó lubricación de Coupling",
+        "timestamp": "2026-03-26T18:42:37.055Z"
+    },
+    {
+        "id": 1774550569839,
+        "fecha": "2026-03-23",
+        "equipoId": 63,
+        "equipoNombre": "F12-2 - Cuba Fermentativa F12-2",
+        "actividad": "Se realizó lubricación de Coupling",
+        "timestamp": "2026-03-26T18:42:49.839Z"
+    },
+    {
+        "id": 1774550580671,
+        "fecha": "2026-03-23",
+        "equipoId": 64,
+        "equipoNombre": "F12-3 - Cuba Fermentativa F12-3",
+        "actividad": "Se realizó lubricación de Coupling",
+        "timestamp": "2026-03-26T18:43:00.671Z"
+    },
+    {
+        "id": 1774550593343,
+        "fecha": "2026-03-23",
+        "equipoId": 65,
+        "equipoNombre": "F12-4 - Cuba Fermentativa F12-4",
+        "actividad": "Se realizó lubricación de Coupling",
+        "timestamp": "2026-03-26T18:43:13.343Z"
+    },
+    {
+        "id": 1774550607309,
+        "fecha": "2026-03-23",
+        "equipoId": 66,
+        "equipoNombre": "F12-5 - Cuba Fermentativa F12-5",
+        "actividad": "Se realizó lubricación de Coupling",
+        "timestamp": "2026-03-26T18:43:27.309Z"
+    },
+    {
+        "id": 1774550618333,
+        "fecha": "2026-03-23",
+        "equipoId": 67,
+        "equipoNombre": "F12-6 - Cuba Fermentativa F12-6",
+        "actividad": "Se realizó lubricación de Coupling",
+        "timestamp": "2026-03-26T18:43:38.333Z"
+    },
+    {
+        "id": 1774550629997,
+        "fecha": "2026-03-23",
+        "equipoId": 69,
+        "equipoNombre": "F12-9 - Cuba Fermentativa F12-9",
+        "actividad": "Se realizó lubricación de Coupling",
+        "timestamp": "2026-03-26T18:43:49.997Z"
+    },
+    {
+        "id": 1774550841175,
+        "fecha": "2026-03-23",
+        "equipoId": 7,
+        "equipoNombre": "P-1005 - Bomba de Fosa de Melaza Cruda F10",
+        "actividad": "Se realizó lubricación de Coupling",
+        "timestamp": "2026-03-26T18:47:21.175Z"
+    },
+    {
+        "id": 1774550884310,
+        "fecha": "2026-03-23",
+        "equipoId": 198,
+        "equipoNombre": "P-0806A - Bomba Vinaza del Reactor a Tanquilla A",
+        "actividad": "Se realizó lubricación de Coupling",
+        "timestamp": "2026-03-26T18:48:04.310Z"
+    },
+    {
+        "id": 1774550892694,
+        "fecha": "2026-03-23",
+        "equipoId": 200,
+        "equipoNombre": "P-0806B - Bomba Vinaza del Reactor a Tanquilla B",
+        "actividad": "Se realizó lubricación de Coupling",
+        "timestamp": "2026-03-26T18:48:12.694Z"
+    },
+    {
+        "id": 1774550959796,
+        "fecha": "2026-03-23",
+        "equipoId": 140,
+        "equipoNombre": "P-6608 - Bomba Hidroneumatico D",
+        "actividad": "Se realizó lubricación de Coupling",
+        "timestamp": "2026-03-26T18:49:19.796Z"
+    },
+    {
+        "id": 1774551152173,
+        "fecha": "2026-03-23",
+        "equipoId": 100,
+        "equipoNombre": "CP-6003 - Compresor Nash",
+        "actividad": "Se realizó lubricación de Coupling y Rodamientos",
+        "timestamp": "2026-03-26T18:52:32.173Z"
+    },
+    {
+        "id": 1774551182237,
+        "fecha": "2026-03-23",
+        "equipoId": 107,
+        "equipoNombre": "P-6102A - Bomba A de Agua Suave al Desaireador",
+        "actividad": "Se realizó lubricación de Coupling",
+        "timestamp": "2026-03-26T18:53:02.237Z"
+    },
+    {
+        "id": 1774551193141,
+        "fecha": "2026-03-23",
+        "equipoId": 109,
+        "equipoNombre": "P-6102B - Bomba B de Agua Suave al Desaireador",
+        "actividad": "Se realizó lubricación de Coupling",
+        "timestamp": "2026-03-26T18:53:13.141Z"
+    },
+    {
+        "id": 1774551231867,
+        "fecha": "2026-03-23",
+        "equipoId": 103,
+        "equipoNombre": "P-6101A - Bomba de Agua Suave A",
+        "actividad": "Se realizó lubricación de Coupling",
+        "timestamp": "2026-03-26T18:53:51.867Z"
+    },
+    {
+        "id": 1774551257915,
+        "fecha": "2026-03-23",
+        "equipoId": 79,
+        "equipoNombre": "P-4007B - Bomba de Cuba Volante B",
+        "actividad": "Se realizó lubricación de Coupling",
+        "timestamp": "2026-03-26T18:54:17.915Z"
+    },
+    {
+        "id": 1774551282298,
+        "fecha": "2026-03-23",
+        "equipoId": 87,
+        "equipoNombre": "P-4027B - Bomba Flemaza B",
+        "actividad": "Se realizó lubricación de Coupling",
+        "timestamp": "2026-03-26T18:54:42.298Z"
+    },
+    {
+        "id": 1774551307514,
+        "fecha": "2026-03-23",
+        "equipoId": 89,
+        "equipoNombre": "P-4025A - Bomba de Tanquilla de Vinaza A",
+        "actividad": "Se realizó lubricación de Coupling",
+        "timestamp": "2026-03-26T18:55:07.514Z"
+    },
+    {
+        "id": 1774551596658,
+        "fecha": "2026-03-23",
+        "equipoId": 150,
+        "equipoNombre": "P-8002 - Bomba Tanque R1",
+        "actividad": "Se realizó lubricación de Coupling",
+        "timestamp": "2026-03-26T18:59:56.658Z"
+    },
+    {
+        "id": 1774551645928,
+        "fecha": "2026-03-23",
+        "equipoId": 111,
+        "equipoNombre": "T-6103 - Motor Sin Fin de Sal",
+        "actividad": "Se realizó lubricación de Coupling y chumacera",
+        "timestamp": "2026-03-26T19:00:45.928Z"
+    },
+    {
+        "id": 1774551797261,
+        "fecha": "2026-03-23",
+        "equipoId": 96,
+        "equipoNombre": "P-6005A - Bomba de Alimentación de Caldera A",
+        "actividad": "Se realizó lubricación de Coupling",
+        "timestamp": "2026-03-26T19:03:17.261Z"
+    },
+    {
+        "id": 1774552727441,
+        "fecha": "2026-03-23",
+        "equipoId": 81,
+        "equipoNombre": "P-4008A - Bomba de Tanque D17C, D18 y D17G A",
+        "actividad": "Se realizó lubricación de Coupling",
+        "timestamp": "2026-03-26T19:18:47.441Z"
+    },
+    {
+        "id": 1774552750432,
+        "fecha": "2026-03-23",
+        "equipoId": 56,
+        "equipoNombre": "P-3010 - Bomba de Nutrientes",
+        "actividad": "Se realizó lubricación de Coupling",
+        "timestamp": "2026-03-26T19:19:10.432Z"
+    },
+    {
+        "id": 1774552904886,
+        "fecha": "2026-03-23",
+        "equipoId": 30,
+        "equipoNombre": "P-2003A - Bomba de Melaza Diluida A F-9",
+        "actividad": "Se realizó lubricación de Coupling",
+        "timestamp": "2026-03-26T19:21:44.886Z"
+    },
+    {
+        "id": 1774553372173,
+        "fecha": "2026-03-24",
+        "equipoId": 241,
+        "equipoNombre": "G-6402 - Grupo Electrogeno SDMO 1500kVA",
+        "actividad": "Se agrega aceite",
+        "timestamp": "2026-03-26T19:29:32.173Z"
+    },
+    {
+        "id": 1774553437380,
+        "fecha": "2026-03-24",
+        "equipoId": 67,
+        "equipoNombre": "F12-6 - Cuba Fermentativa F12-6",
+        "actividad": "Se realizó limpieza lámpara antiexplosiva en la parte interna de la cuba",
+        "timestamp": "2026-03-26T19:30:37.380Z"
+    },
+    {
+        "id": 1774612490251,
+        "fecha": "2026-03-24",
+        "equipoId": 166,
+        "equipoNombre": "P-1201 - Bomba de Ácido Sulfúrico",
+        "actividad": "Se corrigió fuga de ácido en caracol de la Bomba del Tanque de ácido Sulfúrico",
+        "timestamp": "2026-03-27T11:54:50.251Z"
+    },
+    {
+        "id": 1774612576410,
+        "fecha": "2026-03-24",
+        "equipoId": 59,
+        "equipoNombre": "F-14 - Tanque Pre-Semillero",
+        "actividad": "Modificación de Tornillo para la tapa del tanque",
+        "timestamp": "2026-03-27T11:56:16.410Z"
+    },
+    {
+        "id": 1774612705106,
+        "fecha": "2026-03-24",
+        "equipoId": 228,
+        "equipoNombre": "F27-A - Caldera de Vapor",
+        "actividad": "Instalación de Control IP para automatizar el Ventilador del Domo de la Caldera",
+        "timestamp": "2026-03-27T11:58:25.106Z"
+    },
+    {
+        "id": 1774612847481,
+        "fecha": "2026-03-24",
+        "equipoId": 40,
+        "equipoNombre": "P-3001 - Bomba de Cuba F12-1",
+        "actividad": "Se le realizó ajuste de empaque",
+        "timestamp": "2026-03-27T12:00:47.481Z"
+    },
+    {
+        "id": 1774612861321,
+        "fecha": "2026-03-24",
+        "equipoId": 46,
+        "equipoNombre": "P-3004 - Bomba de Cuba F12-4",
+        "actividad": "Se le realizó ajuste de empaque",
+        "timestamp": "2026-03-27T12:01:01.321Z"
+    },
+    {
+        "id": 1774613010456,
+        "fecha": "2026-03-24",
+        "equipoId": 102,
+        "equipoNombre": "CP-6004 - Compresor Davey",
+        "actividad": "Se le dio ajuste de tornillería de los cables de potencia del Breaker principal",
+        "timestamp": "2026-03-27T12:03:30.456Z"
+    },
+    {
+        "id": 1774613184830,
+        "fecha": "2026-03-24",
+        "equipoId": 7,
+        "equipoNombre": "P-1005 - Bomba de Fosa de Melaza Cruda F10",
+        "actividad": "Se realizó el cebado de la bomba de melaza",
+        "timestamp": "2026-03-27T12:06:24.830Z"
+    },
+    {
+        "id": 1774613369445,
+        "fecha": "2026-03-24",
+        "equipoId": 7,
+        "equipoNombre": "P-1005 - Bomba de Fosa de Melaza Cruda F10",
+        "actividad": "Se dispara relé térmico por Sobre carga del sistema",
+        "timestamp": "2026-03-27T12:09:29.445Z"
+    },
+    {
+        "id": 1774613474422,
+        "fecha": "2026-03-24",
+        "equipoId": 102,
+        "equipoNombre": "CP-6004 - Compresor Davey",
+        "actividad": "Se ajustan los tornillos de Breaker de 400 AMP",
+        "timestamp": "2026-03-27T12:11:14.422Z"
+    },
+    {
+        "id": 1774613967834,
+        "fecha": "2026-03-25",
+        "equipoId": 118,
+        "equipoNombre": "F2 - Filtro 2",
+        "actividad": "Se corrige fuga en tornillo del filtro",
+        "timestamp": "2026-03-27T12:19:27.834Z"
+    },
+    {
+        "id": 1774614050601,
+        "fecha": "2026-03-25",
+        "equipoId": 64,
+        "equipoNombre": "F12-3 - Cuba Fermentativa F12-3",
+        "actividad": "Se realizó cambio de Tubería de drenaje de vapor",
+        "timestamp": "2026-03-27T12:20:50.601Z"
+    },
+    {
+        "id": 1774614121233,
+        "fecha": "2026-03-25",
+        "equipoId": 100,
+        "equipoNombre": "CP-6003 - Compresor Nash",
+        "actividad": "Se realizó cambio de trampa de condensado del Compresor",
+        "timestamp": "2026-03-27T12:22:01.233Z"
+    },
+    {
+        "id": 1774614151417,
+        "fecha": "2026-03-25",
+        "equipoId": 63,
+        "equipoNombre": "F12-2 - Cuba Fermentativa F12-2",
+        "actividad": "Se realizó cambio de tubería de drenaje de vapor",
+        "timestamp": "2026-03-27T12:22:31.417Z"
+    },
+    {
+        "id": 1774614165680,
+        "fecha": "2026-03-25",
+        "equipoId": 62,
+        "equipoNombre": "F12-1 - Cuba Fermentativa F12-1",
+        "actividad": "Se realizó cambio de tubería de drenaje de vapor",
+        "timestamp": "2026-03-27T12:22:45.680Z"
+    },
+    {
+        "id": 1774614257464,
+        "fecha": "2026-03-25",
+        "equipoId": 67,
+        "equipoNombre": "F12-6 - Cuba Fermentativa F12-6",
+        "actividad": "Se modifica drenaje de vapor",
+        "timestamp": "2026-03-27T12:24:17.464Z"
+    },
+    {
+        "id": 1774614337519,
+        "fecha": "2026-03-25",
+        "equipoId": 125,
+        "equipoNombre": "P-6224A - Bomba de Agua de Enfriamiento A",
+        "actividad": "Se realizo colocación de recolector de agua",
+        "timestamp": "2026-03-27T12:25:37.519Z"
+    },
+    {
+        "id": 1774614441158,
+        "fecha": "2026-03-25",
+        "equipoId": 192,
+        "equipoNombre": "P-0804 - Bomba de Achique Fosa de Efluentes",
+        "actividad": "Se coloca selector a la bomba para facilitar el encendido y apagado para el operador",
+        "timestamp": "2026-03-27T12:27:21.158Z"
+    },
+    {
+        "id": 1774614469470,
+        "fecha": "2026-03-25",
+        "equipoId": 67,
+        "equipoNombre": "F12-6 - Cuba Fermentativa F12-6",
+        "actividad": "Se soluciona fuga de mosto en la parte alta de la Cuba",
+        "timestamp": "2026-03-27T12:27:49.470Z"
+    },
+    {
+        "id": 1774614580069,
+        "fecha": "2026-03-26",
+        "equipoId": 122,
+        "equipoNombre": "FF-6202 - Ventilador 2 de Torre de Enfriamiento Grande",
+        "actividad": "Reparación del protector de la guarda",
+        "timestamp": "2026-03-27T12:29:40.069Z"
+    },
+    {
+        "id": 1774614645253,
+        "fecha": "2026-03-26",
+        "equipoId": 66,
+        "equipoNombre": "F12-5 - Cuba Fermentativa F12-5",
+        "actividad": "Se soluciona fuga en la entrada de recirculación de la Cuba",
+        "timestamp": "2026-03-27T12:30:45.253Z"
+    },
+    {
+        "id": 1774872495441,
+        "fecha": "2026-03-26",
+        "equipoId": 172,
+        "equipoNombre": "A-2A - Tanque de Ácido Sulfúrico A",
+        "actividad": "Se realizó adecuación de la manguera para descarga de ácido sulfúrico",
+        "timestamp": "2026-03-30T12:08:15.441Z"
+    },
+    {
+        "id": 1774872699150,
+        "fecha": "2026-03-26",
+        "equipoId": 142,
+        "equipoNombre": "CP-6702 - Compresor Hidroneumatico de Planta",
+        "actividad": "Se soluciona fuga de agua en la tubería que alimenta las oficinas SSST y Servicio Médico. La tubería se encuentra en malas condiciones",
+        "timestamp": "2026-03-30T12:11:39.150Z"
+    },
+    {
+        "id": 1774872971091,
+        "fecha": "2026-03-28",
+        "equipoId": 241,
+        "equipoNombre": "G-6402 - Grupo Electrogeno SDMO 1500kVA",
+        "actividad": "Se realizó cambio de aceite y filtro, mecánicos externos realizan limpieza de filtros atrapa aceite",
+        "timestamp": "2026-03-30T12:16:11.091Z"
+    },
+    {
+        "id": 1774873188256,
+        "fecha": "2026-03-28",
+        "equipoId": 62,
+        "equipoNombre": "F12-1 - Cuba Fermentativa F12-1",
+        "actividad": "Se consigue fuga de mosto en la parte baja de la cuba que amerita soldadura, Producción realizó trasiego para la Cuba F12-4",
+        "timestamp": "2026-03-30T12:19:48.256Z"
+    },
+    {
+        "id": 1774873759505,
+        "fecha": "2026-03-29",
+        "equipoId": 102,
+        "equipoNombre": "CP-6004 - Compresor Davey",
+        "actividad": "Se le agregaron 3 litros de aceite Wolf Ario ISO 100, queda marcando buen nivel en el visor",
+        "timestamp": "2026-03-30T12:29:19.505Z"
+    },
+    {
+        "id": 1774874128820,
+        "fecha": "2026-03-29",
+        "equipoId": 186,
+        "equipoNombre": "P-0802 - Bomba de Transferencia de Efluentes a Laguna",
+        "actividad": "Chequeo de nivel de líquido en fosa de efluentes, este está realizando falso contacto dentro de sus térmicos por corrosión. Se ajusta para su funcionamiento, pero hay que evaluarlo periódicamente mientras se realiza el reemplazo de la misma",
+        "timestamp": "2026-03-30T12:35:28.820Z"
+    },
+    {
+        "id": 1774957569803,
+        "fecha": "2026-03-30",
+        "equipoId": 62,
+        "equipoNombre": "F12-1 - Cuba Fermentativa F12-1",
+        "actividad": "Se corrigió fuga en el piso de la cuba con láminas y soldadura",
+        "timestamp": "2026-03-31T11:46:09.803Z"
+    },
+    {
+        "id": 1774957658610,
+        "fecha": "2026-03-30",
+        "equipoId": 62,
+        "equipoNombre": "F12-1 - Cuba Fermentativa F12-1",
+        "actividad": "Se colocó cordón en la boca de visita de la cuba",
+        "timestamp": "2026-03-31T11:47:38.610Z"
+    },
+    {
+        "id": 1774957726897,
+        "fecha": "2026-03-30",
+        "equipoId": 65,
+        "equipoNombre": "F12-4 - Cuba Fermentativa F12-4",
+        "actividad": "Se corrige fuga en la cuba",
+        "timestamp": "2026-03-31T11:48:46.897Z"
+    },
+    {
+        "id": 1774965512872,
+        "fecha": "2026-03-31",
+        "equipoId": 127,
+        "equipoNombre": "P-6224B - Bomba de Agua de Enfriamiento B",
+        "actividad": "Se realizó ajuste de empaque",
+        "timestamp": "2026-03-31T13:58:32.872Z"
+    },
+    {
+        "id": 1774989799510,
+        "fecha": "2026-03-31",
+        "equipoId": 107,
+        "equipoNombre": "P-6102A - Bomba A de Agua Suave al Desaireador",
+        "actividad": "Se destapa y realiza limpieza de drenaje",
+        "timestamp": "2026-03-31T20:43:19.510Z"
+    },
+    {
+        "id": 1774989808597,
+        "fecha": "2026-03-31",
+        "equipoId": 109,
+        "equipoNombre": "P-6102B - Bomba B de Agua Suave al Desaireador",
+        "actividad": "Se destapa y realiza limpieza de drenaje",
+        "timestamp": "2026-03-31T20:43:28.597Z"
+    },
+    {
+        "id": 1774989867692,
+        "fecha": "2026-03-31",
+        "equipoId": 125,
+        "equipoNombre": "P-6224A - Bomba de Agua de Enfriamiento A",
+        "actividad": "Se realiza lubricación de Coupling y chequeo de la bomba",
+        "timestamp": "2026-03-31T20:44:27.692Z"
+    },
+    {
+        "id": 1774989879004,
+        "fecha": "2026-03-31",
+        "equipoId": 127,
+        "equipoNombre": "P-6224B - Bomba de Agua de Enfriamiento B",
+        "actividad": "Se realiza lubricación de Coupling y chequeo de la bomba",
+        "timestamp": "2026-03-31T20:44:39.004Z"
+    },
+    {
+        "id": 1774989891156,
+        "fecha": "2026-03-31",
+        "equipoId": 129,
+        "equipoNombre": "P-6224C - Bomba de Agua de Enfriamiento C",
+        "actividad": "Se realiza lubricación de Coupling y chequeo de la bomba",
+        "timestamp": "2026-03-31T20:44:51.156Z"
+    },
+    {
+        "id": 1774989899892,
+        "fecha": "2026-03-31",
+        "equipoId": 131,
+        "equipoNombre": "P-6224D - Bomba de Agua de Enfriamiento D",
+        "actividad": "Se realiza lubricación de Coupling y chequeo de la bomba",
+        "timestamp": "2026-03-31T20:44:59.892Z"
+    },
+    {
+        "id": 1774989980571,
+        "fecha": "2026-03-31",
+        "equipoId": 102,
+        "equipoNombre": "CP-6004 - Compresor Davey",
+        "actividad": "Se realizó cambio de Breaker del Compresor",
+        "timestamp": "2026-03-31T20:46:20.571Z"
+    },
+    {
+        "id": 1774989999819,
+        "fecha": "2026-03-31",
+        "equipoId": 89,
+        "equipoNombre": "P-4025A - Bomba de Tanquilla de Vinaza A",
+        "actividad": "Se realiza lubricación de Coupling y chequeo de la bomba",
+        "timestamp": "2026-03-31T20:46:39.819Z"
+    },
+    {
+        "id": 1774990009299,
+        "fecha": "2026-03-31",
+        "equipoId": 91,
+        "equipoNombre": "P-4025B - Bomba de Tanquilla de Vinaza B",
+        "actividad": "Se realiza lubricación de Coupling y chequeo de la bomba",
+        "timestamp": "2026-03-31T20:46:49.299Z"
+    },
+    {
+        "id": 1774990026027,
+        "fecha": "2026-03-31",
+        "equipoId": 140,
+        "equipoNombre": "P-6608 - Bomba Hidroneumatico D",
+        "actividad": "Se realiza lubricación de Coupling y chequeo de la bomba",
+        "timestamp": "2026-03-31T20:47:06.027Z"
+    },
+    {
+        "id": 1775484714795,
+        "fecha": "2026-03-31",
+        "equipoId": 186,
+        "equipoNombre": "P-0802 - Bomba de Transferencia de Efluentes a Laguna",
+        "actividad": "Lubricación de Coupling y Omega",
+        "timestamp": "2026-04-06T14:11:54.795Z"
+    },
+    {
+        "id": 1775484741106,
+        "fecha": "2026-03-31",
+        "equipoId": 233,
+        "equipoNombre": "CR - Columna de Ron",
+        "actividad": "Se soluciona fuga en la Columna",
+        "timestamp": "2026-04-06T14:12:21.106Z"
+    },
+    {
+        "id": 1775484889883,
+        "fecha": "2026-04-01",
+        "equipoId": 188,
+        "equipoNombre": "P-0803A - Bomba A Laguna Facultativa",
+        "actividad": "Se realizó ajuste de empaque",
+        "timestamp": "2026-04-06T14:14:49.883Z"
+    },
+    {
+        "id": 1775484911115,
+        "fecha": "2026-04-01",
+        "equipoId": 190,
+        "equipoNombre": "P-0803B - Bomba B Laguna Facultativa",
+        "actividad": "Se realizó ajuste de empaque",
+        "timestamp": "2026-04-06T14:15:11.115Z"
+    },
+    {
+        "id": 1775484995061,
+        "fecha": "2026-04-01",
+        "equipoId": 62,
+        "equipoNombre": "F12-1 - Cuba Fermentativa F12-1",
+        "actividad": "Se soluciona fuga temporalmente con estaca en la tubería de descarga",
+        "timestamp": "2026-04-06T14:16:35.061Z"
+    },
+    {
+        "id": 1775485470598,
+        "fecha": "2026-04-03",
+        "equipoId": 291,
+        "equipoNombre": "EG-07 - Equipo General AREA de Planta de tratamientos Efluentes Domesticos",
+        "actividad": "Se ajusta interruptor de Palanca",
+        "timestamp": "2026-04-06T14:24:30.598Z"
+    },
+    {
+        "id": 1775485615854,
+        "fecha": "2026-04-04",
+        "equipoId": 237,
+        "equipoNombre": "F12-7 - Cuba Volante F12-7",
+        "actividad": "Se realiza limpieza interna de la Cuba Volante F12-7",
+        "timestamp": "2026-04-06T14:26:55.854Z"
+    },
+    {
+        "id": 1775485705317,
+        "fecha": "2026-04-06",
+        "equipoId": 62,
+        "equipoNombre": "F12-1 - Cuba Fermentativa F12-1",
+        "actividad": "Se corrigen fugas en la tubería de succión de la Cuba",
+        "timestamp": "2026-04-06T14:28:25.317Z"
+    },
+    {
+        "id": 1775485739653,
+        "fecha": "2026-04-06",
+        "equipoId": 62,
+        "equipoNombre": "F12-1 - Cuba Fermentativa F12-1",
+        "actividad": "Se corrigen fugas en la cuba",
+        "timestamp": "2026-04-06T14:28:59.653Z"
+    },
+    {
+        "id": 1775485799596,
+        "fecha": "2026-04-06",
+        "equipoId": 66,
+        "equipoNombre": "F12-5 - Cuba Fermentativa F12-5",
+        "actividad": "Se corrigen fugas en la cuba",
+        "timestamp": "2026-04-06T14:29:59.596Z"
+    },
+    {
+        "id": 1775507010890,
+        "fecha": "2026-04-06",
+        "equipoId": 67,
+        "equipoNombre": "F12-6 - Cuba Fermentativa F12-6",
+        "actividad": "Se corrigen fugas en la cuba",
+        "timestamp": "2026-04-06T20:23:30.890Z"
+    },
+    {
+        "id": 1775507045529,
+        "fecha": "2026-04-06",
+        "equipoId": 69,
+        "equipoNombre": "F12-9 - Cuba Fermentativa F12-9",
+        "actividad": "Se corrigen fugas en la cuba",
+        "timestamp": "2026-04-06T20:24:05.529Z"
+    },
+    {
+        "id": 1775507066561,
+        "fecha": "2026-04-06",
+        "equipoId": 64,
+        "equipoNombre": "F12-3 - Cuba Fermentativa F12-3",
+        "actividad": "Se corrigen fugas en la cuba",
+        "timestamp": "2026-04-06T20:24:26.561Z"
+    },
+    {
+        "id": 1775507330454,
+        "fecha": "2026-04-06",
+        "equipoId": 231,
+        "equipoNombre": "B\/B - Columna Rectificadora",
+        "actividad": "Se baja y lleva al taller para realizarle mantenimiento a la válvula de control de vapor",
+        "timestamp": "2026-04-06T20:28:50.454Z"
+    },
+    {
+        "id": 1775507461500,
+        "fecha": "2026-04-06",
+        "equipoId": 228,
+        "equipoNombre": "F27-A - Caldera de Vapor",
+        "actividad": "Se baja la válvula de control de alimentación de agua a la caldera para realizarle mantenimiento",
+        "timestamp": "2026-04-06T20:31:01.500Z"
+    },
+    {
+        "id": 1775507572859,
+        "fecha": "2026-04-06",
+        "equipoId": 215,
+        "equipoNombre": "R - Condensador R",
+        "actividad": "Se colocaron ciegos a la entrada de agua del Condensador",
+        "timestamp": "2026-04-06T20:32:52.859Z"
+    },
+    {
+        "id": 1775507584955,
+        "fecha": "2026-04-06",
+        "equipoId": 217,
+        "equipoNombre": "H - Condensador H",
+        "actividad": "Se colocaron ciegos a la entrada de agua del Condensador",
+        "timestamp": "2026-04-06T20:33:04.955Z"
+    },
+    {
+        "id": 1775507594939,
+        "fecha": "2026-04-06",
+        "equipoId": 218,
+        "equipoNombre": "H1 - Condensador H1",
+        "actividad": "Se colocaron ciegos a la entrada de agua del Condensador",
+        "timestamp": "2026-04-06T20:33:14.939Z"
+    },
+    {
+        "id": 1775507601586,
+        "fecha": "2026-04-06",
+        "equipoId": 219,
+        "equipoNombre": "H2 - Condensador H2",
+        "actividad": "Se colocaron ciegos a la entrada de agua del Condensador",
+        "timestamp": "2026-04-06T20:33:21.586Z"
+    },
+    {
+        "id": 1775507611250,
+        "fecha": "2026-04-06",
+        "equipoId": 220,
+        "equipoNombre": "L - Condensador L",
+        "actividad": "Se colocaron ciegos a la entrada de agua del Condensador",
+        "timestamp": "2026-04-06T20:33:31.250Z"
+    },
+    {
+        "id": 1775507617178,
+        "fecha": "2026-04-06",
+        "equipoId": 221,
+        "equipoNombre": "L1 - Condensador L1",
+        "actividad": "Se colocaron ciegos a la entrada de agua del Condensador",
+        "timestamp": "2026-04-06T20:33:37.178Z"
+    },
+    {
+        "id": 1775507624362,
+        "fecha": "2026-04-06",
+        "equipoId": 222,
+        "equipoNombre": "E - Condensador E",
+        "actividad": "Se colocaron ciegos a la entrada de agua del Condensador",
+        "timestamp": "2026-04-06T20:33:44.362Z"
+    },
+    {
+        "id": 1775507630122,
+        "fecha": "2026-04-06",
+        "equipoId": 223,
+        "equipoNombre": "E1 - Condensador E1",
+        "actividad": "Se colocaron ciegos a la entrada de agua del Condensador",
+        "timestamp": "2026-04-06T20:33:50.122Z"
+    },
+    {
+        "id": 1775507640978,
+        "fecha": "2026-04-06",
+        "equipoId": 224,
+        "equipoNombre": "E2 - Condensador E2",
+        "actividad": "Se colocaron ciegos a la entrada de agua del Condensador",
+        "timestamp": "2026-04-06T20:34:00.978Z"
+    },
+    {
+        "id": 1775507651770,
+        "fecha": "2026-04-06",
+        "equipoId": 225,
+        "equipoNombre": "Z - Condensador Z",
+        "actividad": "Se colocaron ciegos a la entrada de agua del Condensador",
+        "timestamp": "2026-04-06T20:34:11.770Z"
+    },
+    {
+        "id": 1775507663490,
+        "fecha": "2026-04-06",
+        "equipoId": 226,
+        "equipoNombre": "Z1 - Condensador Z1",
+        "actividad": "Se colocaron ciegos a la entrada de agua del Condensador",
+        "timestamp": "2026-04-06T20:34:23.490Z"
+    },
+    {
+        "id": 1775507681009,
+        "fecha": "2026-04-06",
+        "equipoId": 227,
+        "equipoNombre": "J - Condensador J",
+        "actividad": "Se colocaron ciegos a la entrada de agua del Condensador",
+        "timestamp": "2026-04-06T20:34:41.009Z"
+    },
+    {
+        "id": 1775507695241,
+        "fecha": "2026-04-06",
+        "equipoId": 236,
+        "equipoNombre": "CV - Condensador Calientavinos",
+        "actividad": "Se colocaron ciegos a la entrada de agua del Condensador",
+        "timestamp": "2026-04-06T20:34:55.241Z"
+    },
+    {
+        "id": 1775568767759,
+        "fecha": "2026-04-07",
+        "equipoId": 239,
+        "equipoNombre": "TORF - Torre de Enfriamiento Fermentacion",
+        "actividad": "Se realiza limpieza con Hidrojet a la torre",
+        "timestamp": "2026-04-07T13:32:47.759Z"
+    },
+    {
+        "id": 1775568914258,
+        "fecha": "2026-04-07",
+        "equipoId": 291,
+        "equipoNombre": "EG-07 - Equipo General AREA de Planta de tratamientos Efluentes Domesticos",
+        "actividad": "Se reinstala eléctricamente Bomba Dosificadora de Cloro en PTR #1",
+        "timestamp": "2026-04-07T13:35:14.258Z"
+    },
+    {
+        "id": 1775584842958,
+        "fecha": "2026-04-07",
+        "equipoId": 65,
+        "equipoNombre": "F12-4 - Cuba Fermentativa F12-4",
+        "actividad": "Se corrigió fuga en la parte superior de la cuba",
+        "timestamp": "2026-04-07T18:00:42.958Z"
+    },
+    {
+        "id": 1775584877916,
+        "fecha": "2026-04-07",
+        "equipoId": 66,
+        "equipoNombre": "F12-5 - Cuba Fermentativa F12-5",
+        "actividad": "Se corrigió fuga en la parte superior de la cuba",
+        "timestamp": "2026-04-07T18:01:17.916Z"
+    },
+    {
+        "id": 1775585035187,
+        "fecha": "2026-04-07",
+        "equipoId": 69,
+        "equipoNombre": "F12-9 - Cuba Fermentativa F12-9",
+        "actividad": "Se realiza colocación de Flanche a la tubería de mosto a la Cuba volante",
+        "timestamp": "2026-04-07T18:03:55.187Z"
+    },
+    {
+        "id": 1775591242169,
+        "fecha": "2026-04-07",
+        "equipoId": 228,
+        "equipoNombre": "F27-A - Caldera de Vapor",
+        "actividad": "Se re empaca válvula de vapor del Manifold principal de la caldera",
+        "timestamp": "2026-04-07T19:47:22.169Z"
+    },
+    {
+        "id": 1775593939075,
+        "fecha": "2026-04-07",
+        "equipoId": 64,
+        "equipoNombre": "F12-3 - Cuba Fermentativa F12-3",
+        "actividad": "Se corrigió fuga en la parte superior de la cuba",
+        "timestamp": "2026-04-07T20:32:19.075Z"
+    },
+    {
+        "id": 1775593993970,
+        "fecha": "2026-04-07",
+        "equipoId": 238,
+        "equipoNombre": "TORD - Torre de Enfriamiento Destilacion",
+        "actividad": "Se realiza limpieza con Hidrojet a la torre",
+        "timestamp": "2026-04-07T20:33:13.970Z"
+    },
+    {
+        "id": 1775594189968,
+        "fecha": "2026-04-07",
+        "equipoId": 229,
+        "equipoNombre": "DES-01 - Desaireador",
+        "actividad": "Se bajo la tubería de químicos para corregir fuga en línea de sulfito al desaireador",
+        "timestamp": "2026-04-07T20:36:29.968Z"
+    },
+    {
+        "id": 1775594259192,
+        "fecha": "2026-04-07",
+        "equipoId": 96,
+        "equipoNombre": "P-6005A - Bomba de Alimentación de Caldera A",
+        "actividad": "Se re empacó y se cambió tornillería a prensa empaque",
+        "timestamp": "2026-04-07T20:37:39.192Z"
+    },
+    {
+        "id": 1775594266591,
+        "fecha": "2026-04-07",
+        "equipoId": 98,
+        "equipoNombre": "P-6005B - Bomba de Alimentación de Caldera B",
+        "actividad": "Se re empacó y se cambió tornillería a prensa empaque",
+        "timestamp": "2026-04-07T20:37:46.591Z"
+    },
+    {
+        "id": 1775594436334,
+        "fecha": "2026-04-07",
+        "equipoId": 228,
+        "equipoNombre": "F27-A - Caldera de Vapor",
+        "actividad": "Se continua con la reparación de la válvula de control de la caldera y torre rectificadora",
+        "timestamp": "2026-04-07T20:40:36.334Z"
+    },
+    {
+        "id": 1775594633316,
+        "fecha": "2026-04-07",
+        "equipoId": 278,
+        "equipoNombre": "EG-20 - Equipo General AREA Dilucion",
+        "actividad": "Se cambia tubería PVC por tubería de acero inoxidable que va desde el Tanque F-9 al llenado de las Cubas de Fermentación",
+        "timestamp": "2026-04-07T20:43:53.316Z"
+    }
+]

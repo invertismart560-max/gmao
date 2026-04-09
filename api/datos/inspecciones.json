@@ -1,0 +1,1041 @@
+{
+  "30": {
+    "area": "Fermentación",
+    "titulo": "Mantenimiento preventivo de Area de fermentacion",
+    "items": [
+      {
+        "id": 1,
+        "item": "Revisión de motores y bombas, prestando especial atención a vibraciones y consumo de energía según la carga"
+      },
+      {
+        "id": 2,
+        "item": "Revisión exhaustiva de válvulas y tuberías"
+      },
+      {
+        "id": 3,
+        "item": "Revisión del cableado y tuberías eléctricas"
+      },
+      {
+        "id": 4,
+        "item": "Revisión de intercambiadores, válvulas y tuberías asociadas"
+      },
+      {
+        "id": 5,
+        "item": "Revisión de tuberías de 2, 4, 6 y 8 pulgadas del puente de suministro"
+      },
+      {
+        "id": 6,
+        "item": "Revisión de tuberías y válvulas de inyección de vapor"
+      },
+      {
+        "id": 7,
+        "item": "Revisión de fugas en tanques"
+      },
+      {
+        "id": 8,
+        "item": "Limpieza de la fosa recolectora de levadura"
+      },
+      {
+        "id": 9,
+        "item": "Revisión de la tubería de aire utilizada para diluir los sedimentos en la fosa"
+      },
+      {
+        "id": 10,
+        "item": "Revisión de la iluminación y cableado"
+      },
+      {
+        "id": 11,
+        "item": "Revisión de los componentes eléctricos de protección de motores"
+      },
+      {
+        "id": 12,
+        "item": "Revisión de la estructura general del área"
+      },
+      {
+        "id": 13,
+        "item": "Revisión de techos"
+      },
+      {
+        "id": 14,
+        "item": "Revisión de instrumentos de medición de temperatura y presión"
+      },
+      {
+        "id": 15,
+        "item": "Revisión de las líneas de lavado de cubas"
+      },
+      {
+        "id": 16,
+        "item": "Limpieza general del área"
+      },
+      {
+        "id": 17,
+        "item": "Revisión de lubricantes"
+      },
+      {
+        "id": 18,
+        "item": "Cajetines cableado y tuberia electrica"
+      },
+      {
+        "id": 19,
+        "item": "Escaleras del area"
+      }
+    ]
+
+
+  },
+"62": {
+"area": "Torres de Enfriamiento",
+  "titulo": "Mantenimiento preventivo de torres de enfriamiento",
+  "items": [
+    {
+      "id": 1,
+      "item": "Lavado de paneles"
+    },
+    {
+      "id": 2,
+      "item": "Vaciado de piscinas para extracción de lodos"
+    },
+    {
+      "id": 3,
+      "item": "Revisión de empaques"
+    },
+    {
+      "id": 4,
+      "item": "Chequeo de válvulas"
+    },
+    {
+      "id": 5,
+      "item": "Inspección de puntos de corrosión en la estructura"
+    },
+    {
+      "id": 6,
+      "item": "Revisión de aspersores"
+    },
+    {
+      "id": 7,
+      "item": "Revisión de equipos medición de temperatura"
+    },
+    {
+      "id": 8,
+      "item": "Chequeo de líneas de alimentación de químicos"
+    },
+    {
+      "id": 9,
+      "item": "Chequeo de reductores (lubricación, vibraciones, conexiones de motores, motores, acoples, aspas)"
+    },
+    {
+      "id": 10,
+      "item": "Chequeo de succiones de bombas de empuje (check, válvulas, motores, acoples, vibraciones, consumos de voltaje)."
+    },
+    {
+      "id": 11,
+      "item": "Revisión de cableado, tuberías y componentes eléctricos"
+    }
+    
+  ]
+  },
+
+  "1": {
+    "area": "Compresor Davey",
+    "titulo": "Mantenimiento preventivo de compresor Davey",
+    "items": [
+      {
+        "id": 1,
+        "item": "Revisión de niveles de aceite"
+      },
+      {
+        "id": 2,
+        "item": "Revisión de válvulas de seguridad"
+      },
+      {
+        "id": 3,
+        "item": "Revisión de correas del sistema de enfriamiento"
+      },
+      {
+        "id": 4,
+        "item": "Revisión de vibración y consumo de energía"
+      },
+      {
+        "id": 5,
+        "item": "Revisión de mangueras de diferentes diámetros de los diferentes sistemas"
+      },
+      {
+        "id": 6,
+        "item": "Revisión de válvulas y tuberías"
+      }
+    ]
+  },
+  "2": {
+    "area": "Compresor Nash",
+    "titulo": "Mantenimiento preventivo de compresor Nash",
+    "items": [
+      {
+        "id": 1,
+        "item": "Revisión de vibración y consumo del motor"
+      },
+      {
+        "id": 2,
+        "item": "Revisión de acoples y empaques del sistema de presurizado"
+      },
+      {
+        "id": 3,
+        "item": "Revisión de componentes eléctricos"
+      },
+      {
+        "id": 4,
+        "item": "Revisión de válvulas"
+      },
+      {
+        "id": 5,
+        "item": "Revisión de medidores de presión (instrumentos)"
+      },
+      {
+        "id": 6,
+        "item": "Revisión de tuberías y pulmones de recepción de aire"
+      }
+    ]
+  },
+  "3": {
+    "area": "Bombas de efluentes y bombeo de melaza fosa 10 y 3",
+    "titulo": "Mantenimiento preventivo de Bombas de efluentes y bombeo de melaza fosa 10/3",
+    "items": [
+      {
+        "id": 1,
+        "item": "Revisión de vibración de motores, bombas y reductores"
+      },
+      {
+        "id": 2,
+        "item": "Revisión del consumo de energía"
+      },
+      {
+        "id": 3,
+        "item": "Revisión de lubricantes"
+      },
+      {
+        "id": 4,
+        "item": "Revisión de válvulas y tuberías"
+      },
+      {
+        "id": 5,
+        "item": "Revisión de componentes eléctricos, cableado y tuberías"
+      },
+      {
+        "id": 6,
+        "item": "Revisión de la iluminación interna y externa"
+      }
+    ]
+  },
+  "4": {
+    "area": "Bombas del área de despacho de producto terminado",
+    "titulo": "Mantenimiento preventivo de Bombas del área de despacho de producto terminado",
+    "items": [
+      {
+        "id": 1,
+        "item": "Revisión de vibración de los motores y bombas en las áreas de receptores y despacho de producto terminado (3 motores y bombas)"
+      },
+      {
+        "id": 2,
+        "item": "Revisión exhaustiva del cableado y componentes eléctricos"
+      },
+      {
+        "id": 3,
+        "item": "Revisión minuciosa de válvulas y tuberías"
+      },
+      {
+        "id": 4,
+        "item": "Revisión de los niveles de medición de la tanquería"
+      },
+      {
+        "id": 5,
+        "item": "Revisión del sistema de iluminación en el área"
+      },
+      {
+        "id": 6,
+        "item": "Revisión de los sistemas de aterramiento de la tanquería"
+      }
+    ]
+  },
+  "5": {
+    "area": "Area de químicos y resección de extracciones",
+    "titulo": "Mantenimiento preventivo de Bombas del área de químicos y resección de extracciones",
+    "items": [
+      {
+        "id": 1,
+        "item": "Revisión de vibraciones en motores y bombas"
+      },
+      {
+        "id": 2,
+        "item": "Revisión del consumo de energía de los equipos"
+      },
+      {
+        "id": 3,
+        "item": "Revisión exhaustiva de válvulas y tuberías"
+      },
+      {
+        "id": 4,
+        "item": "Revisión del estado de los tanques"
+      },
+      {
+        "id": 5,
+        "item": "Revisión de componentes eléctricos"
+      },
+      {
+        "id": 6,
+        "item": "Revisión del cableado eléctrico"
+      },
+      {
+        "id": 7,
+        "item": "Revisión de luminarias en el área"
+      },
+      {
+        "id": 8,
+        "item": "Revisión de circuitos de seguridad en el área de químicos"
+      },
+      {
+        "id": 9,
+        "item": "Revisión de diques de seguridad"
+      },
+      {
+        "id": 10,
+        "item": "Revisión de válvulas de desagüe de diques de seguridad"
+      },
+      {
+        "id": 11,
+        "item": "Revisión de ventosas de la tanquería de almacenamiento de alcohol de bajo grado (extracciones)"
+      }
+    ]
+  },
+  "6": {
+    "area": "Sistema Hidroneumático Administracion",
+    "titulo": "Mantenimiento preventivo de sistema hidroneumático administracion",
+    "items": [
+      {
+        "id": 1,
+        "item": "Revisión de vibración en motores y bombas"
+      },
+      {
+        "id": 2,
+        "item": "Revisión de consumo de energía"
+      },
+      {
+        "id": 3,
+        "item": "Revisión de puntos de lubricación"
+      },
+      {
+        "id": 4,
+        "item": "Revisión de componentes eléctricos"
+      },
+      {
+        "id": 5,
+        "item": "Revisión de cableado y tuberías"
+      },
+      {
+        "id": 6,
+        "item": "Revisión de instrumentos de medición"
+      },
+      {
+        "id": 7,
+        "item": "Revisión de tanque matriz"
+      },
+      {
+        "id": 8,
+        "item": "Revisión de luminarias"
+      },
+      {
+        "id": 9,
+        "item": "Revisión de estructura en general"
+      }
+    ]
+  },
+  "7": {
+    "area": "Comedor",
+    "titulo": "Mantenimiento preventivo de Area de comedor",
+    "items": [
+      {
+        "id": 1,
+        "item": "Limpieza de tanquilla atrapa grasa"
+      },
+      {
+        "id": 2,
+        "item": "Limpieza de campana de succión de vapores"
+      },
+      {
+        "id": 3,
+        "item": "Revisión de artefactos eléctricos"
+      },
+      {
+        "id": 4,
+        "item": "Revisión de congeladores y neveras de enfriamiento"
+      },
+      {
+        "id": 5,
+        "item": "Revisión de luminarias"
+      },
+      {
+        "id": 6,
+        "item": "Revisión general del área"
+      },
+      {
+        "id": 7,
+        "item": "Revisión de cocinas industriales"
+      },
+      {
+        "id": 8,
+        "item": "Revisión de ventiladores de succión"
+      },
+      {
+        "id": 9,
+        "item": "Revisión de los equipos de aire acondicionado"
+      }
+    ]
+  },
+  "8": {
+    "area": "Generador electrico 100KVA",
+    "titulo": "Mantenimiento preventivo de generador electrico 100kVa",
+    "items": [
+      {
+        "id": 1,
+        "item": "Revisión de niveles de aceite"
+      },
+      {
+        "id": 2,
+        "item": "Revisión de combustible y filtros"
+      },
+      {
+        "id": 3,
+        "item": "Revisión de refrigerante y radiador"
+      },
+      {
+        "id": 4,
+        "item": "Revisión de radiador de enfriamiento de aire de los turbos"
+      },
+      {
+        "id": 5,
+        "item": "Revisión de horas de trabajo para el servicio de cambio de lubricantes"
+      },
+      {
+        "id": 6,
+        "item": "Revisión de correas del ventilador de succión de aire"
+      },
+      {
+        "id": 7,
+        "item": "Revisión de filtros de aire"
+      },
+      {
+        "id": 8,
+        "item": "Revisión de hermeticidad de cabina externa"
+      },
+      {
+        "id": 9,
+        "item": "Revisión de amperaje de baterías para arranque automático"
+      },
+      {
+        "id": 10,
+        "item": "Limpieza y lavado externo e interno del contenedor"
+      }
+    ]
+  },
+  "9": {
+    "area": "Administración y Romana",
+    "titulo": "Mantenimiento preventivo de area administrativa y romana",
+    "items": [
+      {
+        "id": 1,
+        "item": "Revisión exhaustiva de puertas y ventanas"
+      },
+      {
+        "id": 2,
+        "item": "Verificación y ajuste de cerraduras"
+      },
+      {
+        "id": 3,
+        "item": "Inspección del sistema de alumbrado (interior y exterior)"
+      },
+      {
+        "id": 4,
+        "item": "Evaluación del estado de paredes y pisos"
+      },
+      {
+        "id": 5,
+        "item": "Revisión completa de áreas de baños (damas y caballeros)"
+      },
+      {
+        "id": 6,
+        "item": "Inspección de escritorios y sillas de oficina"
+      },
+      {
+        "id": 7,
+        "item": "Revisión de interruptores y conexiones eléctricas"
+      },
+      {
+        "id": 8,
+        "item": "Evaluación del funcionamiento de los sistemas de aire acondicionado"
+      },
+      {
+        "id": 9,
+        "item": "Inspección de la fachada externa"
+      },
+      {
+        "id": 10,
+        "item": "Revisión de la parte inferior de la romana"
+      },
+      {
+        "id": 11,
+        "item": "Evaluación de la estructura metálica de la plancha de soporte de peso de la romana"
+      },
+      {
+        "id": 12,
+        "item": "Revisión del cableado de celdas de pesaje"
+      },
+      {
+        "id": 13,
+        "item": "Inspección de portones de acceso a la romana y a las instalaciones de CACSA"
+      }
+    ]
+  },
+  "10": {
+    "area": "Area de Destileria",
+    "titulo": "Mantenimiento preventivo de area de Destileria",
+    "items": [
+      {
+        "id": 1,
+        "item": "Revisión exhaustiva de líneas de aire comprimido"
+      },
+      {
+        "id": 2,
+        "item": "Revisión de purgadores de humedad"
+      },
+      {
+        "id": 3,
+        "item": "Revisión de válvulas neumáticas"
+      },
+      {
+        "id": 4,
+        "item": "Revisión de controladores de válvulas y comparación de apertura de las mismas"
+      },
+      {
+        "id": 5,
+        "item": "Revisión de tuberías, visores y válvulas en las columnas"
+      },
+      {
+        "id": 6,
+        "item": "Revisión de UPS de alimentación a equipos electrónicos"
+      },
+      {
+        "id": 7,
+        "item": "Revisión de luminarias"
+      },
+      {
+        "id": 8,
+        "item": "Revisión de instrumentos de medición de temperatura y presión en condensadores y columnas de destilación"
+      },
+      {
+        "id": 9,
+        "item": "Revisión de tuberías sanitarias"
+      },
+      {
+        "id": 10,
+        "item": "Revisión de tuberías en líneas de enfriamiento"
+      },
+      {
+        "id": 11,
+        "item": "Revisión de caja de agua"
+      },
+      {
+        "id": 12,
+        "item": "Revisión de ventosas en la parte superior de las columnas"
+      },
+      {
+        "id": 13,
+        "item": "Revisión de válvulas de alimentación de mosto a columna destrozadora"
+      },
+      {
+        "id": 14,
+        "item": "Revisión de medidores de agua y alcohol"
+      },
+      {
+        "id": 15,
+        "item": "Revisión de tuberías de vapor"
+      },
+      {
+        "id": 16,
+        "item": "Revisión de tanque \"te prima\" y válvulas en manifor de recolección de extracciones"
+      }
+    ]
+  },
+  "11": {
+    "area": "Sistema Hidroneumatico Planta",
+    "titulo": "Mantenimiento preventivo deSistema hidroneumatico de planta",
+    "items": [
+      {
+        "id": 1,
+        "item": "Revisión de empaques para la corrección de fugas existentes"
+      },
+      {
+        "id": 2,
+        "item": "Revisión del compresor de aire que presuriza el tanque principal"
+      },
+      {
+        "id": 3,
+        "item": "Revisión de componentes eléctricos para la detección de puntos calientes"
+      },
+      {
+        "id": 4,
+        "item": "Revisión del cableado y tuberías"
+      },
+      {
+        "id": 5,
+        "item": "Revisión de vibraciones y consumo de energía de forma periódica"
+      },
+      {
+        "id": 6,
+        "item": "Revisión de válvulas y conexiones"
+      },
+      {
+        "id": 7,
+        "item": "Revisión de válvulas de drenaje"
+      },
+      {
+        "id": 8,
+        "item": "Revisión de válvulas de succión de bombas"
+      },
+      {
+        "id": 9,
+        "item": "Revisión de succión de bombas (chequeo de succión)"
+      },
+      {
+        "id": 10,
+        "item": "Revisión de manómetros y conexiones"
+      }
+    ]
+  },
+  "12": {
+    "area": "Laboratorio",
+    "titulo": "Mantenimiento preventivo de area de Laboratorio",
+    "items": [
+      {
+        "id": 1,
+        "item": "Revisión exhaustiva de puertas y ventanas"
+      },
+      {
+        "id": 2,
+        "item": "Verificación y ajuste de cerraduras"
+      },
+      {
+        "id": 3,
+        "item": "Inspección del sistema de alumbrado (interior y exterior)"
+      },
+      {
+        "id": 4,
+        "item": "Evaluación del estado de paredes y pisos"
+      },
+      {
+        "id": 5,
+        "item": "Revisión completa de áreas de baños (damas y caballeros)"
+      },
+      {
+        "id": 6,
+        "item": "Inspección de escritorios y sillas de oficina"
+      },
+      {
+        "id": 7,
+        "item": "Revisión de interruptores y conexiones eléctricas"
+      },
+      {
+        "id": 8,
+        "item": "Evaluación del funcionamiento de los sistemas de aire acondicionado"
+      },
+      {
+        "id": 9,
+        "item": "Inspección de la fachada externa"
+      },
+      {
+        "id": 10,
+        "item": "Revision de lavaderos y tuberias"
+      },
+      {
+        "id": 11,
+        "item": "Revision de campana de succion"
+      },
+      {
+        "id": 12,
+        "item": "Revision de calentadores de melaza"
+      },
+      {
+        "id": 13,
+        "item": "Revision de neveras"
+      },
+      {
+        "id": 14,
+        "item": "Revision de sistema de aire"
+      },
+      {
+        "id": 15,
+        "item": "Revision de agua suave"
+      }
+    ]
+  },
+  "13": {
+    "area": "Plantas de Tratamiento #1 y 2",
+    "titulo": "Mantenimiento preventivo de area de PTR 1 y 2",
+    "items": [
+      {
+        "id": 1,
+        "item": "Chequeo de bomba de succion al tanque (vibracion, tuberias)"
+      },
+      {
+        "id": 2,
+        "item": "Chequeo de lineas de Aire"
+      },
+      {
+        "id": 3,
+        "item": "Chequeo de tanque de recepcion de sedimento y cloracion"
+      },
+      {
+        "id": 4,
+        "item": "Chequeo de inyeccion de cloro"
+      },
+      {
+        "id": 5,
+        "item": "Limpieza general del area"
+      },
+      {
+        "id": 6,
+        "item": "Revision de cerca perimetral"
+      },
+      {
+        "id": 7,
+        "item": "Revision de estructura metalica"
+      }
+    ]
+  },
+  "14": {
+    "area": "Pozos de Agua #1,2,3,4",
+    "titulo": "Mantenimiento preventivo de Pozos de agua #1,2,3 y 4",
+    "items": [
+      {
+        "id": 1,
+        "item": "Chequeo de componentes electricos"
+      },
+      {
+        "id": 2,
+        "item": "Revision de valvulas"
+      },
+      {
+        "id": 3,
+        "item": "Revision de cercas perimetrales"
+      },
+      {
+        "id": 4,
+        "item": "Revision de estructura metalica"
+      },
+      {
+        "id": 5,
+        "item": "Revision de cableado y tuberia"
+      }
+    ]
+  },
+  "15": {
+    "area": "Reactores",
+    "titulo": "Mantenimiento preventivo de reactores",
+    "items": [
+      {
+        "id": 1,
+        "item": "Revision de escalera de acceso"
+      },
+      {
+        "id": 2,
+        "item": "Pasamanos y guardas de seguridad"
+      },
+      {
+        "id": 3,
+        "item": "Chequeo de motores de vinaza a tanquilla #1"
+      },
+      {
+        "id": 4,
+        "item": "Chequeo de bomba de vinaza a tanquilla #1"
+      },
+      {
+        "id": 5,
+        "item": "Chequeo de rejillas y drenaje"
+      },
+      {
+        "id": 6,
+        "item": "Recubrimiento de tuberia de gas a caldera"
+      }
+    ]
+  },
+  "16": {
+    "area": "Caldera",
+    "titulo": "Mantenimiento preventivo de area de caldera",
+    "items": [
+      {
+        "id": 1,
+        "item": "Revisión exhaustiva de los equipos de medición de presión de agua"
+      },
+      {
+        "id": 2,
+        "item": "Inspección y ajuste de los acoples entre motor y bomba"
+      },
+      {
+        "id": 3,
+        "item": "Revisión del estado y funcionamiento de las válvulas"
+      },
+      {
+        "id": 4,
+        "item": "Verificación de componentes eléctricos: cableado, tubería, conexiones"
+      },
+      {
+        "id": 5,
+        "item": "Análisis de vibración y consumo eléctrico de los equipos"
+      },
+      {
+        "id": 6,
+        "item": "Corrección de fugas identificadas"
+      },
+      {
+        "id": 7,
+        "item": "Lubricación de bombas y motores"
+      },
+      {
+        "id": 8,
+        "item": "Revisión del sistema de enfriamiento de motores (verificación del estado de las aspas)"
+      },
+      {
+        "id": 9,
+        "item": "Revisión de las conexiones de alimentación de químicos"
+      }
+    ]
+  },
+  "17": {
+    "area": "Bombas del Desaireador",
+    "titulo": "Mantenimiento preventivo Bombas del desaireador",
+    "items": [
+      {
+        "id": 1,
+        "item": "Chequeo del sistema de alternado de bombas"
+      },
+      {
+        "id": 2,
+        "item": "Revisión de válvulas y conexiones"
+      },
+      {
+        "id": 3,
+        "item": "Revisión de tuberías"
+      },
+      {
+        "id": 4,
+        "item": "Revisión de acoples"
+      },
+      {
+        "id": 5,
+        "item": "Revisión de puntos de lubricación"
+      },
+      {
+        "id": 6,
+        "item": "Revisión de conexiones eléctricas"
+      },
+      {
+        "id": 7,
+        "item": "Revisión de la válvula de cierre automático de la válvula de llenado del tanque"
+      },
+      {
+        "id": 8,
+        "item": "Revisión de bomba y motor en temas de vibración y consumo"
+      }
+    ]
+  },
+  "18": {
+    "area": "Planta de Suavizacion de Agua",
+    "titulo": "Mantenimiento preventivo de Planta de suavización de agua",
+    "items": [
+      {
+        "id": 1,
+        "item": "Revisión de motores y bombas: Inspección de vibración y lubricación"
+      },
+      {
+        "id": 2,
+        "item": "Revisión del consumo de energía"
+      },
+      {
+        "id": 3,
+        "item": "Revisión de acoples"
+      },
+      {
+        "id": 4,
+        "item": "Revisión de válvulas y tuberías"
+      },
+      {
+        "id": 5,
+        "item": "Corrección de fugas de agua en tanques (bocas de visita superiores e inferiores)"
+      },
+      {
+        "id": 6,
+        "item": "Revisión de la válvula neumática en el tanque pulmón (parte superior)"
+      },
+      {
+        "id": 7,
+        "item": "Revisión de manómetros (medidores de presión de tanques tipo filtros del sistema de suavización)"
+      },
+      {
+        "id": 8,
+        "item": "Revisión del alumbrado del área"
+      },
+      {
+        "id": 9,
+        "item": "Revisión de la estructura"
+      }
+    ]
+  },
+  "19": {
+    "area": "Sistema de cuba volante, alimentación de agua caliente y bombeo de vinaza",
+    "titulo": "Mantenimiento preventivo de Sistema de cuba volante, alimentación de agua caliente y bombeo de vinaza",
+    "items": [
+      {
+        "id": 1,
+        "item": "Chequeo de vibración y consumo de energía de motores y bombas"
+      },
+      {
+        "id": 2,
+        "item": "Chequeo de acoples"
+      },
+      {
+        "id": 3,
+        "item": "Chequeo de nivel de lubricación"
+      },
+      {
+        "id": 4,
+        "item": "Chequeo de válvulas de paso rápido y check"
+      },
+      {
+        "id": 5,
+        "item": "Chequeo de tubería"
+      },
+      {
+        "id": 6,
+        "item": "Chequeo de componentes eléctricos de los circuitos asociados"
+      },
+      {
+        "id": 7,
+        "item": "Chequeo de tanquería"
+      },
+      {
+        "id": 8,
+        "item": "Chequeo de estructura"
+      },
+      {
+        "id": 9,
+        "item": "Chequeo de manómetros de presión"
+      },
+      {
+        "id": 10,
+        "item": "Chequeo de empaques de bomba"
+      },
+      {
+        "id": 11,
+        "item": "Chequeo de cableado y tubería"
+      },
+      {
+        "id": 12,
+        "item": "Megado de motores"
+      },
+      {
+        "id": 13,
+        "item": "Chequeo de sistemas de enfriamiento de empaques de las bombas"
+      },
+      {
+        "id": 14,
+        "item": "Chequeo de intercambiadores de calor de la planta de recolección de agua caliente"
+      },
+      {
+        "id": 15,
+        "item": "Limpieza de la tanquilla recolectora de vinaza"
+      }
+    ]
+  },
+  "20": {
+    "area": "Dilucion",
+    "titulo": "Mantenimiento preventivo de Area de dilución",
+    "items": [
+      {
+        "id": 1,
+        "item": "Revisión exhaustiva de puntos de vibración y consumo de energía de motores y bombas"
+      },
+      {
+        "id": 2,
+        "item": "Inspección del sistema de válvulas y tuberías"
+      },
+      {
+        "id": 3,
+        "item": "Verificación y calibración de instrumentos de medición de presión y temperatura"
+      },
+      {
+        "id": 4,
+        "item": "Detección y reparación de fugas"
+      },
+      {
+        "id": 5,
+        "item": "Revisión integral de la tanquería"
+      },
+      {
+        "id": 6,
+        "item": "Inspección y mejora del alumbrado del área"
+      },
+      {
+        "id": 7,
+        "item": "Limpieza y acondicionamiento general del área"
+      },
+      {
+        "id": 8,
+        "item": "Revisión y actualización de señalizaciones y codificaciones del área y equipos"
+      }
+    ]
+  },
+  "21": {
+    "area": "Generador electrico 1500KVA",
+    "titulo": "Mantenimiento preventivo de generador electrico 1500kVa",
+    "items": [
+      {
+        "id": 1,
+        "item": "Revisión de niveles de aceite"
+      },
+      {
+        "id": 2,
+        "item": "Revisión de combustible y filtros"
+      },
+      {
+        "id": 3,
+        "item": "Revisión de refrigerante y radiador"
+      },
+      {
+        "id": 4,
+        "item": "Revisión de radiador de enfriamiento de aire de los turbos"
+      },
+      {
+        "id": 5,
+        "item": "Revisión de horas de trabajo para el servicio de cambio de lubricantes"
+      },
+      {
+        "id": 6,
+        "item": "Revisión de correas del ventilador de succión de aire"
+      },
+      {
+        "id": 7,
+        "item": "Revisión de filtros de aire"
+      },
+      {
+        "id": 8,
+        "item": "Revisión de hermeticidad de cabina externa"
+      },
+      {
+        "id": 9,
+        "item": "Revisión de amperaje de baterías para arranque automático"
+      },
+      {
+        "id": 10,
+        "item": "Limpieza y lavado externo e interno del contenedor"
+      }
+    ]
+  }
+}
+

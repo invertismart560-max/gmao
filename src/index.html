@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SISTEMA DE GESTION DE MANTENIMIENTO</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo-box">
+                    <img src="corporacin_alcoholes_del_caribe_cacsa_logo.jpg" alt="Logo Alcoholes del Caribe" class="logo-img">
+                    <div class="logo-text">
+                        <h1>Alcoholes del Caribe</h1>
+                        <span>SISTEMA DE GESTION DE MANTENIMIENTO</span>
+                    </div>
+                </div>
+            </div>
+
+            <nav class="sidebar-nav">
+                <button class="nav-item active" onclick="cambiarModulo('dashboard', this)">
+                    <span class="icon">📊</span>
+                    <span>Dashboard</span>
+                </button>
+                
+                <button class="nav-item" onclick="cambiarModulo('equipos', this)">
+                    <span class="icon">🏭</span>
+                    <span>Equipos</span>
+                </button>
+                
+                <button class="nav-item" onclick="cambiarModulo('registro-diario', this)">
+                    <span class="icon">📝</span>
+                    <span>Registro Diario</span>
+                </button>
+                
+                <button class="nav-item" onclick="cambiarModulo('personal', this)">
+                    <span class="icon">👷</span>
+                    <span>Personal</span>
+                </button>
+
+                <button class="nav-item" onclick="cambiarModulo('registro-supervisor', this)">
+                    <span class="icon">📋</span>
+                    <span>Registro de actividades Diarias</span>
+                </button>
+
+                <button class="nav-item" onclick="cambiarModulo('costos', this)">
+                    <span class="icon">💰</span>
+                    <span>Gestion de Costos</span>
+                </button>
+
+                <button class="nav-item" onclick="cambiarModulo('planificacion', this)">
+                    <span class="icon">📅</span>
+                    <span>Planificación</span>
+                </button>
+
+                <button class="nav-item" onclick="cambiarModulo('formatos', this)">
+                    <span class="icon">📋</span>
+                    <span>Formatos</span>
+                </button>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="user-box">
+                    <div class="user-avatar">👤</div>
+                    <div class="user-info">
+                        <span class="name">Mant. User</span>
+                        <span class="role">Supervisor de Planta</span>
+                    </div>
+                </div>
+                <button class="btn-export" onclick="exportarDatosCompletos()">
+                    💾 Exportar Respaldo (JSON)
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-header">
+                <div class="header-left">
+                    <h2>Dashboard</h2>
+                    <div class="subtitle">CORE DASHBOARD | PLANTA ALCOHOLES DEL CARIBE</div>
+                </div>
+                
+                <div class="header-right">
+                    <div class="search-box">
+                        <span class="search-icon">🔍</span>
+                        <input type="text" id="buscador" placeholder="Buscar...">
+                    </div>
+                </div>
+            </header>
+
+            <div id="contenedor-principal">
+                <!-- El contenido se renderiza aquí -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Modal -->
+    <div id="miModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title" id="modal-titulo">Ficha Técnica del Equipo</h3>
+                <button class="modal-close" onclick="cerrarFicha()">&times;</button>
+            </div>
+            <div class="modal-body" id="detalle-equipo"></div>
+        </div>
+    </div>
+
+     <!-- Scripts -->
+    <script src="api-service.js"></script>
+    <script src="assets/data-loader.js"></script>
+    <script src="dashboard.js"></script> 
+    <script src="equipos.js"></script>
+    <script src="formatos.js"></script>
+    <script src="ordenes-trabajo.js"></script>
+    <script src="planificacion-formatos.js"></script>
+    <script src="organigrama.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

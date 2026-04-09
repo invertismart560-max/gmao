@@ -1,0 +1,6409 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "fecha_actualizacion": "2026-03-10",
+    "total_equipos": 163,
+    "responsable": "Mantenimiento Alcoholes del Caribe"
+  },
+  
+  "personal": [
+
+    {
+      "id": "T025",
+      "nombre": "Francisco Reizzi",
+      "cargo": "Gerente de Mantenimiento",
+      "turno": "Diario",
+      "cedula": 16822601,
+      "telefono": "0424-5971254",
+      "fecha de ingreso": "",
+      "color": "#3b82f6"
+    },
+
+    {
+      "id": "T001",
+      "nombre": "Carlos Molina",
+      "cargo": "Supervisor de Mecanica",
+      "turno": "Diario",
+      "cedula": 7174517,
+      "telefono": "0424-5226147",
+      "fecha de ingreso": "12/6/2023",
+      "color": "#3b82f6"
+    },
+
+    {
+      "id": "T002",
+      "nombre": "Gabriel Alvarez",
+      "cargo": "Electromecanico",
+      "turno": "Turno 4",
+      "cedula": 30562452,
+      "telefono": "0414-9540909",
+      "fecha de ingreso": "09/03/2025",
+      "color": "#3b82f6"
+    },
+
+    {
+      "id": "T003",
+      "nombre": "Lenin Arroyo",
+      "cargo": "Mecanico Industrial",
+      "turno": "Turno 1",
+      "cedula": 16483883,
+      "telefono": "0424-5076469",
+      "fecha de ingreso": "04/14/2025",
+      "color": "#3b82f6"
+    },
+
+    {
+      "id": "T004",
+      "nombre": "Yorvis Barreto",
+      "cargo": "Soldador",
+      "turno": "Diario",
+      "cedula": 16481847,
+      "telefono": "0412-5117009",
+      "fecha de ingreso": "28/7/2025",
+      "color": "#3b82f6"
+    },
+{
+      "id": "T005",
+      "nombre": "Alfredo Castellano",
+      "cargo": "Instrumentista",
+      "turno": "Diario",
+      "cedula": 3455719,
+      "telefono": "0424-5204351",
+      "fecha de ingreso": "12/11/1996",
+      "color": "#3b82f6"
+    },
+{
+      "id": "T006",
+      "nombre": "Wuilkar Cordero",
+      "cargo": "Auxiliar de Mecanica",
+      "turno": "Turno 4",
+      "cedula": 20466944,
+      "telefono": "0426-7599758",
+      "fecha de ingreso": "25/06/2019",
+      "color": "#3b82f6"
+    },
+{
+      "id": "T007",
+      "nombre": "Ronni Cordoba",
+      "cargo": "Electricista",
+      "turno": "Diario",
+      "cedula": 32732961,
+      "telefono": "0424-552897",
+      "fecha de ingreso": "",
+      "color": "#3b82f6"
+    },
+
+{
+      "id": "T009",
+      "nombre": "Manuel Da Silva",
+      "cargo": "Planificador de Mantenimiento",
+      "turno": "Diario",
+      "cedula": 20889089,
+      "telefono": "0414-5824484",
+      "fecha de ingreso": "14/07/2025",
+      "color": "#3b82f6"
+    },
+{
+      "id": "T010",
+      "nombre": "Deiby Lopez",
+      "cargo": "Electricista",
+      "turno": "Turno 1",
+      "cedula": 26079023,
+      "telefono": "0426-4321094",
+      "fecha de ingreso": "28/7/2025",
+      "color": "#3b82f6"
+    },
+{
+      "id": "T011",
+      "nombre": "Williams Luna",
+      "cargo": "Operador de Servicios Generales",
+      "turno": "Diario",
+      "cedula": 15607866,
+      "telefono": "0412-6797331",
+      "fecha de ingreso": "25/06/2019",
+      "color": "#3b82f6"
+    },
+{
+      "id": "T012",
+      "nombre": "Jhonny Morales",
+      "cargo": "Supervisor de Soldadura",
+      "turno": "Diario",
+      "cedula": 7593419,
+      "telefono": "0422-6207266",
+      "fecha de ingreso": "27/04/1999",
+      "color": "#3b82f6"
+    },
+{
+      "id": "T013",
+      "nombre": "Deibis Mota",
+      "cargo": "Electricista",
+      "turno": "Turno 2",
+      "cedula": 17993789,
+      "telefono": "0424-5133090",
+      "fecha de ingreso": "25/10/2022",
+      "color": "#3b82f6"
+    },{
+      "id": "T014",
+      "nombre": "Anderson Paez",
+      "cargo": "Auxiliar de Instrumentación",
+      "turno": "Diario",
+      "cedula": 30216300,
+      "telefono": "0424-5682052",
+      "fecha de ingreso": "28/07/2025",
+      "color": "#3b82f6"
+    },{
+      "id": "T015",
+      "nombre": "Moises Pineda",
+      "cargo": "Electromecanico",
+      "turno": "Turno 3",
+      "cedula": 28121475,
+      "telefono": "0412-8509886",
+      "fecha de ingreso": "01/08/2021",
+      "color": "#3b82f6"
+    },{
+      "id": "T016",
+      "nombre": "Santiago Pinto",
+      "cargo": "Supervisor de Electricidad e Instrumentación",
+      "turno": "Diario",
+      "cedula": 17698337,
+      "telefono": "0416-2029296",
+      "fecha de ingreso": "12/06/2017",
+      "color": "#3b82f6"
+    },{
+      "id": "T018",
+      "nombre": "Robert Rangel",
+      "cargo": "Auxiliar de Mecanica",
+      "turno": "Turno 3",
+      "cedula": 17254032,
+      "telefono": "0424-5321935",
+      "fecha de ingreso": "14/04/2025",
+      "color": "#3b82f6"
+    },{
+      "id": "T019",
+      "nombre": "Carmen Rodriguez",
+      "cargo": "Operador de Servicios Generales",
+      "turno": "Diario",
+      "cedula": 25359824,
+      "telefono": "0426-2840020",
+      "fecha de ingreso": "",
+      "color": "#3b82f6"
+    },{
+      "id": "T020",
+      "nombre": "Dargi Romero",
+      "cargo": "Mecanico Industrial",
+      "turno": "Turno 2",
+      "cedula": 18547434,
+      "telefono": "0412-5479098",
+      "fecha de ingreso": "23/08/2021",
+      "color": "#3b82f6"
+    },{
+      "id": "T021",
+      "nombre": "Maryoris Salcedo",
+      "cargo": "Operador de Servicios Generales",
+      "turno": "Diario",
+      "cedula": 17256040,
+      "telefono": "0412-1515492",
+      "fecha de ingreso": "02/01/2018",
+      "color": "#3b82f6"
+    },{
+      "id": "T022",
+      "nombre": "Lilianyela San Blas",
+      "cargo": "Operador de Servicios Generales",
+      "turno": "Diario",
+      "cedula": 19955563,
+      "telefono": "0426-1550731",
+      "fecha de ingreso": "08/01/2024",
+      "color": "#3b82f6"
+    },{
+      "id": "T023",
+      "nombre": "Orlando Suarez",
+      "cargo": "Operador de Servicios Generales",
+      "turno": "Diario",
+      "cedula": 12247380,
+      "telefono": "0412-8550369",
+      "fecha de ingreso": "25/06/2019",
+      "color": "#3b82f6"
+    },{
+      "id": "T024",
+      "nombre": "Joseph Orellano",
+      "cargo": "Operador de Servicios Generales",
+      "turno": "Diario",
+      "cedula": 17386500,
+      "telefono": "0424-2830290",
+      "fecha de ingreso": "",
+      "color": "#3b82f6"
+    }
+
+
+
+  ],
+  "areas": [
+    { "codigo": "02", "nombre": "Romana", "descripcion": "Área de pesaje y recepción", "responsable": "T001", "equiposCount": 0, "color": "#3b82f6" },
+    { "codigo": "07", "nombre": "Planta Tratamiento Efluentes", "descripcion": "Tratamiento de aguas residuales", "responsable": "T002", "equiposCount": 0, "color": "#10b981" },
+    { "codigo": "08", "nombre": "Almacén Vinaza", "descripcion": "Almacenamiento de subproductos", "responsable": "T002", "equiposCount": 0, "color": "#f59e0b" },
+    { "codigo": "10", "nombre": "Recepción Materia Prima", "descripcion": "Recepción de melaza y materias primas", "responsable": "T001", "equiposCount": 17, "color": "#ef4444" },
+    { "codigo": "12", "nombre": "Tanques Químicos", "descripcion": "Almacenamiento de productos químicos", "responsable": "T003", "equiposCount": 0, "color": "#8b5cf6" },
+    { "codigo": "20", "nombre": "Dilucion", "descripcion": "Preparación de mosto", "responsable": "T002", "equiposCount": 16, "color": "#06b6d4" },
+    { "codigo": "30", "nombre": "Fermentación", "descripcion": "Proceso de fermentación alcohólica", "responsable": "T002", "equiposCount": 24, "color": "#84cc16" },
+    { "codigo": "40", "nombre": "Destilación", "descripcion": "Destilación y rectificación", "responsable": "T002", "equiposCount": 16, "color": "#f97316" },
+    { "codigo": "50", "nombre": "Pasteurización", "descripcion": "Tratamiento térmico del alcohol", "responsable": "T002", "equiposCount": 0, "color": "#ec4899" },
+    { "codigo": "60", "nombre": "Servicios Industriales Vapor", "descripcion": "Generación y distribución de vapor", "responsable": "T003", "equiposCount": 7, "color": "#64748b" },
+    { "codigo": "61", "nombre": "Servicios Industriales Agua", "descripcion": "Tratamiento y distribución de agua", "responsable": "T003", "equiposCount": 13, "color": "#0ea5e9" },
+    { "codigo": "62", "nombre": "Servicios Industriales Torres Enfriamiento", "descripcion": "Sistema de enfriamiento industrial", "responsable": "T003", "equiposCount": 8, "color": "#14b8a6" },
+    { "codigo": "65", "nombre": "Pozos Subterráneos", "descripcion": "Extracción de agua subterránea", "responsable": "T003", "equiposCount": 4, "color": "#6366f1" },
+    { "codigo": "66", "nombre": "Tanque Subterráneo", "descripcion": "Almacenamiento subterráneo", "responsable": "T003", "equiposCount": 0, "color": "#71717a" },
+    { "codigo": "67", "nombre": "Tanque Subterráneo Administración", "descripcion": "Almacenamiento admin", "responsable": "T001", "equiposCount": 0, "color": "#a1a1aa" },
+    { "codigo": "68", "nombre": "SCI", "descripcion": "Sistema de Control Industrial", "responsable": "T004", "equiposCount": 0, "color": "#d946ef" },
+    { "codigo": "80", "nombre": "Recepción Producto Terminado", "descripcion": "Recepción de alcohol elaborado", "responsable": "T001", "equiposCount": 0, "color": "#22c55e" },
+    { "codigo": "81", "nombre": "Almacén Producto Terminado", "descripcion": "Almacenamiento de alcohol", "responsable": "T001", "equiposCount": 0, "color": "#16a34a" },
+    { "codigo": "82", "nombre": "Desnaturalización", "descripcion": "Proceso de desnaturalización", "responsable": "T002", "equiposCount": 0, "color": "#dc2626" },
+    { "codigo": "83", "nombre": "Almacén Envejecimiento", "descripcion": "Envejecimiento de alcohol", "responsable": "T001", "equiposCount": 0, "color": "#ca8a04" },
+    { "codigo": "Torres de Enfriamiento", "nombre": "Torres de Enfriamiento", "descripcion": "Torres de enfriamiento", "responsable": "T004", "equiposCount": 0, "color": "#0d9488", "tipo": "preventivo", "icono": "🗼" },
+  { "codigo": "Laboratorio", "nombre": "Laboratorio", "descripcion": "Control de calidad y análisis", "responsable": "T004", "equiposCount": 0, "color": "#0d9488", "tipo": "preventivo", "icono": "🔬" },
+  { "codigo": "Caldera", "nombre": "Caldera", "descripcion": "Generación de vapor principal", "responsable": "T003", "equiposCount": 0, "color": "#7c2d12", "tipo": "preventivo", "icono": "♨️" },
+  { "codigo": "Reactores", "nombre": "Reactores", "descripcion": "Reactores de proceso", "responsable": "T002", "equiposCount": 0, "color": "#4338ca", "tipo": "preventivo", "icono": "⚗️" },
+  { "codigo": "Administración", "nombre": "Administración y Romana", "descripcion": "Oficinas administrativas", "responsable": "T001", "equiposCount": 0, "color": "#475569", "tipo": "preventivo", "icono": "🏢" },
+  { "codigo": "Comedor", "nombre": "Comedor", "descripcion": "Área de comedor", "responsable": "T001", "equiposCount": 0, "color": "#fb923c", "tipo": "preventivo", "icono": "🍽️" },
+  { "codigo": "Cercado", "nombre": "Cercado Eléctrico", "descripcion": "Seguridad perimetral", "responsable": "T003", "equiposCount": 0, "color": "#eab308", "tipo": "preventivo", "icono": "⚡" },
+  { "codigo": "Sistema Hidroneumatico Planta", "nombre": "Sistema Hidroneumatico Planta", "descripcion": "hidroneumatico", "responsable": "T003", "equiposCount": 0, "color": "#eab308", "tipo": "preventivo", "icono": "💧" },
+  { "codigo": "Bombas del Desaireador", "nombre": "Bombas del Desaireador", "descripcion": "Desaireador", "responsable": "T003", "equiposCount": 0, "color": "#eab308", "tipo": "preventivo", "icono": "🔧" },
+  { "codigo": "Planta de Suavizacion de Agua", "nombre": "Planta de Suavizacion de Agua", "descripcion": "Planta de Agua", "responsable": "T003", "equiposCount": 0, "color": "#eab308", "tipo": "preventivo", "icono": "💧" },
+  { "codigo": "Sistema de cuba volante, alimentación de agua caliente y bombeo de vinaza", "nombre": "Sistema de cuba volante, alimentación de agua caliente y bombeo de vinaza", "descripcion": "vinaza", "responsable": "T003", "equiposCount": 0, "color": "#eab308", "tipo": "preventivo", "icono": "🛢️" },
+  { "codigo": "Dilucion", "nombre": "Dilucion", "descripcion": "Dilucion", "responsable": "T003", "equiposCount": 0, "color": "#eab308", "tipo": "preventivo", "icono": "💧" },
+  { "codigo": "Generador 1500Kva", "nombre": "Generador electrico 1500KVA", "descripcion": "generador", "responsable": "T003", "equiposCount": 0, "color": "#eab308", "tipo": "preventivo", "icono": "⚡" },
+  { "codigo": "Generador 100Kva", "nombre": "Generador electrico 100KVA", "descripcion": "generador", "responsable": "T003", "equiposCount": 0, "color": "#eab308", "tipo": "preventivo", "icono": "⚡" },
+  { "codigo": "Davey", "nombre": "Compresor Davey Inpecciones", "descripcion": "Davey", "responsable": "T003", "equiposCount": 0, "color": "#eab308", "tipo": "preventivo", "icono": "💨" },
+  { "codigo": "Nash", "nombre": "Compresor Nash Inpecciones", "descripcion": "Nash", "responsable": "T003", "equiposCount": 0, "color": "#eab308", "tipo": "preventivo", "icono": "💨" },
+  { "codigo": "Efluentes y Fosas", "nombre": "Bombas de efluentes y bombeo de melaza fosa 10 y 3", "descripcion": "Efluentes y Fosas", "responsable": "T003", "equiposCount": 0, "color": "#eab308", "tipo": "preventivo", "icono": "🛢️" },
+  { "codigo": "Despacho de producto Terminado", "nombre": "Bombas del área de despacho de producto terminado", "descripcion": "Producto Terminado", "responsable": "T003", "equiposCount": 0, "color": "#eab308", "tipo": "preventivo", "icono": "📦" },
+  { "codigo": "Quimicos y Extracciones", "nombre": "Area de químicos y resección de extracciones", "descripcion": "Quimicos y Extracciones", "responsable": "T003", "equiposCount": 0, "color": "#eab308", "tipo": "preventivo", "icono": "☣️" },
+  { "codigo": "Hidroneumatico de Administracion", "nombre": "Sistema Hidroneumático Administracion", "descripcion": "Hidroneumatico de Administracion", "responsable": "T003", "equiposCount": 0, "color": "#eab308", "tipo": "preventivo", "icono": "🏢" },
+  { "codigo": "Destileria", "nombre": "Area de Destileria", "descripcion": "Destileria", "responsable": "T003", "equiposCount": 0, "color": "#eab308", "tipo": "preventivo", "icono": "🏭" },
+  { "codigo": "Plantas de Tratamiento", "nombre": "Plantas de Tratamiento #1 y 2", "descripcion": "Plantas de Tratamiento", "responsable": "T003", "equiposCount": 0, "color": "#eab308", "tipo": "preventivo", "icono": "🏭" },
+  { "codigo": "Pozos de Agua", "nombre": "Pozos de Agua #1,2,3,4", "descripcion": "Pozos de Agua", "responsable": "T003", "equiposCount": 0, "color": "#eab308", "tipo": "preventivo", "icono": "🕳️" },
+  { "codigo": "Fermentacion", "nombre": "Fermentación", "descripcion": "Proceso de fermentación alcohólica", "responsable": "T002", "equiposCount": 24, "color": "#84cc16", "tipo": "preventivo", "icono": "🧪" }
+  ],
+
+  "equipos": [
+    {
+      "id": 1,
+      "codigo": "P-1001A",
+      "nombre": "Bomba A Melaza Cruda",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "Viking",
+      "area": "Recepción de Materia Prima",
+      "areaCodigo": "10",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Viking",
+        "modelo": "KK-32",
+        "tipo": "Paleta",
+        "caudal": 120,
+        "presion": 85,
+        "potencia": 45,
+        "rodamientoAxial": "3207 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "3207 SKF-FAG-NTN-SNR-NSK-UBC",
+        "selloMecanico": "Tipo 21, 1.5 pulg"
+      }
+    },
+    {
+      "id": 2,
+      "codigo": "M-1001A",
+      "nombre": "Motor A Melaza Cruda",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "US MOTORS",
+      "area": "Recepción de Materia Prima",
+      "areaCodigo": "10",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "US MOTORS",
+        "modelo": "",
+        "potencia": "10 HP",
+        "rpm": 3500,
+        "voltaje": "480V",
+        "intensidadNominal": 13.6,
+        "rodamientoAxial": "6208-2RS-C3",
+        "rodamientoRadial": "6207-2RS-C3"
+      }
+    },
+    {
+      "id": 3,
+      "codigo": "P-1001C",
+      "nombre": "Bomba \"C\" Melaza Cruda F3",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "Viking",
+      "area": "Recepción de Materia Prima",
+      "areaCodigo": "10",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Viking",
+        "rodamientoAxial": "5411 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "5411 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+    {
+      "id": 4,
+      "codigo": "M-1001C",
+      "nombre": "Motor C Melaza Cruda F3",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "WEG",
+      "area": "Recepción de Materia Prima",
+      "areaCodigo": "10",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "WEG",
+        "modelo": "",
+        "potencia": "20 HP",
+        "rpm": 1175,
+        "voltaje": "480V",
+        "intensidadNominal": 23.5,
+        "rodamientoAxial": "6211-2RS-C3",
+        "rodamientoRadial": "6211-2RS-C3"
+      }
+    },
+    {
+      "id": 5,
+      "codigo": "P-1001D",
+      "nombre": "Bomba \"D\" Melaza Cruda F3",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Recepción de Materia Prima",
+      "areaCodigo": "10",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Viking",
+        "rodamientoAxial": "5411 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "5411 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+    {
+      "id": 6,
+      "codigo": "M-1001D",
+      "nombre": "Motor D Melaza Cruda F3",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "GE",
+      "area": "Recepción de Materia Prima",
+      "areaCodigo": "10",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "GE",
+        "modelo": "",
+        "potencia": "20 HP",
+        "rpm": 1175,
+        "voltaje": "480V",
+        "intensidadNominal": 23.5,
+        "rodamientoAxial": "6209-2RS-C3",
+        "rodamientoRadial": "6209-2RS-C3"
+      }
+    },
+    {
+      "id": 7,
+      "codigo": "P-1005",
+      "nombre": "Bomba de Fosa de Melaza Cruda F10",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Recepción de Materia Prima",
+      "areaCodigo": "10",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Viking",
+        "rodamientoAxial": "5411 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "5411 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+    {
+      "id": 8,
+      "codigo": "M-1005",
+      "nombre": "Motor de Fosa de Melaza Cruda F10",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "GE",
+      "area": "Recepción de Materia Prima",
+      "areaCodigo": "10",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "GE",
+        "modelo": "",
+        "potencia": "15 HP",
+        "rpm": 1750,
+        "voltaje": "480V",
+        "intensidadNominal": 19.6,
+        "rodamientoAxial": "6207-2RS-C3",
+        "rodamientoRadial": "6209-2RS-C3"
+      }
+    },
+    {
+      "id": 9,
+      "codigo": "P-1035",
+      "nombre": "Bomba de Tanque de Melaza Cruda F-35",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Recepción de Materia Prima",
+      "areaCodigo": "10",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Roper",
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+    {
+      "id": 10,
+      "codigo": "M-1035",
+      "nombre": "Motor de Tanque de Melaza Cruda F-35",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "SEW EURO DRIVE",
+      "area": "Recepción de Materia Prima",
+      "areaCodigo": "10",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "SEW EURO DRIVE",
+        "modelo": "",
+        "potencia": "10 HP",
+        "rpm": 1750,
+        "voltaje": "480V",
+        "intensidadNominal": 13.6,
+        "rodamientoAxial": "6309-2RS-C3",
+        "rodamientoRadial": "6209-2RS-C3"
+      }
+    },
+    {
+      "id": 11,
+      "codigo": "M-1036",
+      "nombre": "Monobloc Bomba de Tanques de Combustible",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "SEW EURO DRIVE",
+      "area": "Recepción de Materia Prima",
+      "areaCodigo": "10",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "WEG",
+        "modelo": "",
+        "potencia": "7.5 HP",
+        "rpm": 1750,
+        "voltaje": "480V",
+        "intensidadNominal": 10.7,
+        "rodamientoAxial": "6307-ZZ",
+        "rodamientoRadial": "6206-ZZ"
+      }
+    },
+    {
+      "id": 12,
+      "codigo": "F-1",
+      "nombre": "Tanque de Almacenamiento de Melaza Cruda",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Recepción de Materia Prima",
+      "areaCodigo": "10",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 13000,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 13,
+      "codigo": "F-3",
+      "nombre": "Fosa de Almacenamiento de Melaza Cruda",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Recepción de Materia Prima",
+      "areaCodigo": "10",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 120,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 14,
+      "codigo": "F-5",
+      "nombre": "Tanque de Almacenamiento de Melaza Cruda",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Recepción de Materia Prima",
+      "areaCodigo": "10",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 1200,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 15,
+      "codigo": "F-10",
+      "nombre": "Fosa de Almacenamiento de Melaza Cruda",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Recepción de Materia Prima",
+      "areaCodigo": "10",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 120,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 16,
+      "codigo": "F-35",
+      "nombre": "Tanque de Almacenamiento de Melaza Cruda",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Recepción de Materia Prima",
+      "areaCodigo": "10",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 5400,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 17,
+      "codigo": "CMB-01",
+      "nombre": "Tanque de Combustible",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Recepción de Materia Prima",
+      "areaCodigo": "10",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 44.594,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 18,
+      "codigo": "CMB-02",
+      "nombre": "Tanque de Combustible",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Recepción de Materia Prima",
+      "areaCodigo": "10",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 44.594,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 19,
+      "codigo": "CMB-03",
+      "nombre": "Tanque de Combustible",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Recepción de Materia Prima",
+      "areaCodigo": "10",
+      "estado": "Fuera de Servicio",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 44.594,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 20,
+      "codigo": "CMB-04",
+      "nombre": "Tanque de Combustible",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Recepción de Materia Prima",
+      "areaCodigo": "10",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 44.594,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 21,
+      "codigo": "CMB-05",
+      "nombre": "Tanque de Combustible",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Recepción de Materia Prima",
+      "areaCodigo": "10",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 5,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 22,
+      "codigo": "CMB-06",
+      "nombre": "Tanque de Combustible",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Recepción de Materia Prima",
+      "areaCodigo": "10",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 12,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 23,
+      "codigo": "CMB-07",
+      "nombre": "Tanque de Combustible",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Recepción de Materia Prima",
+      "areaCodigo": "10",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 15.96,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 24,
+      "codigo": "P-2001A",
+      "nombre": "Bomba de Melaza Tanque Pulmón A",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "Viking",
+      "area": "Dilucion",
+      "areaCodigo": "20",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Viking",
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+    {
+      "id": 25,
+      "codigo": "M-2001A",
+      "nombre": "Motor de Melaza Tanque Pulmón A",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "GE",
+      "area": "Dilucion",
+      "areaCodigo": "20",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "GE",
+        "modelo": "",
+        "potencia": "7,5 HP",
+        "rpm": 3500,
+        "voltaje": "480V",
+        "intensidadNominal": 11.9,
+        "rodamientoAxial": "6208-2RS-C3",
+        "rodamientoRadial": "6206-2RS-C3"
+      }
+    },
+    {
+      "id": 26,
+      "codigo": "P-2001B",
+      "nombre": "Bomba de Melaza Tanque Pulmón B",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "Viking",
+      "area": "Dilucion",
+      "areaCodigo": "20",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Viking",
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+    {
+      "id": 27,
+      "codigo": "M-2001B",
+      "nombre": "Motor de Melaza Tanque Pulmón B",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "US MOTORS",
+      "area": "Dilucion",
+      "areaCodigo": "20",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "US MOTORS",
+        "modelo": "",
+        "potencia": "10 HP",
+        "rpm": 3500,
+        "voltaje": "480V",
+        "intensidadNominal": 20.3,
+        "rodamientoAxial": "6208-2RS-C3",
+        "rodamientoRadial": "6309-2RS-C3"
+      }
+    },
+    {
+      "id": 28,
+      "codigo": "P-2002",
+      "nombre": "Bomba de Agua para Dilucion",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "N/A",
+      "area": "Dilucion",
+      "areaCodigo": "20",
+      "estado": "Fuera de Servicio",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "N/A",
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+    {
+      "id": 29,
+      "codigo": "M-2002",
+      "nombre": "Motor de Agua para Dilucion",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "N/A",
+      "area": "Dilucion",
+      "areaCodigo": "20",
+      "estado": "Fuera de Servicio",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "N/A",
+        "modelo": "",
+        "potencia": "N/A",
+        "rpm": 0,
+        "voltaje": "N/A",
+        "intensidadNominal": 0,
+        "rodamientoAxial": "N/A",
+        "rodamientoRadial": "N/A"
+      }
+    },
+    {
+      "id": 30,
+      "codigo": "P-2003A",
+      "nombre": "Bomba de Melaza Diluida A F-9",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "Goulds",
+      "area": "Dilucion",
+      "areaCodigo": "20",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Goulds",
+        "rodamientoAxial": "3309 C3 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "6309 2RS1/C3 SKF-FAG-NTN-SNR-NSK-UB"
+      }
+    },
+    {
+      "id": 31,
+      "codigo": "M-2003A",
+      "nombre": "Motor de Melaza Diluida A F-9",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "N/A",
+      "area": "Dilucion",
+      "areaCodigo": "20",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "N/A",
+        "modelo": "",
+        "potencia": "15 HP",
+        "rpm": 1750,
+        "voltaje": "",
+        "intensidadNominal": 20.3,
+        "rodamientoAxial": "6309-2RS-C3",
+        "rodamientoRadial": "6309-2RS-C3"
+      }
+    },
+    {
+      "id": 32,
+      "codigo": "P-2003B",
+      "nombre": "Bomba de Melaza Diluida B F-20",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "Goulds",
+      "area": "Dilucion",
+      "areaCodigo": "20",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Goulds",
+        "rodamientoAxial": "3309 C3 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "6309 2RS1/C3 SKF-FAG-NTN-SNR-NSK-UB"
+      }
+    },
+    {
+      "id": 33,
+      "codigo": "M-2003B",
+      "nombre": "Motor de Melaza Diluida B F-20",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "US MOTORS",
+      "area": "Dilucion",
+      "areaCodigo": "20",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "US MOTORS",
+        "modelo": "",
+        "potencia": "15 HP",
+        "rpm": 1750,
+        "voltaje": "",
+        "intensidadNominal": 20.3,
+        "rodamientoAxial": "6207-2Z-J/C3",
+        "rodamientoRadial": "6309-2Z-J/C3"
+      }
+    },
+    {
+      "id": 34,
+      "codigo": "TR-01",
+      "nombre": "Tanque Romana",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Dilucion",
+      "areaCodigo": "20",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 30,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 35,
+      "codigo": "TP-01",
+      "nombre": "Tanque Pulmon",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Dilucion",
+      "areaCodigo": "20",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 70,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 36,
+      "codigo": "F-6",
+      "nombre": "Tanque de Agua Para Diluir",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Dilucion",
+      "areaCodigo": "20",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 11.68,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 37,
+      "codigo": "F-9",
+      "nombre": "Tanque Dilutor F-9",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Dilucion",
+      "areaCodigo": "20",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 48.5,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 38,
+      "codigo": "F-20",
+      "nombre": "Tanque Dilutor F-20",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Dilucion",
+      "areaCodigo": "20",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 38,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 39,
+      "codigo": "F-16",
+      "nombre": "Tanque de Pie de Cuba F-16",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Dilucion",
+      "areaCodigo": "20",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 0.08,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 40,
+      "codigo": "P-3001",
+      "nombre": "Bomba de Cuba F12-1",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "Goulds",
+      "area": "Fermentacion",
+      "areaCodigo": "30",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Goulds",
+        "rodamientoAxial": "3309 C3 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "6309 2RS1/C3 SKF-FAG-NTN-SNR-NSK-UB"
+      }
+    },
+    {
+      "id": 41,
+      "codigo": "M-3001",
+      "nombre": "Motor de Bomba de Cuba F12-1",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "US MOTORS",
+      "area": "Fermentacion",
+      "areaCodigo": "30",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "US MOTORS",
+        "modelo": "",
+        "potencia": "40 HP",
+        "rpm": 3500,
+        "voltaje": "",
+        "intensidadNominal": 49.7,
+        "rodamientoAxial": "6211-2Z-J/C3",
+        "rodamientoRadial": "6311-2Z-J/C3"
+      }
+    },
+    {
+      "id": 42,
+      "codigo": "P-3002",
+      "nombre": "Bomba de Cuba F12-2",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "Goulds",
+      "area": "Fermentacion",
+      "areaCodigo": "30",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Goulds",
+        "rodamientoAxial": "3309 C3 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "6309 2RS1/C3 SKF-FAG-NTN-SNR-NSK-UB"
+      }
+    },
+    {
+      "id": 43,
+      "codigo": "M-3002",
+      "nombre": "Motor de Bomba de Cuba F12-2",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "US MOTORS",
+      "area": "Fermentacion",
+      "areaCodigo": "30",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "US MOTORS",
+        "modelo": "",
+        "potencia": "40 HP",
+        "rpm": 3500,
+        "voltaje": "",
+        "intensidadNominal": 49.7,
+        "rodamientoAxial": "6211-2Z-J/C3",
+        "rodamientoRadial": "6311-2Z-J/C3"
+      }
+    },
+    {
+      "id": 44,
+      "codigo": "P-3003",
+      "nombre": "Bomba de Cuba F12-3",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "Goulds",
+      "area": "Fermentacion",
+      "areaCodigo": "30",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Goulds",
+        "rodamientoAxial": "6311 C3 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "6211 2RS1/C3 SKF-FAG-NTN-SNR-NSK-UB"
+      }
+    },
+    {
+      "id": 45,
+      "codigo": "M-3003",
+      "nombre": "Motor de Bomba de Cuba F12-3",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "US MOTORS",
+      "area": "Fermentacion",
+      "areaCodigo": "30",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "US MOTORS",
+        "modelo": "",
+        "potencia": "40 HP",
+        "rpm": 3500,
+        "voltaje": "",
+        "intensidadNominal": 49.7,
+        "rodamientoAxial": "6211-2Z-J/C3",
+        "rodamientoRadial": "6311-2Z-J/C3"
+      }
+    },
+    {
+      "id": 46,
+      "codigo": "P-3004",
+      "nombre": "Bomba de Cuba F12-4",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "Goulds",
+      "area": "Fermentacion",
+      "areaCodigo": "30",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Goulds",
+        "rodamientoAxial": "6309 C3 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "3309 2RS1/C3 SKF-FAG-NTN-SNR-NSK-UB"
+      }
+    },
+    {
+      "id": 47,
+      "codigo": "M-3004",
+      "nombre": "Motor de Bomba de Cuba F12-4",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "Baldor",
+      "area": "Fermentacion",
+      "areaCodigo": "30",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Baldor",
+        "modelo": "",
+        "potencia": "30 HP",
+        "rpm": 3500,
+        "voltaje": "",
+        "intensidadNominal": 39,
+        "rodamientoAxial": "6211-2Z-J/C3",
+        "rodamientoRadial": "6311-2Z-J/C3"
+      }
+    },
+    {
+      "id": 48,
+      "codigo": "P-3005",
+      "nombre": "Bomba de Cuba F12-5",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "Goulds",
+      "area": "Fermentacion",
+      "areaCodigo": "30",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Goulds",
+        "rodamientoAxial": "6309 C3 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "3309 2RS1/C3 SKF-FAG-NTN-SNR-NSK-UB"
+      }
+    },
+    {
+      "id": 49,
+      "codigo": "M-3005",
+      "nombre": "Motor de Bomba de Cuba F12-5",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "US MOTORS",
+      "area": "Fermentacion",
+      "areaCodigo": "30",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "US MOTORS",
+        "modelo": "",
+        "potencia": "40 HP",
+        "rpm": 3500,
+        "voltaje": "",
+        "intensidadNominal": 49.7,
+        "rodamientoAxial": "6211-2Z-J/C3",
+        "rodamientoRadial": "6311-2Z-J/C3"
+      }
+    },
+    {
+      "id": 50,
+      "codigo": "P-3006",
+      "nombre": "Bomba de Cuba F12-6",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "Goulds",
+      "area": "Fermentacion",
+      "areaCodigo": "30",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Goulds",
+        "rodamientoAxial": "6309 C3 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "3309 2RS1/C3 SKF-FAG-NTN-SNR-NSK-UB"
+      }
+    },
+    {
+      "id": 51,
+      "codigo": "M-3006",
+      "nombre": "Motor de Bomba de Cuba F12-6",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "US MOTORS",
+      "area": "Fermentacion",
+      "areaCodigo": "30",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "US MOTORS",
+        "modelo": "",
+        "potencia": "40 HP",
+        "rpm": 3500,
+        "voltaje": "",
+        "intensidadNominal": 49.7,
+        "rodamientoAxial": "6211-2Z-J/C3",
+        "rodamientoRadial": "6311-2Z-J/C3"
+      }
+    },
+    {
+      "id": 52,
+      "codigo": "P-3009",
+      "nombre": "Bomba de Cuba F12-9",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "Goulds",
+      "area": "Fermentacion",
+      "areaCodigo": "30",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Goulds",
+        "rodamientoAxial": "6309 C3 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "3309 2RS1/C3 SKF-FAG-NTN-SNR-NSK-UB"
+      }
+    },
+    {
+      "id": 53,
+      "codigo": "M-3009",
+      "nombre": "Motor de Bomba de Cuba F12-9",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "",
+      "area": "Fermentacion",
+      "areaCodigo": "30",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "modelo": "",
+        "potencia": "40 HP",
+        "rpm": 3500,
+        "voltaje": "",
+        "intensidadNominal": 25.6,
+        "rodamientoAxial": "6309-2Z-J/C3",
+        "rodamientoRadial": "6309-2Z-J/C3"
+      }
+    },
+    {
+      "id": 56,
+      "codigo": "P-3010",
+      "nombre": "Bomba de Nutrientes",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Fermentacion",
+      "areaCodigo": "30",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Goulds",
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+    {
+      "id": 57,
+      "codigo": "M-3010",
+      "nombre": "Motor de Bomba de Nutrientes",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "Marathon Electric",
+      "area": "Fermentacion",
+      "areaCodigo": "30",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "modelo": "",
+        "potencia": "5 HP",
+        "rpm": 3500,
+        "voltaje": "",
+        "intensidadNominal": 7.4,
+        "rodamientoAxial": "6206-2RS-C3",
+        "rodamientoRadial": "6205-2RS-C3"
+      }
+    },
+    {
+      "id": 58,
+      "codigo": "F-15",
+      "nombre": "Tanque de Marmita",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Fermentacion",
+      "areaCodigo": "30",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 1.1,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 59,
+      "codigo": "F-14",
+      "nombre": "Tanque Pre-Semillero",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Fermentacion",
+      "areaCodigo": "30",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 4.7,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 60,
+      "codigo": "F-13A",
+      "nombre": "Tanque Semillero F-13A",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Fermentacion",
+      "areaCodigo": "30",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 53,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 61,
+      "codigo": "F-13B",
+      "nombre": "Tanque Semillero F-13B",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Fermentacion",
+      "areaCodigo": "30",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 53,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 62,
+      "codigo": "F12-1",
+      "nombre": "Cuba Fermentativa F12-1",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Fermentacion",
+      "areaCodigo": "30",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 250,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 63,
+      "codigo": "F12-2",
+      "nombre": "Cuba Fermentativa F12-2",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Fermentacion",
+      "areaCodigo": "30",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 250,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 64,
+      "codigo": "F12-3",
+      "nombre": "Cuba Fermentativa F12-3",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Fermentacion",
+      "areaCodigo": "30",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 250,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 65,
+      "codigo": "F12-4",
+      "nombre": "Cuba Fermentativa F12-4",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Fermentacion",
+      "areaCodigo": "30",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 250,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 66,
+      "codigo": "F12-5",
+      "nombre": "Cuba Fermentativa F12-5",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Fermentacion",
+      "areaCodigo": "30",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 250,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 67,
+      "codigo": "F12-6",
+      "nombre": "Cuba Fermentativa F12-6",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Fermentacion",
+      "areaCodigo": "30",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 250,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 68,
+      "codigo": "F12-8",
+      "nombre": "Cuba Fermentativa F12-8",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Fermentación",
+      "areaCodigo": "30",
+      "estado": "Fuera de Servicio",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 250,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 69,
+      "codigo": "F12-9",
+      "nombre": "Cuba Fermentativa F12-9",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Fermentacion",
+      "areaCodigo": "30",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 250,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 70,
+      "codigo": "F-19",
+      "nombre": "Tanque de Nutrientes",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Fermentación",
+      "areaCodigo": "30",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 1.1,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 71,
+      "codigo": "P-4001",
+      "nombre": "Bomba del Tanque T",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+    {
+      "id": 72,
+      "codigo": "M-4001",
+      "nombre": "Motor del Tanque T",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "ASEA",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "modelo": "",
+        "potencia": "2 HP",
+        "rpm": 3500,
+        "voltaje": "",
+        "intensidadNominal": 3.6,
+        "rodamientoAxial": "6205-2RS/C3",
+        "rodamientoRadial": "6203-2RS/C3"
+      }
+    },
+    {
+      "id": 73,
+      "codigo": "P-4009",
+      "nombre": "Bomba del Tanque 115",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Fuera de Servicio",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+    {
+      "id": 74,
+      "codigo": "M-4009",
+      "nombre": "Motor del Tanque 115",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Fuera de Servicio",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "modelo": "",
+        "potencia": "",
+        "rpm": 0,
+        "voltaje": "",
+        "intensidadNominal": 0,
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+    {
+      "id": 75,
+      "codigo": "P-4004",
+      "nombre": "Bomba de Soda CIP",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Fuera de Servicio",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+    {
+      "id": 76,
+      "codigo": "M-4004",
+      "nombre": "Motor de Soda CIP",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Fuera de Servicio",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "modelo": "",
+        "potencia": "",
+        "rpm": 0,
+        "voltaje": "",
+        "intensidadNominal": 8.79,
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+    {
+      "id": 77,
+      "codigo": "P-4007A",
+      "nombre": "Bomba de Cuba Volante A",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "Goulds",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Goulds",
+        "rodamientoAxial": "6309 2RS1/C3 SKF-FAG-NTN-ANR-NSK-UBC",
+        "rodamientoRadial": "3309 C3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+    {
+      "id": 78,
+      "codigo": "M-4007A",
+      "nombre": "Motor de Cuba Volante A",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "US MOTORS",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "US MOTORS",
+        "modelo": "",
+        "potencia": "20 HP",
+        "rpm": 1750,
+        "voltaje": "",
+        "intensidadNominal": 22.4,
+        "rodamientoAxial": "6309 2RS1/C3 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "6309 2RS1/C3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+    {
+      "id": 79,
+      "codigo": "P-4007B",
+      "nombre": "Bomba de Cuba Volante B",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "Goulds",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Goulds",
+        "rodamientoAxial": "6309 2RS1/C3 SKF-FAG-NTN-ANR-NSK-UBC",
+        "rodamientoRadial": "3309 C3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+    {
+      "id": 80,
+      "codigo": "M-4007B",
+      "nombre": "Motor de Cuba Volante B",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "US MOTORS",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "US MOTORS",
+        "modelo": "",
+        "potencia": "20 HP",
+        "rpm": 1750,
+        "voltaje": "",
+        "intensidadNominal": 22.4,
+        "rodamientoAxial": "6309 2RS1/C3 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "6309 2RS1/C3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+    {
+      "id": 81,
+      "codigo": "P-4008A",
+      "nombre": "Bomba de Tanque D17C, D18 y D17G A",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "Goulds",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Goulds",
+        "rodamientoAxial": "6309 2RS1/C3 SKF-FAG-NTN-ANR-NSK-UBC",
+        "rodamientoRadial": "3309 C3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+    {
+      "id": 82,
+      "codigo": "M-4008A",
+      "nombre": "Motor de Tanque D17C, D18 y D17G A",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "US MOTORS",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "US MOTORS",
+        "modelo": "",
+        "potencia": "5 HP",
+        "rpm": 1750,
+        "voltaje": "",
+        "intensidadNominal": 8.79,
+        "rodamientoAxial": "6206-JC3",
+        "rodamientoRadial": "6205-JC3"
+      }
+    },
+    {
+      "id": 83,
+      "codigo": "P-4008B",
+      "nombre": "Bomba de Tanque D17C, D18 y D17G B",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "Goulds",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Goulds",
+        "rodamientoAxial": "6309 2RS1/C3 SKF-FAG-NTN-ANR-NSK-UBC",
+        "rodamientoRadial": "3309 C3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+    {
+      "id": 84,
+      "codigo": "M-4008B",
+      "nombre": "Motor de Tanque D17C, D18 y D17G B",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "US MOTORS",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "US MOTORS",
+        "modelo": "",
+        "potencia": "5 HP",
+        "rpm": 3550,
+        "voltaje": "",
+        "intensidadNominal": 5.1,
+        "rodamientoAxial": "6206-JC3",
+        "rodamientoRadial": "6205-JC3"
+      }
+    },
+    {
+      "id": 85,
+      "codigo": "P-4027A",
+      "nombre": "Bomba Flemaza A",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "Goulds",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Goulds",
+        "rodamientoAxial": "6309 2RS1/C3 SKF-FAG-NTN-ANR-NSK-UBC",
+        "rodamientoRadial": "3309 C3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+    {
+      "id": 86,
+      "codigo": "M-4027A",
+      "nombre": "Motor de Flemaza A",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "WEG",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "WEG",
+        "modelo": "",
+        "potencia": "10 HP",
+        "rpm": 1750,
+        "voltaje": "",
+        "intensidadNominal": 12.7,
+        "rodamientoAxial": "6308 2RS-C3",
+        "rodamientoRadial": "6207 2RS-C3"
+      }
+    },
+    {
+      "id": 87,
+      "codigo": "P-4027B",
+      "nombre": "Bomba Flemaza B",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "Goulds",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Goulds",
+        "rodamientoAxial": "6309 2RS1/C3 SKF-FAG-NTN-ANR-NSK-UBC",
+        "rodamientoRadial": "3309 C3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+    {
+      "id": 88,
+      "codigo": "M-4027B",
+      "nombre": "Motor de Flemaza B",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "WEG",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "WEG",
+        "modelo": "",
+        "potencia": "10 HP",
+        "rpm": 1750,
+        "voltaje": "",
+        "intensidadNominal": 12.7,
+        "rodamientoAxial": "6308 2RS-C3",
+        "rodamientoRadial": "6207 2RS-C3"
+      }
+    },
+    {
+      "id": 89,
+      "codigo": "P-4025A",
+      "nombre": "Bomba de Tanquilla de Vinaza A",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "Goulds",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Goulds",
+        "rodamientoAxial": "6207 2RS1/C3 SKF-FAG-NTN-ANR-NSK-UBC",
+        "rodamientoRadial": "3306 C3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+    {
+      "id": 90,
+      "codigo": "M-4025A",
+      "nombre": "Motor de Tanquilla de Vinaza A",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "US MOTORS",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "US MOTORS",
+        "modelo": "",
+        "potencia": "10 HP",
+        "rpm": 3550,
+        "voltaje": "",
+        "intensidadNominal": 11.8,
+        "rodamientoAxial": "6208 J/C3",
+        "rodamientoRadial": "6206 J/C3"
+      }
+    },
+    {
+      "id": 91,
+      "codigo": "P-4025B",
+      "nombre": "Bomba de Tanquilla de Vinaza B",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "Goulds",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Goulds",
+        "rodamientoAxial": "6207 2RS1/C3 SKF-FAG-NTN-ANR-NSK-UBC",
+        "rodamientoRadial": "3306 C3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+    {
+      "id": 92,
+      "codigo": "M-4025B",
+      "nombre": "Motor de Tanquilla de Vinaza B",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "SIEMENS",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "SIEMENS",
+        "modelo": "",
+        "potencia": "10 HP",
+        "rpm": 3550,
+        "voltaje": "",
+        "intensidadNominal": 12.4,
+        "rodamientoAxial": "6208 J/C3",
+        "rodamientoRadial": "6207 J/C3"
+      }
+    },
+    {
+      "id": 93,
+      "codigo": "TV-01",
+      "nombre": "Tanquilla de Vinaza",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 9.5,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 94,
+      "codigo": "CJA",
+      "nombre": "Caja de Agua",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 50,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 95,
+      "codigo": "FF-6002",
+      "nombre": "Ventilador de la Caldera A",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "WEG",
+      "area": "Servicios Industriales Vapor",
+      "areaCodigo": "60",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "WEG",
+        "modelo": "",
+        "potencia": "30 HP",
+        "rpm": 1750,
+        "voltaje": "",
+        "intensidadNominal": 39,
+        "rodamientoAxial": "6309 2RS1/C3 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "6209 2RS1/C3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+    {
+      "id": 96,
+      "codigo": "P-6005A",
+      "nombre": "Bomba de Alimentación de Caldera A",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "KSB",
+      "area": "Servicios Industriales Vapor",
+      "areaCodigo": "60",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "KSB",
+        "rodamientoAxial": "6404 C3 FAG",
+        "rodamientoRadial": "NU 207 K/C3 FAG2"
+      }
+    },
+    {
+      "id": 97,
+      "codigo": "M-6005A",
+      "nombre": "Motor de Alimentación de Caldera A",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "SIEMENS",
+      "area": "Servicios Industriales Vapor",
+      "areaCodigo": "60",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "SIEMENS",
+        "modelo": "",
+        "potencia": "75 HP",
+        "rpm": 3550,
+        "voltaje": "",
+        "intensidadNominal": 86.5,
+        "rodamientoAxial": "6212-2RS/C3",
+        "rodamientoRadial": "6212-2RS/C3"
+      }
+    },
+    {
+      "id": 98,
+      "codigo": "P-6005B",
+      "nombre": "Bomba de Alimentación de Caldera B",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "KSB",
+      "area": "Servicios Industriales Vapor",
+      "areaCodigo": "60",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "KSB",
+        "rodamientoAxial": "6404 C3 FAG",
+        "rodamientoRadial": "NU 207 K/C3 FAG2"
+      }
+    },
+    {
+      "id": 99,
+      "codigo": "M-6005B",
+      "nombre": "Motor de Alimentación de Caldera A",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "WEG",
+      "area": "Servicios Industriales Vapor",
+      "areaCodigo": "60",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "WEG",
+        "modelo": "",
+        "potencia": "75 HP",
+        "rpm": 3550,
+        "voltaje": "",
+        "intensidadNominal": 86.5,
+        "rodamientoAxial": "6314/C3",
+        "rodamientoRadial": "6314/C3"
+      }
+    },
+    {
+      "id": 100,
+      "codigo": "CP-6003",
+      "nombre": "Compresor Nash",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "Electric Motor",
+      "area": "Servicios Industriales Vapor",
+      "areaCodigo": "60",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Electric Motor",
+        "modelo": "",
+        "potencia": "",
+        "rpm": 0,
+        "voltaje": "",
+        "intensidadNominal": 88.9,
+        "rodamientoAxial": "22312 ES-C3 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "3302 A/C3"
+      }
+    },
+    {
+      "id": 101,
+      "codigo": "CP-6003",
+      "nombre": "Motor Compresor Nash",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "Electric Motor",
+      "area": "Servicios Industriales Vapor",
+      "areaCodigo": "60",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Electric Motor",
+        "modelo": "",
+        "potencia": "75 HP",
+        "rpm": 1750,
+        "voltaje": "",
+        "intensidadNominal": 0,
+        "rodamientoAxial": "6314-2RS-C3",
+        "rodamientoRadial": "6314-2RS-C3"
+      }
+    },
+    {
+      "id": 102,
+      "codigo": "CP-6004",
+      "nombre": "Compresor Davey",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "",
+      "area": "Servicios Industriales Vapor",
+      "areaCodigo": "60",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "modelo": "",
+        "potencia": "",
+        "rpm": 0,
+        "voltaje": "",
+        "intensidadNominal": 66,
+        "rodamientoAxial": "22312 ES-C3 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "3302 A/C3"
+      }
+    },
+    {
+      "id": 103,
+      "codigo": "P-6101A",
+      "nombre": "Bomba de Agua Suave A",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "Goulds",
+      "area": "Servicios Industriales Agua",
+      "areaCodigo": "61",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Goulds",
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+    {
+      "id": 104,
+      "codigo": "M-6101A",
+      "nombre": "Motor de Agua Suave A",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "US MOTOR",
+      "area": "Servicios Industriales Agua",
+      "areaCodigo": "61",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "US MOTOR",
+        "modelo": "",
+        "potencia": "10 HP",
+        "rpm": 1750,
+        "voltaje": "",
+        "intensidadNominal": 9.6,
+        "rodamientoAxial": "6208-2Z-J/C3",
+        "rodamientoRadial": "6206-2Z-J/C3"
+      }
+    },
+    {
+      "id": 105,
+      "codigo": "P-6101B",
+      "nombre": "Bomba de Agua Suave B",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "Goulds",
+      "area": "Servicios Industriales Agua",
+      "areaCodigo": "61",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Goulds",
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+    {
+      "id": 106,
+      "codigo": "M-6101B",
+      "nombre": "Motor de Agua Suave B",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "US MOTOR",
+      "area": "Servicios Industriales Agua",
+      "areaCodigo": "61",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "US MOTOR",
+        "modelo": "",
+        "potencia": "7.5 HP",
+        "rpm": 1750,
+        "voltaje": "",
+        "intensidadNominal": 12.4,
+        "rodamientoAxial": "6208-2Z-J/C3",
+        "rodamientoRadial": "6206-2Z-J/C3"
+      }
+    },
+    {
+      "id": 107,
+      "codigo": "P-6102A",
+      "nombre": "Bomba A de Agua Suave al Desaireador",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "Worthington",
+      "area": "Servicios Industriales Agua",
+      "areaCodigo": "61",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Worthington",
+        "rodamientoAxial": "6307 2RS/C3 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "6307 2RS/C3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+    {
+      "id": 108,
+      "codigo": "M-6102A",
+      "nombre": "Motor de Bomba A de Agua Suave al Desaireador",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "US MOTOR",
+      "area": "Servicios Industriales Agua",
+      "areaCodigo": "61",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "US MOTOR",
+        "modelo": "",
+        "potencia": "10 HP",
+        "rpm": 3500,
+        "voltaje": "",
+        "intensidadNominal": 11.4,
+        "rodamientoAxial": "6308-2RS/C3",
+        "rodamientoRadial": "6306-2RS/C3"
+      }
+    },
+    {
+      "id": 109,
+      "codigo": "P-6102B",
+      "nombre": "Bomba B de Agua Suave al Desaireador",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "Worthington",
+      "area": "Servicios Industriales Agua",
+      "areaCodigo": "61",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Worthington",
+        "rodamientoAxial": "6307 2RS/C3 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "6307 2RS/C3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+    {
+      "id": 110,
+      "codigo": "M-6102B",
+      "nombre": "Motor de Bomba B de Agua Suave al Desaireador",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "US MOTOR",
+      "area": "Servicios Industriales Agua",
+      "areaCodigo": "61",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "US MOTOR",
+        "modelo": "",
+        "potencia": "10 HP",
+        "rpm": 3500,
+        "voltaje": "",
+        "intensidadNominal": 11.4,
+        "rodamientoAxial": "6308-2RS/C3",
+        "rodamientoRadial": "6306-2RS/C3"
+      }
+    },
+    {
+      "id": 111,
+      "codigo": "T-6103",
+      "nombre": "Motor Sin Fin de Sal",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "",
+      "area": "Servicios Industriales Agua",
+      "areaCodigo": "61",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "modelo": "",
+        "potencia": "",
+        "rpm": 0,
+        "voltaje": "",
+        "intensidadNominal": 0,
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+    {
+      "id": 112,
+      "codigo": "T-SAL",
+      "nombre": "Tanque de Sal",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Servicios Insutriales de Agua",
+      "areaCodigo": "61",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 7.4,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 113,
+      "codigo": "S1",
+      "nombre": "Suavizador 1",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Servicios Insutriales de Agua",
+      "areaCodigo": "61",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 9.9,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 114,
+      "codigo": "S2",
+      "nombre": "Suavizador 2",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Servicios Insutriales de Agua",
+      "areaCodigo": "61",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 9.9,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 115,
+      "codigo": "P1",
+      "nombre": "Pulidor 1",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Servicios Insutriales de Agua",
+      "areaCodigo": "61",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 2.2,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 116,
+      "codigo": "P2",
+      "nombre": "Pulidor 2",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Servicios Insutriales de Agua",
+      "areaCodigo": "61",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 2.2,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 117,
+      "codigo": "F1",
+      "nombre": "Filtro 1",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Servicios Insutriales de Agua",
+      "areaCodigo": "61",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 4.5,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 118,
+      "codigo": "F2",
+      "nombre": "Filtro 2",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Servicios Insutriales de Agua",
+      "areaCodigo": "61",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 4.5,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 119,
+      "codigo": "TAS-01",
+      "nombre": "Tanque de Agua de Almacén a la Caldera",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Servicios Insutriales de Agua",
+      "areaCodigo": "61",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 0,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 120,
+      "codigo": "TAS-02",
+      "nombre": "Tanque de Agua Suave",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Servicios Insutriales de Agua",
+      "areaCodigo": "61",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 132,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+    {
+      "id": 121,
+      "codigo": "FF-6201",
+      "nombre": "Ventilador 1 de Torre de Enfriamiento Grande",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "US MOTOR",
+      "area": "Servicios Industriales Torres de Enfriamiento",
+      "areaCodigo": "62",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "US MOTOR",
+        "modelo": "",
+        "potencia": "",
+        "rpm": 0,
+        "voltaje": "",
+        "intensidadNominal": 48,
+        "rodamientoAxial": "6312 2RS/C3 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "6311 2RS/C3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+    {
+      "id": 122,
+      "codigo": "FF-6202",
+      "nombre": "Ventilador 2 de Torre de Enfriamiento Grande",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "WEG",
+      "area": "Servicios Industriales Torres de Enfriamiento",
+      "areaCodigo": "62",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "WEG",
+        "modelo": "",
+        "potencia": "",
+        "rpm": 0,
+        "voltaje": "",
+        "intensidadNominal": 48,
+        "rodamientoAxial": "6312 2RS/C3 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "6212 2RS/C3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+    {
+      "id": 123,
+      "codigo": "FF-6203",
+      "nombre": "Ventilador Torre de Enfriamiento de Fermentación",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "Voges",
+      "area": "Servicios Industriales Torres de Enfriamiento",
+      "areaCodigo": "62",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Voges",
+        "modelo": "",
+        "potencia": "",
+        "rpm": 0,
+        "voltaje": "",
+        "intensidadNominal": 48,
+        "rodamientoAxial": "6312 2RS/C3 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "6312 2RS/C3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+    {
+      "id": 124,
+      "codigo": "FF-6204",
+      "nombre": "Ventilador Torre de Enfriamiento Auxiliar",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "Catalogo",
+      "area": "Servicios Industriales Torres de Enfriamiento",
+      "areaCodigo": "62",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Catalogo",
+        "modelo": "",
+        "potencia": "30 HP",
+        "rpm": 1180,
+        "voltaje": "",
+        "intensidadNominal": 29.5,
+        "rodamientoAxial": "6311 2RS/C3 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "6311 2RS/C3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+    {
+      "id": 125,
+      "codigo": "P-6224A",
+      "nombre": "Bomba de Agua de Enfriamiento A",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "KSB",
+      "area": "Servicios Industriales Torres de Enfriamiento",
+      "areaCodigo": "62",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "KSB",
+        "rodamientoAxial": "3313 A SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "6313 2RS/C3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+    {
+      "id": 126,
+      "codigo": "M-6224A",
+      "nombre": "Motor de Agua de Enfriamiento A",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "WEG",
+      "area": "Servicios Industriales Torres de Enfriamiento",
+      "areaCodigo": "62",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "WEG",
+        "modelo": "",
+        "potencia": "75 HP",
+        "rpm": 1750,
+        "voltaje": "",
+        "intensidadNominal": 88,
+        "rodamientoAxial": "6314 2Z/C3 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "6314 2Z/C3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+    {
+      "id": 127,
+      "codigo": "P-6224B",
+      "nombre": "Bomba de Agua de Enfriamiento B",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "KSB",
+      "area": "Servicios Industriales Torres de Enfriamiento",
+      "areaCodigo": "62",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "KSB",
+        "rodamientoAxial": "3313 A SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "6313 2RS/C3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+    {
+      "id": 128,
+      "codigo": "M-6224B",
+      "nombre": "Motor de Agua de Enfriamiento B",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "WEG",
+      "area": "Servicios Industriales Torres de Enfriamiento",
+      "areaCodigo": "62",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "WEG",
+        "modelo": "",
+        "potencia": "75 HP",
+        "rpm": 1750,
+        "voltaje": "",
+        "intensidadNominal": 88,
+        "rodamientoAxial": "6314 2Z/C3 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "6314 2Z/C3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+    {
+      "id": 129,
+      "codigo": "P-6224C",
+      "nombre": "Bomba de Agua de Enfriamiento C",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "KSB",
+      "area": "Servicios Industriales Torres de Enfriamiento",
+      "areaCodigo": "62",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "KSB",
+        "rodamientoAxial": "3313 A SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "6313 2RS/C3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+    {
+      "id": 130,
+      "codigo": "M-6224C",
+      "nombre": "Motor de Agua de Enfriamiento C",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "WEG",
+      "area": "Servicios Industriales Torres de Enfriamiento",
+      "areaCodigo": "62",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "WEG",
+        "modelo": "",
+        "potencia": "75 HP",
+        "rpm": 1750,
+        "voltaje": "",
+        "intensidadNominal": 88,
+        "rodamientoAxial": "6314 2Z/C3 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "6314 2Z/C3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+    {
+      "id": 131,
+      "codigo": "P-6224D",
+      "nombre": "Bomba de Agua de Enfriamiento D",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "KSB",
+      "area": "Servicios Industriales Torres de Enfriamiento",
+      "areaCodigo": "62",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "KSB",
+        "rodamientoAxial": "3313 A SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "6313 2RS/C3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+    {
+      "id": 132,
+      "codigo": "M-6224D",
+      "nombre": "Motor de Agua de Enfriamiento D",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "CROMPTOM GRAVES",
+      "area": "Servicios Industriales Torres de Enfriamiento",
+      "areaCodigo": "62",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "CROMPTON GRAVES",
+        "modelo": "",
+        "potencia": "75 HP",
+        "rpm": 1750,
+        "voltaje": "",
+        "intensidadNominal": 0,
+        "rodamientoAxial": "6313 2RS/C3 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "6313 2RS/C3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+    {
+      "id": 133,
+      "codigo": "P-6501",
+      "nombre": "Bomba de Pozo 1",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Pozos Subterraneos",
+      "areaCodigo": "65",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+    {
+      "id": 134,
+      "codigo": "P-6502",
+      "nombre": "Bomba de Pozo 2",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Pozos Subterraneos",
+      "areaCodigo": "65",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+    {
+      "id": 135,
+      "codigo": "P-6503",
+      "nombre": "Bomba de Pozo 3",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Pozos Subterraneos",
+      "areaCodigo": "65",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+    {
+      "id": 136,
+      "codigo": "P-6504",
+      "nombre": "Bomba de Pozo 4",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Pozos Subterraneos",
+      "areaCodigo": "65",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+    {
+      "id": 137,
+      "codigo": "P-6605",
+      "nombre": "Bomba Hidroneumatico A (Monobloc)",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "",
+      "area": "Tanque Subterraneo",
+      "areaCodigo": "66",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "modelo": "",
+        "potencia": "25 HP",
+        "rpm": 3500,
+        "voltaje": "",
+        "intensidadNominal": 30,
+        "rodamientoAxial": "6309 2RS/C3 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "6309 2RS/C3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+    {
+      "id": 138,
+      "codigo": "P-6606",
+      "nombre": "Bomba Hidroneumatico B (Monobloc)",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "US MOTORS",
+      "area": "Tanque Subterraneo",
+      "areaCodigo": "66",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "US MOTORS",
+        "modelo": "",
+        "potencia": "25 HP",
+        "rpm": 3500,
+        "voltaje": "",
+        "intensidadNominal": 28,
+        "rodamientoAxial": "6310-2Z-J/C3",
+        "rodamientoRadial": "6207-2Z-J/C3"
+      }
+    },
+    {
+      "id": 139,
+      "codigo": "P-6607",
+      "nombre": "Bomba Hidroneumatico C",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Tanque Subterraneo",
+      "areaCodigo": "65",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+    {
+      "id": 140,
+      "codigo": "P-6608",
+      "nombre": "Bomba Hidroneumatico D",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Pozos Subterraneos",
+      "areaCodigo": "65",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+    {
+      "id": 141,
+      "codigo": "M-6608",
+      "nombre": "Motor Hidroneumatico D",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "GE MOTORS",
+      "area": "Tanque Subterraneo",
+      "areaCodigo": "66",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "GE MOTORS",
+        "modelo": "",
+        "potencia": "25 HP",
+        "rpm": 3500,
+        "voltaje": "",
+        "intensidadNominal": 27.9,
+        "rodamientoAxial": "6310-2Z-J/C3",
+        "rodamientoRadial": "6310-2Z-J/C3"
+      }
+    },
+    {
+      "id": 142,
+      "codigo": "CP-6702",
+      "nombre": "Compresor Hidroneumatico de Planta",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "NOVA",
+      "area": "Tanque Subterraneo",
+      "areaCodigo": "66",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "NOVA",
+        "modelo": "",
+        "potencia": "3 HP",
+        "rpm": 3500,
+        "voltaje": "",
+        "intensidadNominal": 17.3,
+        "rodamientoAxial": "6204/C3",
+        "rodamientoRadial": "6203/C3"
+      }
+    },
+    {
+      "id": 143,
+      "codigo": "CP-6701",
+      "nombre": "Compresor Hidroneumatico de Oficinas",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "WEG",
+      "area": "Tanque Subterraneo de Administración",
+      "areaCodigo": "67",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "WEG",
+        "modelo": "",
+        "potencia": "2 HP",
+        "rpm": 1725,
+        "voltaje": "",
+        "intensidadNominal": 6.8,
+        "rodamientoAxial": "6204-2RS-C3",
+        "rodamientoRadial": "6205-2RS-C3"
+      }
+    },
+    {
+      "id": 144,
+      "codigo": "P-6702",
+      "nombre": "Bomba Hidroneumatico de Oficinas 1",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Tanque Subterraneo de Administración",
+      "areaCodigo": "67",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+    {
+      "id": 145,
+      "codigo": "M-6702",
+      "nombre": "Motor de Bomba de Hidroneumatico de Oficina 1",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "BALDOR",
+      "area": "Tanque Subterraneo de Administración",
+      "areaCodigo": "67",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "BALDOR",
+        "modelo": "",
+        "potencia": "7.5 HP",
+        "rpm": 3500,
+        "voltaje": "",
+        "intensidadNominal": 21,
+        "rodamientoAxial": "6307-2RS/C3",
+        "rodamientoRadial": "6206-2RS/C3"
+      }
+    },
+    {
+      "id": 146,
+      "codigo": "P-6703",
+      "nombre": "Bomba Hidroneumatico de Oficinas 2",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Tanque Subterraneo de Administración",
+      "areaCodigo": "67",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+    {
+      "id": 147,
+      "codigo": "M-6703",
+      "nombre": "Motor de Bomba de Hidroneumatico de Oficina 1",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "BALDOR",
+      "area": "Tanque Subterraneo de Administración",
+      "areaCodigo": "67",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "BALDOR",
+        "modelo": "",
+        "potencia": "7.5 HP",
+        "rpm": 3500,
+        "voltaje": "",
+        "intensidadNominal": 21,
+        "rodamientoAxial": "6307-2RS/C3",
+        "rodamientoRadial": "6206-2RS/C3"
+      }
+    },
+    {
+      "id": 148,
+      "codigo": "P-8001",
+      "nombre": "Bomba Tanque D15 y D16",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Recepcion de Producto Terminado",
+      "areaCodigo": "80",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+    {
+      "id": 149,
+      "codigo": "M-8001",
+      "nombre": "Motor de Bomba Tanque D15 y D16",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "ASEA",
+      "area": "Recepcion de Producto Terminado",
+      "areaCodigo": "80",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "ASEA",
+        "modelo": "",
+        "potencia": "2 HP",
+        "rpm": 3500,
+        "voltaje": "",
+        "intensidadNominal": 3.3,
+        "rodamientoAxial": "6205-2RS/C3",
+        "rodamientoRadial": "6205-2RS/C3"
+      }
+    },
+    {
+      "id": 150,
+      "codigo": "P-8002",
+      "nombre": "Bomba Tanque R1",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Recepcion de Producto Terminado",
+      "areaCodigo": "80",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "rodamientoAxial": "3306",
+        "rodamientoRadial": "6207"
+      }
+    },
+    {
+      "id": 151,
+      "codigo": "M-8002",
+      "nombre": "Motor de Bomba Tanque R1",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "RELIANCE",
+      "area": "Recepcion de Producto Terminado",
+      "areaCodigo": "80",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "RELIANCE",
+        "modelo": "",
+        "potencia": "5 HP",
+        "rpm": 3500,
+        "voltaje": "",
+        "intensidadNominal": 6.2,
+        "rodamientoAxial": "6205-2RS/C3",
+        "rodamientoRadial": "6206-2RS/C3"
+      }
+    },
+    {
+      "id": 152,
+      "codigo": "P-8101",
+      "nombre": "Bomba de Recirculación y Despacho del D9, D11, D12 y D13",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Almacen de Producto Terminado",
+      "areaCodigo": "81",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "rodamientoAxial": "3306",
+        "rodamientoRadial": "6207"
+      }
+    },
+    {
+      "id": 153,
+      "codigo": "M-8101",
+      "nombre": "Motor de Recirculación y Despacho del D9, D11, D12 y D13",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "WEG",
+      "area": "Almacen de Producto Terminado",
+      "areaCodigo": "81",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "WEG",
+        "modelo": "",
+        "potencia": "10 HP",
+        "rpm": 1765,
+        "voltaje": "",
+        "intensidadNominal": 13.6,
+        "rodamientoAxial": "6308-ZZ",
+        "rodamientoRadial": "6207-ZZ"
+      }
+    },
+    {
+      "id": 154,
+      "codigo": "P-8102",
+      "nombre": "Bomba de Recirculación y Despacho del D10",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Almacen de Producto Terminado",
+      "areaCodigo": "81",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "rodamientoAxial": "6309 2RS1/C3",
+        "rodamientoRadial": "3309 2RS1/C3"
+      }
+    },
+    {
+      "id": 155,
+      "codigo": "M-8102",
+      "nombre": "Motor de Recirculación y Despacho del D10",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "US MOTORS",
+      "area": "Almacen de Producto Terminado",
+      "areaCodigo": "81",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "US MOTORS",
+        "modelo": "",
+        "potencia": "5 HP",
+        "rpm": 1750,
+        "voltaje": "",
+        "intensidadNominal": 7.4,
+        "rodamientoAxial": "6205-JC3",
+        "rodamientoRadial": "6206-JC3"
+      }
+    },
+    {
+      "id": 156,
+      "codigo": "P-8103",
+      "nombre": "Bomba Portatil de Producto Alfalaval",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "US MOTORS",
+      "area": "Almacen de Producto Terminado",
+      "areaCodigo": "81",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "US MOTORS",
+        "modelo": "",
+        "potencia": "10 HP",
+        "rpm": 3500,
+        "voltaje": "",
+        "intensidadNominal": 13.6,
+        "rodamientoAxial": "6208-2RS/C3",
+        "rodamientoRadial": "6205-2RS/C3"
+      }
+    },
+    {
+      "id": 157,
+      "codigo": "P-8104",
+      "nombre": "Bomba Portatil de Producto Waukesha",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "US MOTORS",
+      "area": "Almacen de Producto Terminado",
+      "areaCodigo": "81",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "US MOTORS",
+        "modelo": "",
+        "potencia": "5 HP",
+        "rpm": 3500,
+        "voltaje": "",
+        "intensidadNominal": 7.4,
+        "rodamientoAxial": "6206-2ZJ/C3",
+        "rodamientoRadial": "6205-2ZJ/C3"
+      }
+    },
+    {
+      "id": 158,
+      "codigo": "P-8105",
+      "nombre": "Bomba Nueva de Descargar de Alcohol",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Almacen de Producto Terminado",
+      "areaCodigo": "81",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+    {
+      "id": 159,
+      "codigo": "M-8105",
+      "nombre": "Motor de Bomba Nueva de Descargar de Alcohol ",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "US MOTORS",
+      "area": "Almacen de Producto Terminado",
+      "areaCodigo": "81",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "WEG",
+        "modelo": "",
+        "potencia": "75 HP",
+        "rpm": 1750,
+        "voltaje": "",
+        "intensidadNominal": 86,
+        "rodamientoAxial": "6314/C3",
+        "rodamientoRadial": "6314/C3"
+      }
+    },
+    {
+      "id": 160,
+      "codigo": "P-8106",
+      "nombre": "Bomba del Tanque D13",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Almacen de Producto Terminado",
+      "areaCodigo": "81",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+    {
+      "id": 161,
+      "codigo": "M-8106",
+      "nombre": "Motor de Bomba del Tanque D13 ",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "US MOTORS",
+      "area": "Almacen de Producto Terminado",
+      "areaCodigo": "81",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "modelo": "",
+        "potencia": "",
+        "rpm": 0,
+        "voltaje": "",
+        "intensidadNominal": 7.4,
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+    {
+      "id": 162,
+      "codigo": "P-8201",
+      "nombre": "Bomba de Tanques D2,D7 y D8",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Desnaturalizacion",
+      "areaCodigo": "82",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Goulds",
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+    {
+      "id": 163,
+      "codigo": "M-8201",
+      "nombre": "Motor de Bomba de Tanques D2,D7 y D8 ",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "GE",
+      "area": "Desnaturalizacion",
+      "areaCodigo": "82",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "GE",
+        "modelo": "",
+        "potencia": "7.5",
+        "rpm": 3500,
+        "voltaje": "",
+        "intensidadNominal": 10.7,
+        "rodamientoAxial": "6208 2RS/C3",
+        "rodamientoRadial": "6205 2RS/C3"
+      }
+    },
+    {
+      "id": 164,
+      "codigo": "P-8301",
+      "nombre": "Bomba de Alcohol de Envejecimiento",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Almacen de envejecimiento",
+      "areaCodigo": "83",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Goulds",
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+    {
+      "id": 165,
+      "codigo": "M-8301",
+      "nombre": "Motor de Bomba de Alcohol de Envejecimiento",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "Whesting House",
+      "area": "Almacen de envejecimiento",
+      "areaCodigo": "83",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Whesting House",
+        "modelo": "",
+        "potencia": "5",
+        "rpm": 3500,
+        "voltaje": "",
+        "intensidadNominal": 7.4,
+        "rodamientoAxial": "6208 2RS/C3",
+        "rodamientoRadial": "6205 2RS/C3"
+      }
+    },
+  {
+      "id": 166,
+      "codigo": "P-1201",
+      "nombre": "Bomba de Ácido Sulfúrico",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Tanques de Químicos",
+      "areaCodigo": "12",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+{
+      "id": 167,
+      "codigo": "M-1201",
+      "nombre": "Motor de Bomba de Ácido Sulfúrico",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "GE",
+      "area": "Tanques de Químicos",
+      "areaCodigo": "12",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "GE",
+        "modelo": "",
+        "potencia": "5 HP",
+        "rpm": 1750,
+        "voltaje": "",
+        "intensidadNominal": 1.5,
+        "rodamientoAxial": "6205 2RS/C3",
+        "rodamientoRadial": "6203 2RS/C3"
+      }
+    },
+{
+      "id": 168,
+      "codigo": "P-1202",
+      "nombre": "Bomba de Soda Caustica A",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Tanques de Químicos",
+      "areaCodigo": "12",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+{
+      "id": 169,
+      "codigo": "M-1202",
+      "nombre": "Motor de Bomba de Soda Caustica A",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "",
+      "area": "Tanques de Químicos",
+      "areaCodigo": "12",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "modelo": "",
+        "potencia": "5 HP",
+        "rpm": 1735,
+        "voltaje": "",
+        "intensidadNominal": 7.4,
+        "rodamientoAxial": "6206 2RS/C3",
+        "rodamientoRadial": "6205 2RS/C3"
+      }
+    },
+{
+      "id": 170,
+      "codigo": "P-1203",
+      "nombre": "Bomba de Soda Caustica B",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Tanques de Químicos",
+      "areaCodigo": "12",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+{
+      "id": 171,
+      "codigo": "M-1203",
+      "nombre": "Motor de Bomba de Soda Caustica B",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "",
+      "area": "Tanques de Químicos",
+      "areaCodigo": "12",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "modelo": "",
+        "potencia": "5 HP",
+        "rpm": 3500,
+        "voltaje": "",
+        "intensidadNominal": 7.4,
+        "rodamientoAxial": "6206 2RS/C3",
+        "rodamientoRadial": "6205 2RS/C3"
+      }
+    },
+{
+      "id": 172,
+      "codigo": "A-2A",
+      "nombre": "Tanque de Ácido Sulfúrico A",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Tanques de Químicos",
+      "areaCodigo": "12",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 16,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+{
+      "id": 173,
+      "codigo": "A-2B",
+      "nombre": "Tanque de Ácido Sulfúrico B",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Tanques de Químicos",
+      "areaCodigo": "12",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 15,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+{
+      "id": 174,
+      "codigo": "A-2C",
+      "nombre": "Tanque de Ácido Sulfúrico C",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Tanques de Químicos",
+      "areaCodigo": "12",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 15,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+{
+      "id": 175,
+      "codigo": "SCC-01",
+      "nombre": "Tanque de Soda Caustica Concentrada 1",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Tanques de Químicos",
+      "areaCodigo": "12",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 47,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+{
+      "id": 176,
+      "codigo": "SCC-02",
+      "nombre": "Tanque de Soda Caustica Concentrada 2",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Tanques de Químicos",
+      "areaCodigo": "12",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 17,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+
+{
+      "id": 177,
+      "codigo": "P-0701",
+      "nombre": "Bomba de Aguas Negras de Planta de Tratamiento 1",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "KSB",
+      "area": "Planta de Tratamiento de Efluentes Domesticos",
+      "areaCodigo": "07",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "KSB",
+        "rodamientoAxial": "3306 C3 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "3306 C3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+{
+      "id": 178,
+      "codigo": "M-0701",
+      "nombre": "Motor de Bomba de Aguas Negras de Planta de Tratamiento 1",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "WEG",
+      "area": "Planta de Tratamiento de Efluentes Domesticos",
+      "areaCodigo": "07",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "WEG",
+        "modelo": "",
+        "potencia": "7.5 HP",
+        "rpm": 1760,
+        "voltaje": "",
+        "intensidadNominal": 13.6,
+        "rodamientoAxial": "6308-ZZ",
+        "rodamientoRadial": "6207-ZZ"
+      }
+    },
+{
+      "id": 179,
+      "codigo": "P-0702",
+      "nombre": "Bomba de Aguas Negras de Planta de Tratamiento 2",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Planta de Tratamiento de Efluentes Domesticos",
+      "areaCodigo": "07",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "rodamientoAxial": "3306 C3 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "3306 C3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+{
+      "id": 180,
+      "codigo": "M-0702",
+      "nombre": "Motor de Bomba de Aguas Negras de Planta de Tratamiento 2",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "WEG",
+      "area": "Planta de Tratamiento de Efluentes Domesticos",
+      "areaCodigo": "07",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "WEG",
+        "modelo": "",
+        "potencia": "3 HP",
+        "rpm": 3500,
+        "voltaje": "",
+        "intensidadNominal": 8.36,
+        "rodamientoAxial": "6206-ZZ",
+        "rodamientoRadial": "6204-ZZ"
+      }
+    },
+    {
+      "id": 181,
+      "codigo": "M-0703",
+      "nombre": "Monobloc Bomba de Aguas Negras de SSST a Planta de Tratamiento 2",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "ASEA",
+      "area": "Planta de Tratamiento de Efluentes Domesticos",
+      "areaCodigo": "07",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "ASEA",
+        "modelo": "",
+        "potencia": "3 HP",
+        "rpm": 3500,
+        "voltaje": "480V",
+        "intensidadNominal": 4.7,
+        "rodamientoAxial": "6205/C3",
+        "rodamientoRadial": "6204/C3"
+      }
+    },
+    {
+      "id": 182,
+      "codigo": "FF-0704",
+      "nombre": "Soplador de Planta De Tratamiento 1",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "",
+      "area": "Planta de Tratamiento de Efluentes Domesticos",
+      "areaCodigo": "07",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "modelo": "",
+        "potencia": "",
+        "rpm": 0,
+        "voltaje": "",
+        "intensidadNominal": 0,
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+  {
+      "id": 183,
+      "codigo": "FF-0705",
+      "nombre": "Soplador de Planta De Tratamiento 2",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "",
+      "area": "Planta de Tratamiento de Efluentes Domesticos",
+      "areaCodigo": "07",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "modelo": "",
+        "potencia": "",
+        "rpm": 0,
+        "voltaje": "",
+        "intensidadNominal": 11.4,
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+{
+      "id": 184,
+      "codigo": "P-0801",
+      "nombre": "Bomba de Desalojo de Fosa de Fermentación",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "Goulds",
+      "area": "Almacén de Vinaza",
+      "areaCodigo": "08",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "Goulds",
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+{
+      "id": 185,
+      "codigo": "M-0801",
+      "nombre": "Motor de Bomba de Desalojo de Fosa de Fermentación",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "WEG",
+      "area": "Almacén de Vinaza",
+      "areaCodigo": "08",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "WEG",
+        "modelo": "",
+        "potencia": "10 HP",
+        "rpm": 1160,
+        "voltaje": "",
+        "intensidadNominal": 8.2,
+        "rodamientoAxial": "6308/C3",
+        "rodamientoRadial": "6207/C3"
+      }
+    },
+{
+      "id": 186,
+      "codigo": "P-0802",
+      "nombre": "Bomba de Transferencia de Efluentes a Laguna",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Almacén de Vinaza",
+      "areaCodigo": "08",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "rodamientoAxial": "6309 2RS1/C3 SKF-FAG-NTN-ANR-NSK-UBC",
+        "rodamientoRadial": "3309 C3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+{
+      "id": 187,
+      "codigo": "M-0802",
+      "nombre": "Motor de Bomba de Transferencia de Efluentes a Laguna",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "GE",
+      "area": "Almacén de Vinaza",
+      "areaCodigo": "08",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "GE",
+        "modelo": "",
+        "potencia": "10 HP",
+        "rpm": 1770,
+        "voltaje": "",
+        "intensidadNominal": 20.3,
+        "rodamientoAxial": "6309",
+        "rodamientoRadial": "6207"
+      }
+    },
+{
+      "id": 188,
+      "codigo": "P-0803A",
+      "nombre": "Bomba A Laguna Facultativa",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Almacén de Vinaza",
+      "areaCodigo": "08",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "rodamientoAxial": "6309 2RS1/C3 SKF-FAG-NTN-ANR-NSK-UBC",
+        "rodamientoRadial": "3309 C3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+{
+      "id": 189,
+      "codigo": "M-0803A",
+      "nombre": "Motor de Bomba A Laguna Facultativa",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "GE",
+      "area": "Almacén de Vinaza",
+      "areaCodigo": "08",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "GE",
+        "modelo": "",
+        "potencia": "25 HP",
+        "rpm": 1770,
+        "voltaje": "",
+        "intensidadNominal": 33,
+        "rodamientoAxial": "6310",
+        "rodamientoRadial": "6310"
+      }
+    },
+{
+      "id": 190,
+      "codigo": "P-0803B",
+      "nombre": "Bomba B Laguna Facultativa",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Almacén de Vinaza",
+      "areaCodigo": "08",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "rodamientoAxial": "6309 2RS1/C3 SKF-FAG-NTN-ANR-NSK-UBC",
+        "rodamientoRadial": "3309 C3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+{
+      "id": 191,
+      "codigo": "M-0803B",
+      "nombre": "Motor de Bomba B Laguna Facultativa",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "US MOTOR",
+      "area": "Almacén de Vinaza",
+      "areaCodigo": "08",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "US MOTOR",
+        "modelo": "",
+        "potencia": "30 HP",
+        "rpm": 1770,
+        "voltaje": "",
+        "intensidadNominal": 39.6,
+        "rodamientoAxial": "6310",
+        "rodamientoRadial": "6307"
+      }
+    },
+{
+      "id": 192,
+      "codigo": "P-0804",
+      "nombre": "Bomba de Achique Fosa de Efluentes",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Almacén de Vinaza",
+      "areaCodigo": "08",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+{
+      "id": 193,
+      "codigo": "M-0804",
+      "nombre": "Motor de Bomba de Achique Fosa de Efluentes",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "WEG",
+      "area": "Almacén de Vinaza",
+      "areaCodigo": "08",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "WEG",
+        "modelo": "",
+        "potencia": "3 HP",
+        "rpm": 3450,
+        "voltaje": "",
+        "intensidadNominal": 4.7,
+        "rodamientoAxial": "6206-ZZ",
+        "rodamientoRadial": "6204-ZZ"
+      }
+    },
+{
+      "id": 194,
+      "codigo": "P-0805A",
+      "nombre": "Bomba de Vinaza de Tanquilla Cisterna A",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Almacén de Vinaza",
+      "areaCodigo": "08",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+{
+      "id": 195,
+      "codigo": "M-0805A",
+      "nombre": "Motor de Bomba de Vinaza de Tanquilla Cisterna A",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "WEG",
+      "area": "Almacén de Vinaza",
+      "areaCodigo": "08",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "WEG",
+        "modelo": "",
+        "potencia": "10 HP",
+        "rpm": 1150,
+        "voltaje": "",
+        "intensidadNominal": 13.6,
+        "rodamientoAxial": "6308",
+        "rodamientoRadial": "6207"
+      }
+    },
+{
+      "id": 196,
+      "codigo": "P-0805B",
+      "nombre": "Bomba de Vinaza de Tanquilla Cisterna B",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Almacén de Vinaza",
+      "areaCodigo": "08",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+{
+      "id": 197,
+      "codigo": "M-0805B",
+      "nombre": "Motor de Bomba de Vinaza de Tanquilla Cisterna B",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "WEG",
+      "area": "Almacén de Vinaza",
+      "areaCodigo": "08",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "WEG",
+        "modelo": "",
+        "potencia": "10 HP",
+        "rpm": 1150,
+        "voltaje": "",
+        "intensidadNominal": 0,
+        "rodamientoAxial": "6308",
+        "rodamientoRadial": "6207"
+      }
+    },
+{
+      "id": 198,
+      "codigo": "P-0806A",
+      "nombre": "Bomba Vinaza del Reactor a Tanquilla A",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Almacén de Vinaza",
+      "areaCodigo": "08",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+{
+      "id": 199,
+      "codigo": "M-0806A",
+      "nombre": "Motor de Bomba Vinaza del Reactor a Tanquilla A",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "WEG",
+      "area": "Almacén de Vinaza",
+      "areaCodigo": "08",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "WEG",
+        "modelo": "",
+        "potencia": "10 HP",
+        "rpm": 1150,
+        "voltaje": "",
+        "intensidadNominal": 13.6,
+        "rodamientoAxial": "6308",
+        "rodamientoRadial": "6207"
+      }
+    },
+
+{
+      "id": 200,
+      "codigo": "P-0806B",
+      "nombre": "Bomba Vinaza del Reactor a Tanquilla B",
+      "tipo": "bomba",
+      "tipoNombre": "Bomba",
+      "icono": "⚙️",
+      "marca": "",
+      "area": "Almacén de Vinaza",
+      "areaCodigo": "08",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+    },
+{
+      "id": 201,
+      "codigo": "M-0806B",
+      "nombre": "Motor de Bomba Vinaza del Reactor a Tanquilla B",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "WEG",
+      "area": "Almacén de Vinaza",
+      "areaCodigo": "08",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "WEG",
+        "modelo": "",
+        "potencia": "10 HP",
+        "rpm": 1150,
+        "voltaje": "",
+        "intensidadNominal": 13.6,
+        "rodamientoAxial": "6308",
+        "rodamientoRadial": "6207"
+      }
+    },
+    {
+      "id": 202,
+      "codigo": "R-A",
+      "nombre": "Reactor A",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Almacén de Vinaza",
+      "areaCodigo": "08",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 2500,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+{
+      "id": 203,
+      "codigo": "R-B",
+      "nombre": "Reactor B",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Almacén de Vinaza",
+      "areaCodigo": "08",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 2500,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+{
+      "id": 204,
+      "codigo": "T-MV",
+      "nombre": "Tanquilla de Mezclas (VINAZA)",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Almacén de Vinaza",
+      "areaCodigo": "08",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 960,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+{
+      "id": 205,
+      "codigo": "P-0201",
+      "nombre": "Bomba de Achique Fosa de la Romana (Monobloc)",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "WEG",
+      "area": "Romana",
+      "areaCodigo": "02",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "WEG",
+        "modelo": "",
+        "potencia": "2 HP",
+        "rpm": 3500,
+        "voltaje": "",
+        "intensidadNominal": 12.7,
+        "rodamientoAxial": "6204 2RS/C3 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "6203 2RSC3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+{
+      "id": 206,
+      "codigo": "MR-0202",
+      "nombre": "MotoReductor Porton Entrada de Planta",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "",
+      "area": "Romana",
+      "areaCodigo": "02",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "modelo": "",
+        "potencia": "",
+        "rpm": 0,
+        "voltaje": "",
+        "intensidadNominal": 3.3,
+        "rodamientoAxial": "6204 2RS/C3 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "6204 2RSC3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+{
+      "id": 207,
+      "codigo": "MR-0203",
+      "nombre": "MotoReductor Porton Salida de Planta",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "",
+      "area": "Romana",
+      "areaCodigo": "02",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "modelo": "",
+        "potencia": "",
+        "rpm": 0,
+        "voltaje": "",
+        "intensidadNominal": 3.3,
+        "rodamientoAxial": "6204 2RS/C3 SKF-FAG-NTN-SNR-NSK-UBC",
+        "rodamientoRadial": "6204 2RSC3 SKF-FAG-NTN-SNR-NSK-UBC"
+      }
+    },
+
+    {
+  "id": 208,
+  "codigo": "INT-01",
+  "nombre": "Intercambiador de calor Cuba F12-1 ",
+  "tipo": "intercambiador",
+  "tipoNombre": "Intercambiador de Placas",
+  "icono": "🌡️",
+  "marca": "HFM Industry (Hofmann)",
+  "area": "Fermentacion",
+  "areaCodigo": "30",
+  "estado": "Operativo",
+  "criticidad": "Alta",
+  "historial": [],
+  "especificaciones": {
+    "marca": "HFM Industry",
+    "modelo": "HFM45B",
+    "serial": "HFM-BJ2001002-",
+    "tipo": "Placas",
+    "superficie": 85.0,
+    "presionMax": 8.0,
+    "tempMax": 100,
+    "materialPlacas": "Acero inox 316",
+    "peso": 1168,
+    "fechaFabricacion": "2020-05",
+    "aprieteMax": 730,
+    "aprieteMin": 720
+  }
+},
+
+{
+  "id": 209,
+  "codigo": "INT-02",
+  "nombre": "Intercambiador de calor Cuba F12-2 ",
+  "tipo": "intercambiador",
+  "tipoNombre": "Intercambiador de Placas",
+  "icono": "🌡️",
+  "marca": "HFM Industry (Hofmann)",
+  "area": "Fermentacion",
+  "areaCodigo": "30",
+  "estado": "Operativo",
+  "criticidad": "Alta",
+  "historial": [],
+  "especificaciones": {
+    "marca": "HFM Industry",
+    "modelo": "HFM45B",
+    "serial": "HFM-BJ2001002-",
+    "tipo": "Placas",
+    "superficie": 85.0,
+    "presionMax": 8.0,
+    "tempMax": 100,
+    "materialPlacas": "Acero inox 316",
+    "peso": 1168,
+    "fechaFabricacion": "2020-05",
+    "aprieteMax": 730,
+    "aprieteMin": 720
+  }
+},
+
+{
+  "id": 210,
+  "codigo": "INT-03",
+  "nombre": "Intercambiador de calor Cuba F12-3 ",
+  "tipo": "intercambiador",
+  "tipoNombre": "Intercambiador de Placas",
+  "icono": "🌡️",
+  "marca": "HFM Industry (Hofmann)",
+  "area": "Fermentacion",
+  "areaCodigo": "30",
+  "estado": "Operativo",
+  "criticidad": "Alta",
+  "historial": [],
+  "especificaciones": {
+    "marca": "HFM Industry",
+    "modelo": "HFM45B",
+    "serial": "HFM-BJ2001002-",
+    "tipo": "Placas",
+    "superficie": 85.0,
+    "presionMax": 8.0,
+    "tempMax": 100,
+    "materialPlacas": "Acero inox 316",
+    "peso": 1168,
+    "fechaFabricacion": "2020-05",
+    "aprieteMax": 730,
+    "aprieteMin": 720
+  }
+},
+
+{
+  "id": 211,
+  "codigo": "INT-04",
+  "nombre": "Intercambiador de calor Cuba F12-4 ",
+  "tipo": "intercambiador",
+  "tipoNombre": "Intercambiador de Placas",
+  "icono": "🌡️",
+  "marca": "HFM Industry (Hofmann)",
+  "area": "Fermentacion",
+  "areaCodigo": "30",
+  "estado": "Operativo",
+  "criticidad": "Alta",
+  "historial": [],
+  "especificaciones": {
+    "marca": "HFM Industry",
+    "modelo": "HFM45B",
+    "serial": "HFM-BJ2001002-",
+    "tipo": "Placas",
+    "superficie": 85.0,
+    "presionMax": 8.0,
+    "tempMax": 100,
+    "materialPlacas": "Acero inox 316",
+    "peso": 1168,
+    "fechaFabricacion": "2020-05",
+    "aprieteMax": 730,
+    "aprieteMin": 720
+  }
+},
+
+{
+  "id": 212,
+  "codigo": "INT-05",
+  "nombre": "Intercambiador de calor Cuba F12-5 ",
+  "tipo": "intercambiador",
+  "tipoNombre": "Intercambiador de Placas",
+  "icono": "🌡️",
+  "marca": "HFM Industry (Hofmann)",
+  "area": "Fermentacion",
+  "areaCodigo": "30",
+  "estado": "Operativo",
+  "criticidad": "Alta",
+  "historial": [],
+  "especificaciones": {
+    "marca": "HFM Industry",
+    "modelo": "HFM45B",
+    "serial": "HFM-BJ2001002-",
+    "tipo": "Placas",
+    "superficie": 85.0,
+    "presionMax": 8.0,
+    "tempMax": 100,
+    "materialPlacas": "Acero inox 316",
+    "peso": 1168,
+    "fechaFabricacion": "2020-05",
+    "aprieteMax": 730,
+    "aprieteMin": 720
+  }
+},
+
+{
+  "id": 213,
+  "codigo": "INT-06",
+  "nombre": "Intercambiador de calor Cuba F12-6 ",
+  "tipo": "intercambiador",
+  "tipoNombre": "Intercambiador de Placas",
+  "icono": "🌡️",
+  "marca": "HFM Industry (Hofmann)",
+  "area": "Fermentacion",
+  "areaCodigo": "30",
+  "estado": "Operativo",
+  "criticidad": "Alta",
+  "historial": [],
+  "especificaciones": {
+    "marca": "HFM Industry",
+    "modelo": "HFM45B",
+    "serial": "HFM-BJ2001002-",
+    "tipo": "Placas",
+    "superficie": 85.0,
+    "presionMax": 8.0,
+    "tempMax": 100,
+    "materialPlacas": "Acero inox 316",
+    "peso": 1168,
+    "fechaFabricacion": "2020-05",
+    "aprieteMax": 730,
+    "aprieteMin": 720
+  }
+},
+
+{
+  "id": 214,
+  "codigo": "INT-09",
+  "nombre": "Intercambiador de calor Cuba F12-9 ",
+  "tipo": "intercambiador",
+  "tipoNombre": "Intercambiador de Placas",
+  "icono": "🌡️",
+  "marca": "HFM Industry (Hofmann)",
+  "area": "Fermentacion",
+  "areaCodigo": "30",
+  "estado": "Operativo",
+  "criticidad": "Alta",
+  "historial": [],
+  "especificaciones": {
+    "marca": "HFM Industry",
+    "modelo": "HFM45B",
+    "serial": "HFM-BJ2001002-",
+    "tipo": "Placas",
+    "superficie": 85.0,
+    "presionMax": 8.0,
+    "tempMax": 100,
+    "materialPlacas": "Acero inox 316",
+    "peso": 1168,
+    "fechaFabricacion": "2020-05",
+    "aprieteMax": 730,
+    "aprieteMin": 720
+  }
+},
+
+{
+  "id": 215,
+  "codigo": "R",
+  "nombre": "Condensador R",
+  "tipo": "condensador",
+  "tipoNombre": "Condensador de Alcohol",
+  "icono": "❄️",
+  "marca": "",
+  "area": "Destilación",
+  "areaCodigo": "40",
+  "estado": "Operativo",
+  "criticidad": "Alta",
+  "historial": [],
+  "especificaciones": {
+    "materialTubos": "Acero inox 316"
+  }
+},
+
+{
+  "id": 216,
+  "codigo": "R",
+  "nombre": "Condensador R",
+  "tipo": "condensador",
+  "tipoNombre": "Condensador de Alcohol",
+  "icono": "❄️",
+  "marca": "",
+  "area": "Destilación",
+  "areaCodigo": "40",
+  "estado": "Operativo",
+  "criticidad": "Alta",
+  "historial": [],
+  "especificaciones": {
+    "materialTubos": "Acero inox 316"
+  }
+},
+
+{
+  "id": 217,
+  "codigo": "H",
+  "nombre": "Condensador H",
+  "tipo": "condensador",
+  "tipoNombre": "Condensador de Alcohol",
+  "icono": "❄️",
+  "marca": "",
+  "area": "Destilación",
+  "areaCodigo": "40",
+  "estado": "Operativo",
+  "criticidad": "Alta",
+  "historial": [],
+  "especificaciones": {
+    "materialTubos": "Acero inox 316"
+  }
+},
+
+{
+  "id": 218,
+  "codigo": "H1",
+  "nombre": "Condensador H1",
+  "tipo": "condensador",
+  "tipoNombre": "Condensador de Alcohol",
+  "icono": "❄️",
+  "marca": "",
+  "area": "Destilación",
+  "areaCodigo": "40",
+  "estado": "Operativo",
+  "criticidad": "Alta",
+  "historial": [],
+  "especificaciones": {
+    "materialTubos": "Acero inox 316"
+  }
+},
+
+{
+  "id": 219,
+  "codigo": "H2",
+  "nombre": "Condensador H2",
+  "tipo": "condensador",
+  "tipoNombre": "Condensador de Alcohol",
+  "icono": "❄️",
+  "marca": "",
+  "area": "Destilación",
+  "areaCodigo": "40",
+  "estado": "Operativo",
+  "criticidad": "Alta",
+  "historial": [],
+  "especificaciones": {
+    "materialTubos": "Acero inox 316"
+  }
+},
+
+{
+  "id": 220,
+  "codigo": "L",
+  "nombre": "Condensador L",
+  "tipo": "condensador",
+  "tipoNombre": "Condensador de Alcohol",
+  "icono": "❄️",
+  "marca": "",
+  "area": "Destilación",
+  "areaCodigo": "40",
+  "estado": "Operativo",
+  "criticidad": "Alta",
+  "historial": [],
+  "especificaciones": {
+    "materialTubos": "Acero inox 316"
+  }
+},
+
+{
+  "id": 221,
+  "codigo": "L1",
+  "nombre": "Condensador L1",
+  "tipo": "condensador",
+  "tipoNombre": "Condensador de Alcohol",
+  "icono": "❄️",
+  "marca": "",
+  "area": "Destilación",
+  "areaCodigo": "40",
+  "estado": "Operativo",
+  "criticidad": "Alta",
+  "historial": [],
+  "especificaciones": {
+    "materialTubos": "Acero inox 316"
+  }
+},
+
+{
+  "id": 222,
+  "codigo": "E",
+  "nombre": "Condensador E",
+  "tipo": "condensador",
+  "tipoNombre": "Condensador de Alcohol",
+  "icono": "❄️",
+  "marca": "",
+  "area": "Destilación",
+  "areaCodigo": "40",
+  "estado": "Operativo",
+  "criticidad": "Alta",
+  "historial": [],
+  "especificaciones": {
+    "materialTubos": "Acero inox 316"
+  }
+},
+
+{
+  "id": 223,
+  "codigo": "E1",
+  "nombre": "Condensador E1",
+  "tipo": "condensador",
+  "tipoNombre": "Condensador de Alcohol",
+  "icono": "❄️",
+  "marca": "",
+  "area": "Destilación",
+  "areaCodigo": "40",
+  "estado": "Operativo",
+  "criticidad": "Alta",
+  "historial": [],
+  "especificaciones": {
+    "materialTubos": "Acero inox 316"
+  }
+},
+
+{
+  "id": 224,
+  "codigo": "E2",
+  "nombre": "Condensador E2",
+  "tipo": "condensador",
+  "tipoNombre": "Condensador de Alcohol",
+  "icono": "❄️",
+  "marca": "",
+  "area": "Destilación",
+  "areaCodigo": "40",
+  "estado": "Operativo",
+  "criticidad": "Alta",
+  "historial": [],
+  "especificaciones": {
+    "materialTubos": "Acero inox 316"
+  }
+},
+
+{
+  "id": 225,
+  "codigo": "Z",
+  "nombre": "Condensador Z",
+  "tipo": "condensador",
+  "tipoNombre": "Condensador de Alcohol",
+  "icono": "❄️",
+  "marca": "",
+  "area": "Destilación",
+  "areaCodigo": "40",
+  "estado": "Operativo",
+  "criticidad": "Alta",
+  "historial": [],
+  "especificaciones": {
+    "materialTubos": "Acero inox 316"
+  }
+},
+
+{
+  "id": 226,
+  "codigo": "Z1",
+  "nombre": "Condensador Z1",
+  "tipo": "condensador",
+  "tipoNombre": "Condensador de Alcohol",
+  "icono": "❄️",
+  "marca": "",
+  "area": "Destilación",
+  "areaCodigo": "40",
+  "estado": "Operativo",
+  "criticidad": "Alta",
+  "historial": [],
+  "especificaciones": {
+    "materialTubos": "Acero inox 316"
+  }
+},
+
+{
+  "id": 227,
+  "codigo": "J",
+  "nombre": "Condensador J",
+  "tipo": "condensador",
+  "tipoNombre": "Condensador de Alcohol",
+  "icono": "❄️",
+  "marca": "",
+  "area": "Destilación",
+  "areaCodigo": "40",
+  "estado": "Operativo",
+  "criticidad": "Alta",
+  "historial": [],
+  "especificaciones": {
+    "materialTubos": "Acero inox 316"
+  }
+},
+
+
+
+{
+  "id": 228,
+  "codigo": "F27-A",
+  "nombre": "Caldera de Vapor",
+  "tipo": "caldera",
+  "tipoNombre": "Caldera",
+  "icono": "🔥",
+  "marca": "Cleaver-Brooks",
+  "area": "Servicios Industriales Vapor",
+  "areaCodigo": "60",
+  "estado": "Operativo",
+  "criticidad": "Crítica",
+  "historial": [],
+  "especificaciones": {
+    "marca": "Cleaver-Brooks",
+    "modelo": "CB-700-800",
+    "tipo": "Pirotubular",
+    "capacidadVapor": 8000,
+    "presionOperacion": 10,
+    "presionMaxima": 12,
+    "temperaturaVapor": 180,
+    "combustible": "Gas Natural",
+    "eficiencia": 85,
+    "capacidadAgua": 15
+  }
+},
+
+{
+  "id": 229,
+  "codigo": "DES-01",
+  "nombre": "Desaireador",
+  "tipo": "desaireador",
+  "tipoNombre": "Desaireador",
+  "icono": "💧",
+  "marca": "",
+  "area": "Servicios Industriales Vapor",
+  "areaCodigo": "61",
+  "estado": "Operativo",
+  "criticidad": "Alta",
+  "historial": [],
+  "especificaciones": {
+    "marca": "Spirax Sarco",
+    "tipo": "Atmosférico",
+    "capacidad": 9408
+  }
+},
+
+{
+  "id": 230,
+  "codigo": "A/A",
+  "nombre": "Columna de Agotamiento",
+  "tipo": "destiladora",
+  "tipoNombre": "Destiladora",
+  "icono": "🏭",
+  "marca": "",
+  "area": "Destilación",
+  "areaCodigo": "40",
+  "estado": "Operativo",
+  "criticidad": "Crítica",
+  "historial": [],
+  "especificaciones": {
+    "marca": "",
+    "tipo": "Continua",
+    "numeroPlatos": 18,
+    "material": "Acero inoxidable 304"
+  }
+},
+{
+  "id": 231,
+  "codigo": "B/B",
+  "nombre": "Columna Rectificadora",
+  "tipo": "destiladora",
+  "tipoNombre": "Destiladora",
+  "icono": "🏭",
+  "marca": "",
+  "area": "Destilación",
+  "areaCodigo": "40",
+  "estado": "Operativo",
+  "criticidad": "Crítica",
+  "historial": [],
+  "especificaciones": {
+    "marca": "",
+    "tipo": "Continua",
+    "numeroPlatos": 18,
+    "material": "Acero inoxidable 304"
+  }
+},
+{
+  "id": 232,
+  "codigo": "EP",
+  "nombre": "Columna Hidroselectora",
+  "tipo": "destiladora",
+  "tipoNombre": "Destiladora",
+  "icono": "🏭",
+  "marca": "",
+  "area": "Destilación",
+  "areaCodigo": "40",
+  "estado": "Operativo",
+  "criticidad": "Crítica",
+  "historial": [],
+  "especificaciones": {
+    "marca": "",
+    "tipo": "Continua",
+    "numeroPlatos": 18,
+    "material": "Acero inoxidable 304"
+  }
+},
+
+{
+  "id": 233,
+  "codigo": "CR",
+  "nombre": "Columna de Ron",
+  "tipo": "destiladora",
+  "tipoNombre": "Destiladora",
+  "icono": "🏭",
+  "marca": "",
+  "area": "Destilación",
+  "areaCodigo": "40",
+  "estado": "Operativo",
+  "criticidad": "Crítica",
+  "historial": [],
+  "especificaciones": {
+    "marca": "",
+    "tipo": "Continua",
+    "numeroPlatos": 18,
+    "material": "Acero inoxidable 304"
+  }
+},
+{
+  "id": 234,
+  "codigo": "Q",
+  "nombre": "Columna Desmetalizadora",
+  "tipo": "destiladora",
+  "tipoNombre": "Destiladora",
+  "icono": "🏭",
+  "marca": "",
+  "area": "Destilación",
+  "areaCodigo": "40",
+  "estado": "Operativo",
+  "criticidad": "Crítica",
+  "historial": [],
+  "especificaciones": {
+    "marca": "",
+    "tipo": "Continua",
+    "numeroPlatos": 18,
+    "material": "Acero inoxidable 304"
+  }
+},
+{
+  "id": 235,
+  "codigo": "CA",
+  "nombre": "Columna de Amilico",
+  "tipo": "destiladora",
+  "tipoNombre": "Destiladora",
+  "icono": "🏭",
+  "marca": "",
+  "area": "Destilación",
+  "areaCodigo": "40",
+  "estado": "Operativo",
+  "criticidad": "Crítica",
+  "historial": [],
+  "especificaciones": {
+    "marca": "",
+    "tipo": "Continua",
+    "numeroPlatos": 18,
+    "material": "Acero inoxidable 304"
+  }
+},
+
+{
+  "id": 236,
+  "codigo": "CV",
+  "nombre": "Condensador Calientavinos",
+  "tipo": "condensador",
+  "tipoNombre": "Condensador de Alcohol",
+  "icono": "❄️",
+  "marca": "",
+  "area": "Destilación",
+  "areaCodigo": "40",
+  "estado": "Operativo",
+  "criticidad": "Alta",
+  "historial": [],
+  "especificaciones": {
+    "materialTubos": "Acero inox 316"
+  }
+},
+
+{
+      "id": 237,
+      "codigo": "F12-7",
+      "nombre": "Cuba Volante F12-7",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "⛽",
+      "marca": "",
+      "area": "Dilucion",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Media",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 100,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+
+
+
+{
+  "id": 238,
+  "codigo": "TORD",
+  "nombre": "Torre de Enfriamiento Destilacion",
+  "tipo": "torreEnfriamiento",
+  "tipoNombre": "Torre de Enfriamiento",
+  "icono": "🌊",
+  "marca": "",
+  "area": "Servicios Industriales Torres Enfriamiento",
+  "areaCodigo": "62",
+  "estado": "Operativo",
+  "criticidad": "Crítica",
+  "historial": [],
+  "especificaciones": {
+  }
+},
+
+{
+  "id": 239,
+  "codigo": "TORF",
+  "nombre": "Torre de Enfriamiento Fermentacion",
+  "tipo": "torreEnfriamiento",
+  "tipoNombre": "Torre de Enfriamiento",
+  "icono": "🌊",
+  "marca": "",
+  "area": "Servicios Industriales Torres Enfriamiento",
+  "areaCodigo": "62",
+  "estado": "Operativo",
+  "criticidad": "Crítica",
+  "historial": [],
+  "especificaciones": {
+  }
+},
+
+{
+  "id": 240,
+  "codigo": "TORA",
+  "nombre": "Torre de Enfriamiento Auxiliar",
+  "tipo": "torreEnfriamiento",
+  "tipoNombre": "Torre de Enfriamiento",
+  "icono": "🌊",
+  "marca": "",
+  "area": "Servicios Industriales Torres Enfriamiento",
+  "areaCodigo": "62",
+  "estado": "Operativo",
+  "criticidad": "Media",
+  "historial": [],
+  "especificaciones": {
+  }
+},
+
+{
+  "id": 241,
+  "codigo": "G-6402",
+  "nombre": "Grupo Electrogeno SDMO 1500kVA",
+  "tipo": "generador",
+  "tipoNombre": "Generador",
+  "icono": "🔌",
+  "marca": "",
+  "area": "Generador Electrico",
+  "areaCodigo": "64",
+  "estado": "Operativo",
+  "criticidad": "Crítica",
+  "historial": [],
+  "especificaciones": {
+    "marca": "",
+    "modelo": "C18",
+    "potencia": "1500 kVA",
+    "voltaje": "480V/3F/60Hz",
+    "combustible": "Diésel"
+
+  }
+},
+
+{
+  "id": 242,
+  "codigo": "G-6401",
+  "nombre": "Grupo Electrogeno Genesal 650kVA",
+  "tipo": "generador",
+  "tipoNombre": "Generador",
+  "icono": "🔌",
+  "marca": "",
+  "area": "Generador Electrico",
+  "areaCodigo": "64",
+  "estado": "Operativo",
+  "criticidad": "Crítica",
+  "historial": [],
+  "especificaciones": {
+    "marca": "",
+    "modelo": "C18",
+    "potencia": "1500 kVA",
+    "voltaje": "480V/3F/60Hz",
+    "combustible": "Diésel"
+
+  }
+},
+
+{
+  "id": 243,
+  "codigo": "PZ-01",
+  "nombre": "Pozo de Agua #1",
+  "tipo": "pozoAgua",
+  "tipoNombre": "Pozo de Agua",
+  "icono": "🕳️",
+  "marca": "Propio",
+  "area": "Pozos Subterráneos",
+  "areaCodigo": "65",
+  "estado": "Operativo",
+  "criticidad": "Crítica",
+  "historial": [],
+  "especificaciones": {
+    "tipoBomba": "Sumergible"
+  }
+},
+
+{
+  "id": 244,
+  "codigo": "PZ-02",
+  "nombre": "Pozo de Agua #2",
+  "tipo": "pozoAgua",
+  "tipoNombre": "Pozo de Agua",
+  "icono": "🕳️",
+  "marca": "Propio",
+  "area": "Pozos Subterráneos",
+  "areaCodigo": "65",
+  "estado": "Operativo",
+  "criticidad": "Crítica",
+  "historial": [],
+  "especificaciones": {
+    "tipoBomba": "Sumergible"
+  }
+},
+
+{
+  "id": 245,
+  "codigo": "PZ-03",
+  "nombre": "Pozo de Agua #3",
+  "tipo": "pozoAgua",
+  "tipoNombre": "Pozo de Agua",
+  "icono": "🕳️",
+  "marca": "Propio",
+  "area": "Pozos Subterráneos",
+  "areaCodigo": "65",
+  "estado": "Operativo",
+  "criticidad": "Crítica",
+  "historial": [],
+  "especificaciones": {
+    "tipoBomba": "Sumergible"
+  }
+},
+
+{
+  "id": 246,
+  "codigo": "PZ-04",
+  "nombre": "Pozo de Agua #4",
+  "tipo": "pozoAgua",
+  "tipoNombre": "Pozo de Agua",
+  "icono": "🕳️",
+  "marca": "Propio",
+  "area": "Pozos Subterráneos",
+  "areaCodigo": "65",
+  "estado": "Operativo",
+  "criticidad": "Crítica",
+  "historial": [],
+  "especificaciones": {
+    "tipoBomba": "Sumergible"
+  }
+},
+
+{
+  "id": 247,
+  "codigo": "MQ-1204",
+  "nombre": "Montacargas Almacén",
+  "tipo": "montacargas",
+  "tipoNombre": "Montacargas",
+  "icono": "🚧",
+  "marca": "",
+  "area": "Tanques de Químicos",
+  "areaCodigo": "12",
+  "estado": "Operativo",
+  "criticidad": "Media",
+  "historial": [],
+  "especificaciones": {
+  }
+},
+
+{
+  "id": 248,
+  "codigo": "T-7001",
+  "nombre": "Torno Taller",
+  "tipo": "torno",
+  "tipoNombre": "Torno",
+  "icono": "⚙️",
+  "marca": "Mazak",
+  "area": "Taller Mantenimiento",
+  "areaCodigo": "70",
+  "estado": "Operativo",
+  "criticidad": "Media",
+  "historial": [],
+  "especificaciones": {
+    
+  }
+},
+
+{
+  "id": 249,
+  "codigo": "CP-6003",
+  "nombre": "Compresor NASH Inspecciones",
+  "tipo": "compresor",
+  "tipoNombre": "Compresor",
+  "icono": "💨",
+  "marca": "",
+  "area": "Servicios Industriales Vapor",
+  "areaCodigo": "60",
+  "estado": "Operativo",
+  "criticidad": "Alta",
+  "historial": [],
+  "especificaciones": {
+  }
+},
+
+{
+  "id": 250,
+  "codigo": "CP-6004",
+  "nombre": "Compresor Davey Inspecciones",
+  "tipo": "compresor",
+  "tipoNombre": "Compresor",
+  "icono": "💨",
+  "marca": "",
+  "area": "Servicios Industriales Vapor",
+  "areaCodigo": "60",
+  "estado": "Operativo",
+  "criticidad": "Alta",
+  "historial": [],
+  "especificaciones": {
+    "marca": "",
+    "tipo": "Tornillo"
+  }
+},
+{
+      "id": 251,
+      "codigo": "D-13",
+      "nombre": "Tanque de Recirculación y Despacho D-13",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Almacen de Producto Terminado",
+      "areaCodigo": "81",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 500,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+
+            {
+      "id": 252,
+      "codigo": "D-9",
+      "nombre": "Tanque de Recirculación y Despacho D9",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Almacen de Producto Terminado",
+      "areaCodigo": "10",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 180000,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+
+    {
+      "id": 253,
+      "codigo": "D-10",
+      "nombre": "Tanque de Recirculación y Despacho D10",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Almacen de Producto Terminado",
+      "areaCodigo": "81",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 180,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+
+    {
+      "id": 254,
+      "codigo": "D-11",
+      "nombre": "Tanque de Recirculación y Despacho D11",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Almacen de Producto Terminado",
+      "areaCodigo": "81",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 180,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+
+    {
+      "id": 255,
+      "codigo": "D-12",
+      "nombre": "Tanque de Recirculación y Despacho D12",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Almacen de Producto Terminado",
+      "areaCodigo": "81",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 500,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+
+    {
+      "id": 256,
+      "codigo": "D15-C",
+      "nombre": "Tanque Receptor D15-C",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Recepcion de Producto Terminado",
+      "areaCodigo": "80",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 40,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+
+    {
+      "id": 257,
+      "codigo": "D16-C",
+      "nombre": "Tanque Receptor D16-C",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Recepcion de Producto Terminado",
+      "areaCodigo": "80",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 40,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+
+    {
+      "id": 258,
+      "codigo": "D15-G",
+      "nombre": "Tanque Receptor D15-G",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Recepcion de Producto Terminado",
+      "areaCodigo": "80",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 12,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+
+    {
+      "id": 259,
+      "codigo": "R1",
+      "nombre": "Tanque Receptor R1",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Recepcion de Producto Terminado",
+      "areaCodigo": "80",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 3,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+
+    {
+      "id": 260,
+      "codigo": "TE-01",
+      "nombre": "Tanque Estavilizante TE-01",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 0.65,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+
+    {
+      "id": 261,
+      "codigo": "TFL-01",
+      "nombre": "Tanque de Flemaza",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 1.37,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+
+    {
+      "id": 262,
+      "codigo": "TE-01",
+      "nombre": "Tanque Estavilizante TE-01",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 0.65,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+
+    
+    {
+      "id": 263,
+      "codigo": "SCD-01",
+      "nombre": "Soda Caustica Diluidad CIP",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 3.6,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+
+    {
+      "id": 264,
+      "codigo": "T´",
+      "nombre": "Tanque de Almacenamiento de Extracciones T´",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 3.2,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+
+    {
+      "id": 265,
+      "codigo": "D17-C",
+      "nombre": "Tanque de Almacenamiento de Extracciones D17-C",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 77,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+
+    {
+      "id": 266,
+      "codigo": "D18",
+      "nombre": "Tanque de Almacenamiento de Extracciones D18",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 45.8,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+
+    {
+      "id": 266,
+      "codigo": "D18",
+      "nombre": "Tanque de Almacenamiento de Extracciones D18",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 45.8,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+
+    {
+      "id": 267,
+      "codigo": "D17-G",
+      "nombre": "Tanque de Almacenamiento de Extracciones D17-G",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 16.3,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+
+    {
+      "id": 268,
+      "codigo": "D-19",
+      "nombre": "Tanque de Almacenamiento de Extracciones D-19",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 31,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+
+    {
+      "id": 269,
+      "codigo": "D-20",
+      "nombre": "Colector de Extracciones D-20",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 0.04,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+
+    {
+      "id": 270,
+      "codigo": "ENF-01",
+      "nombre": "Tanque Enfriador ENF-01",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 0,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+
+    {
+      "id": 271,
+      "codigo": "ENF-02",
+      "nombre": "Tanque Enfriador ENF-02",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 0,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+
+    {
+      "id": 272,
+      "codigo": "GR-01",
+      "nombre": "Grua Polipasto",
+      "tipo": "motorElectrico",
+      "tipoNombre": "Motor Eléctrico",
+      "icono": "⚡",
+      "marca": "",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "baja",
+      "historial": [],
+      "especificaciones": {
+        "marca": "",
+        "modelo": "",
+        "potencia": "",
+        "rpm": 0,
+        "voltaje": "480V",
+        "intensidadNominal": 0,
+        "rodamientoAxial": "",
+        "rodamientoRadial": ""
+      }
+      },
+
+      {
+      "id": 273,
+      "codigo": "R-2",
+      "nombre": "Tanque Pulmon Flemaza R-2",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Destilación",
+      "areaCodigo": "40",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 3,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+
+     {
+  "id": 274,
+  "codigo": "F-FER",
+  "nombre": "Fosa de Fermentacion",
+  "tipo": "fosa",
+  "tipoNombre": "Fosa",
+  "icono": "🕳️",
+  "marca": "",
+  "area": "Fermentacion",
+  "areaCodigo": "30",
+  "estado": "Operativo",
+  "criticidad": "Alta",
+  "historial": [],
+  "especificaciones": {
+    "tipoFosa": "Fermentacion",
+    "capacidad": "25",
+    "material": "Concreto armado",
+    "profundidad": ""
+  }
+},
+
+{
+      "id": 275,
+      "codigo": "CMB-08",
+      "nombre": "Tanque de Combustible",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Fermentacion",
+      "areaCodigo": "30",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 20,
+        "material": "",
+        "tieneAgitador": false
+      }
+    },
+
+    {
+      "id": 276,
+      "codigo": "F-17",
+      "nombre": "Tanque de Recuperacion de Crema de Levadura F-17",
+      "tipo": "tanque",
+      "tipoNombre": "Tanque de Almacenamiento",
+      "icono": "🛢️",
+      "marca": "",
+      "area": "Fermentacion",
+      "areaCodigo": "30",
+      "estado": "Operativo",
+      "criticidad": "Alta",
+      "historial": [],
+      "especificaciones": {
+        "volumen": 20,
+        "material": "",
+        "tieneAgitador": false
+      }
+      },
+
+       {
+  "id": 277,
+  "codigo": "EG-10",
+  "nombre": "Equipo General AREA Recepcion de Materia Prima",
+  "tipo": "equipoGeneral",
+  "tipoNombre": "Equipo General,A/A, Pisos, Techo, Paredes,Tuberias",
+  "icono": "🔧",
+  "marca": "",
+  "area": "Recepción de Materia Prima",
+  "areaCodigo": "10",
+  "estado": "Operativo",
+  "criticidad": "",
+  "historial": [],
+  "especificaciones": {
+    "modelo": "",
+    "numeroSerie": "",
+    "capacidad": ""
+  }
+},
+
+{
+  "id": 278,
+  "codigo": "EG-20",
+  "nombre": "Equipo General AREA Dilucion",
+  "tipo": "equipoGeneral",
+  "tipoNombre": "Equipo General,A/A, Pisos, Techo, Paredes,Tuberias",
+  "icono": "🔧",
+  "marca": "",
+  "area": "Dilucion",
+  "areaCodigo": "20",
+  "estado": "Operativo",
+  "criticidad": "",
+  "historial": [],
+  "especificaciones": {
+  }
+},
+
+{
+  "id": 279,
+  "codigo": "EG-30",
+  "nombre": "Equipo General AREA Fermentacion",
+  "tipo": "equipoGeneral",
+  "tipoNombre": "Equipo General,A/A, Pisos, Techo, Paredes,Tuberias",
+  "icono": "🔧",
+  "marca": "",
+  "area": "Fermentacion",
+  "areaCodigo": "30",
+  "estado": "Operativo",
+  "criticidad": "",
+  "historial": [],
+  "especificaciones": {
+  }
+},
+
+{
+  "id": 280,
+  "codigo": "EG-40",
+  "nombre": "Equipo General AREA Destilacion",
+  "tipo": "equipoGeneral",
+  "tipoNombre": "Equipo General,A/A, Pisos, Techo, Paredes,Tuberias",
+  "icono": "🔧",
+  "marca": "",
+  "area": "Destilacion",
+  "areaCodigo": "40",
+  "estado": "Operativo",
+  "criticidad": "",
+  "historial": [],
+  "especificaciones": {
+  }
+},
+
+{
+  "id": 281,
+  "codigo": "EG-60",
+  "nombre": "Equipo General AREA Servicios industriales Vapor",
+  "tipo": "equipoGeneral",
+  "tipoNombre": "Equipo General,A/A, Pisos, Techo, Paredes,Tuberias",
+  "icono": "🔧",
+  "marca": "",
+  "area": "Servicios industriales Vapor",
+  "areaCodigo": "60",
+  "estado": "Operativo",
+  "criticidad": "",
+  "historial": [],
+  "especificaciones": {
+  }
+},
+
+{
+  "id": 282,
+  "codigo": "EG-61",
+  "nombre": "Equipo General AREA Servicios industriales Agua",
+  "tipo": "equipoGeneral",
+  "tipoNombre": "Equipo General,A/A, Pisos, Techo, Paredes,Tuberias",
+  "icono": "🔧",
+  "marca": "",
+  "area": "Servicios industriales Agua",
+  "areaCodigo": "61",
+  "estado": "Operativo",
+  "criticidad": "",
+  "historial": [],
+  "especificaciones": {
+  }
+},
+
+{
+  "id": 283,
+  "codigo": "EG-62",
+  "nombre": "Equipo General AREA Servicios industriales Torre de Enfriamiento",
+  "tipo": "equipoGeneral",
+  "tipoNombre": "Equipo General,A/A, Pisos, Techo, Paredes,Tuberias",
+  "icono": "🔧",
+  "marca": "",
+  "area": "Servicios industriales Torre de Enfriamiento",
+  "areaCodigo": "62",
+  "estado": "Operativo",
+  "criticidad": "",
+  "historial": [],
+  "especificaciones": {
+  }
+},
+
+{
+  "id": 284,
+  "codigo": "EG-64",
+  "nombre": "Equipo General AREA de Generadores Electricos",
+  "tipo": "equipoGeneral",
+  "tipoNombre": "Equipo General,A/A, Pisos, Techo, Paredes,Tuberias",
+  "icono": "🔧",
+  "marca": "",
+  "area": "Generadores Electricos",
+  "areaCodigo": "64",
+  "estado": "Operativo",
+  "criticidad": "",
+  "historial": [],
+  "especificaciones": {
+  }
+},
+
+{
+  "id": 285,
+  "codigo": "EG-65",
+  "nombre": "Equipo General AREA de Pozos Subterraneos",
+  "tipo": "equipoGeneral",
+  "tipoNombre": "Equipo General,A/A, Pisos, Techo, Paredes,Tuberias",
+  "icono": "🔧",
+  "marca": "",
+  "area": "Generadores Electricos",
+  "areaCodigo": "65",
+  "estado": "Operativo",
+  "criticidad": "",
+  "historial": [],
+  "especificaciones": {
+  }
+},
+
+{
+  "id": 286,
+  "codigo": "EG-66",
+  "nombre": "Equipo General AREA de Tanques Subterraneos (Hidroneumatico de planta)",
+  "tipo": "equipoGeneral",
+  "tipoNombre": "Equipo General,A/A, Pisos, Techo, Paredes,Tuberias",
+  "icono": "🔧",
+  "marca": "",
+  "area": "Tanques Subterraneos (Hidroneumatico de planta)",
+  "areaCodigo": "66",
+  "estado": "Operativo",
+  "criticidad": "",
+  "historial": [],
+  "especificaciones": {
+  }
+},
+
+{
+  "id": 287,
+  "codigo": "EG-67",
+  "nombre": "Equipo General AREA de Tanques Subterraneos (Hidroneumatico de Administracion)",
+  "tipo": "equipoGeneral",
+  "tipoNombre": "Equipo General,A/A, Pisos, Techo, Paredes,Tuberias",
+  "icono": "🔧",
+  "marca": "",
+  "area": "Tanques Subterraneos (Hidroneumatico de Administracion)",
+  "areaCodigo": "67",
+  "estado": "Operativo",
+  "criticidad": "",
+  "historial": [],
+  "especificaciones": {
+  }
+},
+
+{
+  "id": 288,
+  "codigo": "EG-80",
+  "nombre": "Equipo General AREA de Recepcion de Producto terminado",
+  "tipo": "equipoGeneral",
+  "tipoNombre": "Equipo General,A/A, Pisos, Techo, Paredes,Tuberias",
+  "icono": "🔧",
+  "marca": "",
+  "area": "Recepcion de Producto terminado",
+  "areaCodigo": "80",
+  "estado": "Operativo",
+  "criticidad": "",
+  "historial": [],
+  "especificaciones": {
+  }
+},
+
+{
+  "id": 289,
+  "codigo": "EG-81",
+  "nombre": "Equipo General AREA de Almacen de Producto terminado",
+  "tipo": "equipoGeneral",
+  "tipoNombre": "Equipo General,A/A, Pisos, Techo, Paredes,Tuberias",
+  "icono": "🔧",
+  "marca": "",
+  "area": "Almacen de Producto terminado",
+  "areaCodigo": "81",
+  "estado": "Operativo",
+  "criticidad": "",
+  "historial": [],
+  "especificaciones": {
+  }
+},
+
+{
+  "id": 290,
+  "codigo": "EG-12",
+  "nombre": "Equipo General AREA de Tanques de Quimicos",
+  "tipo": "equipoGeneral",
+  "tipoNombre": "Equipo General,A/A, Pisos, Techo, Paredes,Tuberias",
+  "icono": "🔧",
+  "marca": "",
+  "area": "Tanques de Quimicos",
+  "areaCodigo": "12",
+  "estado": "Operativo",
+  "criticidad": "",
+  "historial": [],
+  "especificaciones": {
+  }
+},
+
+{
+  "id": 291,
+  "codigo": "EG-07",
+  "nombre": "Equipo General AREA de Planta de tratamientos Efluentes Domesticos",
+  "tipo": "equipoGeneral",
+  "tipoNombre": "Equipo General,A/A, Pisos, Techo, Paredes,Tuberias",
+  "icono": "🔧",
+  "marca": "",
+  "area": "Planta de tratamientos Efluentes Domesticos",
+  "areaCodigo": "07",
+  "estado": "Operativo",
+  "criticidad": "",
+  "historial": [],
+  "especificaciones": {
+  }
+},
+
+{
+  "id": 292,
+  "codigo": "EG-08",
+  "nombre": "Equipo General AREA de Planta de Almacen de Vinaza",
+  "tipo": "equipoGeneral",
+  "tipoNombre": "Equipo General,A/A, Pisos, Techo, Paredes,Tuberias",
+  "icono": "🔧",
+  "marca": "",
+  "area": "Almacen de Vinaza",
+  "areaCodigo": "07",
+  "estado": "Operativo",
+  "criticidad": "",
+  "historial": [],
+  "especificaciones": {
+  }
+},
+
+{
+  "id": 293,
+  "codigo": "EG-08",
+  "nombre": "Equipo General AREA de Planta de Almacen de Vinaza",
+  "tipo": "equipoGeneral",
+  "tipoNombre": "Equipo General,A/A, Pisos, Techo, Paredes,Tuberias",
+  "icono": "🔧",
+  "marca": "",
+  "area": "Almacen de Vinaza",
+  "areaCodigo": "08",
+  "estado": "Operativo",
+  "criticidad": "",
+  "historial": [],
+  "especificaciones": {
+  }
+},
+
+{
+  "id": 294,
+  "codigo": "EG-70",
+  "nombre": "Equipo General AREA Taller de Mantenimiento",
+  "tipo": "equipoGeneral",
+  "tipoNombre": "Equipo General,A/A, Pisos, Techo, Paredes,Tuberias",
+  "icono": "🔧",
+  "marca": "",
+  "area": "Taller de Mantenimiento",
+  "areaCodigo": "70",
+  "estado": "Operativo",
+  "criticidad": "",
+  "historial": [],
+  "especificaciones": {
+  }
+},
+
+{
+  "id": 295,
+  "codigo": "EG-02",
+  "nombre": "Equipo General AREA Romana",
+  "tipo": "equipoGeneral",
+  "tipoNombre": "Equipo General,A/A, Pisos, Techo, Paredes,Tuberias",
+  "icono": "🔧",
+  "marca": "",
+  "area": "Romana",
+  "areaCodigo": "02",
+  "estado": "Operativo",
+  "criticidad": "",
+  "historial": [],
+  "especificaciones": {
+  }
+},
+
+{
+  "id": 296,
+  "codigo": "EG-70",
+  "nombre": "Equipo General AREA Sistema Contra Incendio",
+  "tipo": "equipoGeneral",
+  "tipoNombre": "Equipo General,A/A, Pisos, Techo, Paredes,Tuberias",
+  "icono": "🔧",
+  "marca": "",
+  "area": "Sistema Contra Incendio",
+  "areaCodigo": "68",
+  "estado": "Operativo",
+  "criticidad": "",
+  "historial": [],
+  "especificaciones": {
+  }
+}
+
+
+
+
+
+
+
+
+
+  ]
+}
+

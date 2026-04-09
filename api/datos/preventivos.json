@@ -1,0 +1,2694 @@
+[
+    {
+        "id": 1774443319384,
+        "areaNombre": "Plantas de Tratamiento #1 y 2",
+        "fecha": "2026-03-14",
+        "prioridad": "Media",
+        "titulo": "Inspección a las Plantas de Tratamiento de Efluentes Domésticos #1",
+        "estado": "Pendiente",
+        "items": [
+            {
+                "orden": 1,
+                "item": "Chequeo de bomba de succion al tanque (vibracion, tuberias)",
+                "hallazgo": "Bomba de succión a tanque en operación normal. Niveles de vibración dentro de los parámetros. Inspección visual de tuberías confirma integridad estructural, sin fugas en juntas ni soportes sueltos.",
+                "accionRecomendada": "Continuar con monitoreo de parámetros y mantenimiento preventivo",
+                "materiales": []
+            },
+            {
+                "orden": 2,
+                "item": "Chequeo de lineas de Aire",
+                "hallazgo": "Estado operativo y en servicio estable",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 3,
+                "item": "Chequeo de tanque de recepcion de sedimento y cloracion",
+                "hallazgo": "Estado operativo",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 4,
+                "item": "Chequeo de inyeccion de cloro",
+                "hallazgo": "Se encuentra activo",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 5,
+                "item": "Limpieza general del area",
+                "hallazgo": "Se requiere la Limpieza General del área",
+                "accionRecomendada": "Planificarla a la brevedad posible",
+                "materiales": []
+            },
+            {
+                "orden": 6,
+                "item": "Revision de cerca perimetral",
+                "hallazgo": "Se encuentra deteriorado, requiere reparación y pintura",
+                "accionRecomendada": "",
+                "materiales": [
+                    {
+                        "descripcion": "Pintura Verde",
+                        "cantidad": "3",
+                        "unidad": "galones"
+                    },
+                    {
+                        "descripcion": "Pintura Negra",
+                        "cantidad": "3",
+                        "unidad": "galones"
+                    },
+                    {
+                        "descripcion": "Pintura Amarilla",
+                        "cantidad": "3",
+                        "unidad": "galones"
+                    },
+                    {
+                        "descripcion": "Pintura Aluminio",
+                        "cantidad": "3",
+                        "unidad": "galones"
+                    }
+                ]
+            },
+            {
+                "orden": 7,
+                "item": "Revision de estructura metalica",
+                "hallazgo": "Se determino que es requerido el cambio de la caminería en la parte alta del tanque y el cambio de techo de la bomba de cloro 1 y el compresor de aire",
+                "accionRecomendada": "",
+                "materiales": [
+                    {
+                        "descripcion": "Lámina 3\/4",
+                        "cantidad": "3",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Techo de la caja de control (fabricar)",
+                        "cantidad": "",
+                        "unidad": ""
+                    },
+                    {
+                        "descripcion": "Tubería de Sólido (Fabricar)",
+                        "cantidad": "",
+                        "unidad": ""
+                    },
+                    {
+                        "descripcion": "Láminas de 6 mts",
+                        "cantidad": "5",
+                        "unidad": "pza"
+                    }
+                ]
+            }
+        ],
+        "timestamp": "2026-03-25T12:55:19.384Z"
+    },
+    {
+        "id": 1774447495930,
+        "areaNombre": "Plantas de Tratamiento #1 y 2",
+        "fecha": "2026-03-25",
+        "prioridad": "Media",
+        "titulo": "Inspección a las Plantas de Tratamiento de Efluentes Domésticos #2",
+        "estado": "Pendiente",
+        "items": [
+            {
+                "orden": 1,
+                "item": "Chequeo de bomba de succion al tanque (vibracion, tuberias)",
+                "hallazgo": "Bomba operativa. Se cambio Válvula Check de 2\" roscado SS",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 2,
+                "item": "Chequeo de lineas de Aire",
+                "hallazgo": "Operativo. Se realizó cambio de Válvula 3\/4 de compuerta para línea de aire",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 3,
+                "item": "Chequeo de tanque de recepcion de sedimento y cloracion",
+                "hallazgo": "Se encuentra operativo y en buen estado",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 4,
+                "item": "Chequeo de inyeccion de cloro",
+                "hallazgo": "Estado operativo",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 5,
+                "item": "Limpieza general del area",
+                "hallazgo": "Área conforme",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 6,
+                "item": "Revision de cerca perimetral",
+                "hallazgo": "Se requiere la reposición de malla alfajol en puntos de vulnerabilidad detectados y mantenimiento preventivo mediante pintura.",
+                "accionRecomendada": "Priorizar la instalación de la malla para eliminar brechas de seguridad en el recinto y programar la pintura",
+                "materiales": [
+                    {
+                        "descripcion": "Alfajol",
+                        "cantidad": "1",
+                        "unidad": "rollo"
+                    },
+                    {
+                        "descripcion": "Tubo de 3\/4",
+                        "cantidad": "4",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Pintura Aluminio",
+                        "cantidad": "4",
+                        "unidad": "galones"
+                    }
+                ]
+            },
+            {
+                "orden": 7,
+                "item": "Revision de estructura metalica",
+                "hallazgo": "Se requiere intervención en la Planta de tratamiento para la sustitución de tuberías en el sistema de cloración y el cambio de soportes estructurales en el tanque de recepción. Asimismo, se contempla el mantenimiento preventivo (limpieza y pintura) de los tanques internos y la adecuación o cambio de caminerías",
+                "accionRecomendada": "Planificar a la brevedad estas actividades",
+                "materiales": [
+                    {
+                        "descripcion": "Tuberia 4\" 6 mts H\/N (Tanque de Cloración)",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Grating 1 x 1\/8 x 0,91 (Para Caminería)",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Pintura Epoxica (Tanques Internos)",
+                        "cantidad": "",
+                        "unidad": ""
+                    }
+                ]
+            }
+        ],
+        "timestamp": "2026-03-25T14:04:55.930Z"
+    },
+    {
+        "id": 1774450273889,
+        "areaNombre": "Pozos de Agua #1,2,3,4",
+        "fecha": "2026-02-21",
+        "prioridad": "Media",
+        "titulo": "Inspección al Pozo #1",
+        "estado": "Pendiente",
+        "items": [
+            {
+                "orden": 1,
+                "item": "Chequeo de componentes electricos",
+                "hallazgo": "Se realizó chequeo, se encuentra operativo",
+                "accionRecomendada": "Continuar con los chequeos rutinarios para asegurarse que los componentes eléctricos se mantengan en condiciones óptimas",
+                "materiales": []
+            },
+            {
+                "orden": 2,
+                "item": "Revision de valvulas",
+                "hallazgo": "Las válvulas se encuentran operativas y en condiciones",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 3,
+                "item": "Revision de cercas perimetrales",
+                "hallazgo": "Se detectó la falta de soporte en un lado de la cerca y la puerta de entrada",
+                "accionRecomendada": "Planificar la intervención a la cerca cuando los materiales se encuentren en stock",
+                "materiales": [
+                    {
+                        "descripcion": "Tubo galvanizado 2\" x 6mts",
+                        "cantidad": "3",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Malla para cercado",
+                        "cantidad": "4",
+                        "unidad": "rollos"
+                    }
+                ]
+            },
+            {
+                "orden": 4,
+                "item": "Revision de estructura metalica",
+                "hallazgo": "Adecuación y refuerzo de techado protector para tablero eléctrico principal.",
+                "accionRecomendada": "Planificar la instalación",
+                "materiales": []
+            },
+            {
+                "orden": 5,
+                "item": "Revision de cableado y tuberia",
+                "hallazgo": "Cableado operativo. Fabricar Tubería de 1\" de línea que sale de la descarga del pozo al tanque se agua del sistema de potabilización.",
+                "accionRecomendada": "",
+                "materiales": [
+                    {
+                        "descripcion": "tubos 6 mts * 1 pulgada",
+                        "cantidad": "4",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Codos 90° de 1 pulgada",
+                        "cantidad": "4",
+                        "unidad": "pza"
+                    }
+                ]
+            }
+        ],
+        "timestamp": "2026-03-25T14:51:13.889Z"
+    },
+    {
+        "id": 1774453557943,
+        "areaNombre": "Pozos de Agua #1,2,3,4",
+        "fecha": "2026-03-25",
+        "prioridad": "Media",
+        "titulo": "Inspección al Pozo #2",
+        "estado": "Pendiente",
+        "items": [
+            {
+                "orden": 1,
+                "item": "Chequeo de componentes electricos",
+                "hallazgo": "Operativa",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 2,
+                "item": "Revision de valvulas",
+                "hallazgo": "Operativas y en buen estado. Válvula Check en descarga de la bomba deteriorada",
+                "accionRecomendada": "Cambiar la válvula Check cuando esa se encuentre en stock",
+                "materiales": [
+                    {
+                        "descripcion": "Válvula Check 6\"",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 3,
+                "item": "Revision de cercas perimetrales",
+                "hallazgo": "Falta puerta de entrada y mejora de la cerca",
+                "accionRecomendada": "",
+                "materiales": [
+                    {
+                        "descripcion": "Alfajol",
+                        "cantidad": "2",
+                        "unidad": "rollos"
+                    }
+                ]
+            },
+            {
+                "orden": 4,
+                "item": "Revision de estructura metalica",
+                "hallazgo": "Se requiere el desplazamiento de malla para facilitar el acceso al tablero eléctrico desde el exterior del área del pozo. La estructura se ve afectada por la falta de un tramo de soporte superior",
+                "accionRecomendada": "Trazar y planificar la reubicación de la malla. Colocar el tramo de soporte superior faltante",
+                "materiales": []
+            },
+            {
+                "orden": 5,
+                "item": "Revision de cableado y tuberia",
+                "hallazgo": "Operativo, pero con la necesidad de limpieza y pintura",
+                "accionRecomendada": "Planificar limpieza y pintura de la tubería",
+                "materiales": [
+                    {
+                        "descripcion": "Pintura verde",
+                        "cantidad": "0",
+                        "unidad": "galones"
+                    },
+                    {
+                        "descripcion": "Pintura azul",
+                        "cantidad": "0",
+                        "unidad": "galones"
+                    },
+                    {
+                        "descripcion": "Pintura amarilla",
+                        "cantidad": "0",
+                        "unidad": "galones"
+                    }
+                ]
+            }
+        ],
+        "timestamp": "2026-03-25T15:45:57.943Z"
+    },
+    {
+        "id": 1774461462260,
+        "areaNombre": "Pozos de Agua #1,2,3,4",
+        "fecha": "2026-03-25",
+        "prioridad": "Media",
+        "titulo": "Inspección al Pozo #3",
+        "estado": "Pendiente",
+        "items": [
+            {
+                "orden": 1,
+                "item": "Chequeo de componentes electricos",
+                "hallazgo": "Operando con normalidad",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 2,
+                "item": "Revision de valvulas",
+                "hallazgo": "Operando en buenas condiciones",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 3,
+                "item": "Revision de cercas perimetrales",
+                "hallazgo": "El cercado de este pozo no cuenta con puerta ni paral superior",
+                "accionRecomendada": "Fabricar tanto la puerta como el paral para resolver esta contrariedad",
+                "materiales": []
+            },
+            {
+                "orden": 4,
+                "item": "Revision de estructura metalica",
+                "hallazgo": "Se encuentran en buen estado, pero con la necesidad de mantenimiento y pintura",
+                "accionRecomendada": "Planificar limpieza y pintura de las estructuras",
+                "materiales": []
+            },
+            {
+                "orden": 5,
+                "item": "Revision de cableado y tuberia",
+                "hallazgo": "Tubería en buen estado",
+                "accionRecomendada": "",
+                "materiales": []
+            }
+        ],
+        "timestamp": "2026-03-25T17:57:42.260Z"
+    },
+    {
+        "id": 1774462210698,
+        "areaNombre": "Pozos de Agua #1,2,3,4",
+        "fecha": "2026-03-25",
+        "prioridad": "Media",
+        "titulo": "Inspección al Pozo #4",
+        "estado": "Pendiente",
+        "items": [
+            {
+                "orden": 1,
+                "item": "Chequeo de componentes electricos",
+                "hallazgo": "Operativos",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 2,
+                "item": "Revision de valvulas",
+                "hallazgo": "Operativas, en buenas condiciones",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 3,
+                "item": "Revision de cercas perimetrales",
+                "hallazgo": "El alfajol de la cerca se encuentra deteriorado, necesita ser reemplazado",
+                "accionRecomendada": "Planificar el cambio de Alfajol en cuanto este se encuentre en stock",
+                "materiales": []
+            },
+            {
+                "orden": 4,
+                "item": "Revision de estructura metalica",
+                "hallazgo": "No tiene soporte superior alrededor de la cerca y puerta",
+                "accionRecomendada": "Fabricar soporte",
+                "materiales": []
+            },
+            {
+                "orden": 5,
+                "item": "Revision de cableado y tuberia",
+                "hallazgo": "Operativa",
+                "accionRecomendada": "",
+                "materiales": []
+            }
+        ],
+        "timestamp": "2026-03-25T18:10:10.698Z"
+    },
+    {
+        "id": 1774462854536,
+        "areaNombre": "Fermentación",
+        "fecha": "2026-02-13",
+        "prioridad": "Media",
+        "titulo": "Inspección al área de Fermentación",
+        "estado": "Pendiente",
+        "items": [
+            {
+                "orden": 1,
+                "item": "Revisión de motores y bombas, prestando especial atención a vibraciones y consumo de energía según la carga",
+                "hallazgo": "Todo opera con normalidad",
+                "accionRecomendada": "Inspecciones y chequeos constantes",
+                "materiales": []
+            },
+            {
+                "orden": 2,
+                "item": "Revisión exhaustiva de válvulas y tuberías",
+                "hallazgo": "Algunas válvulas se encuentran en deterioro",
+                "accionRecomendada": "Reemplazar las válvulas deterioradas",
+                "materiales": [
+                    {
+                        "descripcion": "Válvula de 3\/4 SS Pase Rápido (Marca Bray)",
+                        "cantidad": "18",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Válvula de 1\" de bronce (Marca Bray)",
+                        "cantidad": "3",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Válvula de 2\" SS Pase Rápido (Marca Bray)",
+                        "cantidad": "3",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Válvula de 3\" Pase Rápido (Marca Bray)",
+                        "cantidad": "2",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Válvula de 4\" Pase Rápido (Marca Bray)",
+                        "cantidad": "6",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Válvula de 6\" Pase Rápido para fondo de cuba",
+                        "cantidad": "8",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Válvulas Check 3\" en descarga de la bomba",
+                        "cantidad": "6",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 3,
+                "item": "Revisión del cableado y tuberías eléctricas",
+                "hallazgo": "Se requiere la instalación de cajetines faltantes en tuberías eléctricas de los niveles 1 y 2. Adicionalmente es necesaria la sustitución de 1,200 metros de conductor N° 6 AWG para alimentación de potencia desde el tablero del tanque F-9 hacia motores de cubas (1 al 6 y 8), debido a pérdida de aislamiento.",
+                "accionRecomendada": "Fabricar los cajetines faltantes en la brevedad posible, y cuando los metros necesarios de conductor se encuentren en stock planificar estas actividades",
+                "materiales": [
+                    {
+                        "descripcion": "Conductor de cobre calibre 6 AWG",
+                        "cantidad": "12",
+                        "unidad": "rollos"
+                    }
+                ]
+            },
+            {
+                "orden": 4,
+                "item": "Revisión de intercambiadores, válvulas y tuberías asociadas",
+                "hallazgo": "Todo operativo y en buenas condiciones",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 5,
+                "item": "Revisión de tuberías de 2, 4, 6 y 8 pulgadas del puente de suministro",
+                "hallazgo": "Realizado. Todo funciona con normalidad",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 6,
+                "item": "Revisión de tuberías y válvulas de inyección de vapor",
+                "hallazgo": "Operando con normalidad",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 7,
+                "item": "Revisión de fugas en tanques",
+                "hallazgo": "Se encontraron fugas en las cubas F12-6 y F12-4. La fuga en F12-6 fue corregida y dejada en funcionamiento; por otro lado, la fuga en F12-4 no logró ser corregida en su totalidad debido a la falta de electrodos",
+                "accionRecomendada": "Pedir los electrodos con prioridad y corregir la fuga a la brevedad posible",
+                "materiales": [
+                    {
+                        "descripcion": "Electrodos",
+                        "cantidad": "0",
+                        "unidad": "0"
+                    }
+                ]
+            },
+            {
+                "orden": 8,
+                "item": "Limpieza de la fosa recolectora de levadura",
+                "hallazgo": "Todo en norma",
+                "accionRecomendada": "Realizar limpieza periódicamente",
+                "materiales": []
+            },
+            {
+                "orden": 9,
+                "item": "Revisión de la tubería de aire utilizada para diluir los sedimentos en la fosa",
+                "hallazgo": "Operativa, en buen estado",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 10,
+                "item": "Revisión de la iluminación y cableado",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 11,
+                "item": "Revisión de los componentes eléctricos de protección de motores",
+                "hallazgo": "Los motores de las cubas F12-1, F12-2, F12-3 y F12-6, requieren reemplazo del térmico de 40 a 60 AMP, y del contactor de 65 AMP. El de la Cuba F12-4 solo necesita cambio del contactor de 65 AMP",
+                "accionRecomendada": "Planificar el reemplazo de estos térmicos y contactores cuando se encuentren en el stock de la empresa",
+                "materiales": [
+                    {
+                        "descripcion": "térmico de 40 a 60 AMP",
+                        "cantidad": "4",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "contactor de 65 AMP",
+                        "cantidad": "5",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 12,
+                "item": "Revisión de la estructura general del área",
+                "hallazgo": "Es necesaria la reparación de los canales de lluvia, y el reemplazo de grating y marcos",
+                "accionRecomendada": "Fabricar canales de lluvia y reemplazar el grating y sus marcos",
+                "materiales": []
+            },
+            {
+                "orden": 13,
+                "item": "Revisión de techos",
+                "hallazgo": "Se requiere reemplazo de láminas, limpieza y pintura",
+                "accionRecomendada": "",
+                "materiales": [
+                    {
+                        "descripcion": "Láminas de acerolit 6mts",
+                        "cantidad": "20",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Pintura amarilla",
+                        "cantidad": "0",
+                        "unidad": ""
+                    },
+                    {
+                        "descripcion": "Pintura verde",
+                        "cantidad": "0",
+                        "unidad": ""
+                    },
+                    {
+                        "descripcion": "Pintura azul",
+                        "cantidad": "0",
+                        "unidad": ""
+                    },
+                    {
+                        "descripcion": "Pintura marrrón",
+                        "cantidad": "0",
+                        "unidad": ""
+                    },
+                    {
+                        "descripcion": "Pintura naranja",
+                        "cantidad": "0",
+                        "unidad": ""
+                    }
+                ]
+            },
+            {
+                "orden": 14,
+                "item": "Revisión de instrumentos de medición de temperatura y presión",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 15,
+                "item": "Revisión de las líneas de lavado de cubas",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 16,
+                "item": "Limpieza general del área",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 17,
+                "item": "Revisión de lubricantes",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 18,
+                "item": "Cajetines cableado y tuberia electrica",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 19,
+                "item": "Escaleras del area",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            }
+        ],
+        "timestamp": "2026-03-25T18:20:54.536Z"
+    },
+    {
+        "id": 1774467713980,
+        "areaNombre": "Sistema Hidroneumatico Planta",
+        "fecha": "2026-03-25",
+        "prioridad": "Media",
+        "titulo": "Inspección Hidroneumático de Planta",
+        "estado": "Pendiente",
+        "items": [
+            {
+                "orden": 1,
+                "item": "Revisión de empaques para la corrección de fugas existentes",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 2,
+                "item": "Revisión del compresor de aire que presuriza el tanque principal",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 3,
+                "item": "Revisión de componentes eléctricos para la detección de puntos calientes",
+                "hallazgo": "Se necesita reemplazo de Relé",
+                "accionRecomendada": "",
+                "materiales": [
+                    {
+                        "descripcion": "Relé de Nivel 220V",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 4,
+                "item": "Revisión del cableado y tuberías",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 5,
+                "item": "Revisión de vibraciones y consumo de energía de forma periódica",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 6,
+                "item": "Revisión de válvulas y conexiones",
+                "hallazgo": "Se requiere cambio de válvulas y conexiones por deterioro, y una rampa de conector curvo cableado de potencia, para evitar que los cables sean pisados",
+                "accionRecomendada": "Fabricar y planificar la rampa, reemplazar las válvulas y las conexiones",
+                "materiales": [
+                    {
+                        "descripcion": "Unión tipo \"T\" de 1\/2\"",
+                        "cantidad": "2",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Unión universal de 1\/2\"",
+                        "cantidad": "2",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Válvulas 1\/2\" Cierre Rápido",
+                        "cantidad": "2",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Válvulas de aguja tipo angular",
+                        "cantidad": "2",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Bushing de 1\" a 1\/2\"",
+                        "cantidad": "2",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Presostatos 0-100 PSI",
+                        "cantidad": "5",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 7,
+                "item": "Revisión de válvulas de drenaje",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 8,
+                "item": "Revisión de válvulas de succión de bombas",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 9,
+                "item": "Revisión de succión de bombas (chequeo de succión)",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 10,
+                "item": "Revisión de manómetros y conexiones",
+                "hallazgo": "Se debe reemplazar el control de nivel de varillas y el visor de nivel del tanque pulmón",
+                "accionRecomendada": "",
+                "materiales": []
+            }
+        ],
+        "timestamp": "2026-03-25T19:41:53.980Z"
+    },
+    {
+        "id": 1774468609998,
+        "areaNombre": "Sistema de cuba volante, alimentación de agua caliente y bombeo de vinaza",
+        "fecha": "2026-03-25",
+        "prioridad": "Media",
+        "titulo": "Inspección de Cuba Volante",
+        "estado": "Pendiente",
+        "items": [
+            {
+                "orden": 1,
+                "item": "Chequeo de vibración y consumo de energía de motores y bombas",
+                "hallazgo": "Chequeo realizado",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 2,
+                "item": "Chequeo de acoples",
+                "hallazgo": "Realizado",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 3,
+                "item": "Chequeo de nivel de lubricación",
+                "hallazgo": "Cumplido",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 4,
+                "item": "Chequeo de válvulas de paso rápido y check",
+                "hallazgo": "Realizado",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 5,
+                "item": "Chequeo de tubería",
+                "hallazgo": "Realizado",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 6,
+                "item": "Chequeo de componentes eléctricos de los circuitos asociados",
+                "hallazgo": "Todo en los parámetros",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 7,
+                "item": "Chequeo de tanquería",
+                "hallazgo": "Se requiere reparación de ambos anillos superiores del Tanque de 1.000L Cuba Volante",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 8,
+                "item": "Chequeo de estructura",
+                "hallazgo": "Reconstrucción de la tapa del Tanque Superior y la Baranda de resguardo",
+                "accionRecomendada": "Planificar a la brevedad posible",
+                "materiales": []
+            },
+            {
+                "orden": 9,
+                "item": "Chequeo de manómetros de presión",
+                "hallazgo": "Se requiere la instalación de manómetro de 0 a 100 PSI",
+                "accionRecomendada": "Planificar instalación cuando este se encuentre en el stock de la empresa",
+                "materiales": []
+            },
+            {
+                "orden": 10,
+                "item": "Chequeo de empaques de bomba",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 11,
+                "item": "Chequeo de cableado y tubería",
+                "hallazgo": "Las tuberías necesitan ser pintadas",
+                "accionRecomendada": "Planificar",
+                "materiales": []
+            },
+            {
+                "orden": 12,
+                "item": "Megado de motores",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 13,
+                "item": "Chequeo de sistemas de enfriamiento de empaques de las bombas",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 14,
+                "item": "Chequeo de intercambiadores de calor de la planta de recolección de agua caliente",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 15,
+                "item": "Limpieza de la tanquilla recolectora de vinaza",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            }
+        ],
+        "timestamp": "2026-03-25T19:56:49.998Z"
+    },
+    {
+        "id": 1774470297014,
+        "areaNombre": "Generador electrico 100KVA",
+        "fecha": "2026-02-13",
+        "prioridad": "Media",
+        "titulo": "Inspección al Generador de 100KVA",
+        "estado": "Pendiente",
+        "items": [
+            {
+                "orden": 1,
+                "item": "Revisión de niveles de aceite",
+                "hallazgo": "Nivel de Aceite completo",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 2,
+                "item": "Revisión de combustible y filtros",
+                "hallazgo": "Nivel de tanque de gasoil de marca 40% de gasoil. Se requiere reemplaza los filtros separadores de agua",
+                "accionRecomendada": "Planificar el reemplazo de los filtros cuando estos se encuentren en stock",
+                "materiales": [
+                    {
+                        "descripcion": "Filtro de aceite P- 551329",
+                        "cantidad": "3",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Separador de Agua P-550588",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 3,
+                "item": "Revisión de refrigerante y radiador",
+                "hallazgo": "Falta envase del refrigerante y a su vez se requiere comprar refrigerante para tener en stock",
+                "accionRecomendada": "Planificar para cuando este se encuentre en el stock",
+                "materiales": []
+            },
+            {
+                "orden": 4,
+                "item": "Revisión de radiador de enfriamiento de aire de los turbos",
+                "hallazgo": "Revisión cumplida, no se observan fugas",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 5,
+                "item": "Revisión de horas de trabajo para el servicio de cambio de lubricantes",
+                "hallazgo": "En este momento tiene 84 horas de trabajo",
+                "accionRecomendada": "Estar al pendiente de cuando se cumplan las 166 horas de trabajo restantes para el siguiente cambio de lubricantes",
+                "materiales": []
+            },
+            {
+                "orden": 6,
+                "item": "Revisión de correas del ventilador de succión de aire",
+                "hallazgo": "Correa tensada, en buenas condiciones",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 7,
+                "item": "Revisión de filtros de aire",
+                "hallazgo": "El indicador de restricción del filtro de aire se encuentra en colore verde estando el equipo encendido, lo que indica que está en buenas condiciones",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 8,
+                "item": "Revisión de hermeticidad de cabina externa",
+                "hallazgo": "No posee cabina",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 9,
+                "item": "Revisión de amperaje de baterías para arranque automático",
+                "hallazgo": "Batería en buen estado",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 10,
+                "item": "Limpieza y lavado externo e interno del contenedor",
+                "hallazgo": "Requiere de limpieza periódicamente",
+                "accionRecomendada": "",
+                "materiales": []
+            }
+        ],
+        "timestamp": "2026-03-25T20:24:57.014Z"
+    },
+    {
+        "id": 1774471386310,
+        "areaNombre": "Dilucion",
+        "fecha": "2026-02-11",
+        "prioridad": "Media",
+        "titulo": "Inspección al área de Dilución",
+        "estado": "Pendiente",
+        "items": [
+            {
+                "orden": 1,
+                "item": "Revisión exhaustiva de puntos de vibración y consumo de energía de motores y bombas",
+                "hallazgo": "Operativa",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 2,
+                "item": "Inspección del sistema de válvulas y tuberías",
+                "hallazgo": "Se requiere reemplazo de tubería en línea de descarga de las bombas F-9 y F-20 hacia las cubas",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 3,
+                "item": "Verificación y calibración de instrumentos de medición de presión y temperatura",
+                "hallazgo": "Reemplazo de termómetro del dilutor de 0 a 100 KVA. Los demás operativos y en condiciones",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 4,
+                "item": "Detección y reparación de fugas",
+                "hallazgo": "Desmantelamiento de 1\" y 2\" detrás del tanque F-9 y corregir fuga en línea de aguas negras detrás del tanque F-9",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 5,
+                "item": "Revisión integral de la tanquería",
+                "hallazgo": "Operativa. Se le debe reemplazar el nivel",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 6,
+                "item": "Inspección y mejora del alumbrado del área",
+                "hallazgo": "Agregar iluminación interna al F-20, reemplazar luminaria en Tanque Romana, mejorar el cableado y la tubería en tanque de la romana; colocar tapa de cojinete y cajetines faltantes.",
+                "accionRecomendada": "Fabricar la tapa de cojinete y cajetines faltantes. Planificar esta y el resto de las actividades cuando los materiales necesarios se encuentren en stock",
+                "materiales": []
+            },
+            {
+                "orden": 7,
+                "item": "Limpieza y acondicionamiento general del área",
+                "hallazgo": "Requiere limpieza y pintura",
+                "accionRecomendada": "Planificar",
+                "materiales": []
+            },
+            {
+                "orden": 8,
+                "item": "Revisión y actualización de señalizaciones y codificaciones del área y equipos",
+                "hallazgo": "Se requieren identificaciones del tanque F-9, tablero de control de bomba F-9 y F-20, tanque pulmón y bomba de melaza",
+                "accionRecomendada": "",
+                "materiales": []
+            }
+        ],
+        "timestamp": "2026-03-25T20:43:06.310Z"
+    },
+    {
+        "id": 1774528092908,
+        "areaNombre": "Compresor Davey",
+        "fecha": "2026-03-26",
+        "prioridad": "Media",
+        "titulo": "Inspección al Compresor Davey",
+        "estado": "Pendiente",
+        "items": [
+            {
+                "orden": 1,
+                "item": "Revisión de niveles de aceite",
+                "hallazgo": "Se debe completar el aceite para estar en su nivel adecuado",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 2,
+                "item": "Revisión de válvulas de seguridad",
+                "hallazgo": "Revisión cumplida",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 3,
+                "item": "Revisión de correas del sistema de enfriamiento",
+                "hallazgo": "Se requiere cambio de correas en estado de deterioro",
+                "accionRecomendada": "Reemplazar cuando estas se encuentren en stock",
+                "materiales": [
+                    {
+                        "descripcion": "Correa B-70",
+                        "cantidad": "4",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 4,
+                "item": "Revisión de vibración y consumo de energía",
+                "hallazgo": "Cumplido, todo en regla",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 5,
+                "item": "Revisión de mangueras de diferentes diámetros de los diferentes sistemas",
+                "hallazgo": "Se corrigen las fugas y queda en periodo de prueba",
+                "accionRecomendada": "Estar al pendiente del periodo de prueba por si vuelve a presentar fugas",
+                "materiales": []
+            },
+            {
+                "orden": 6,
+                "item": "Revisión de válvulas y tuberías",
+                "hallazgo": "Necesita cambio de válvulas de compuerta 2\"",
+                "accionRecomendada": "Cambiar a la brevedad posible cuando se encuentren en stock",
+                "materiales": [
+                    {
+                        "descripcion": "Filtro 3\/4",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Unión 3\/4",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Válvula de 3\/4 pase rápido",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Válvula de 3\/4 Compuerta",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Tubo H\/N 3\/4 6 mts",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Trampa de agua 3\/4",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    }
+                ]
+            }
+        ],
+        "timestamp": "2026-03-26T12:28:12.908Z"
+    },
+    {
+        "id": 1774528448214,
+        "areaNombre": "Compresor Nash",
+        "fecha": "2026-03-26",
+        "prioridad": "Media",
+        "titulo": "Inspección al Compresor Nash",
+        "estado": "Pendiente",
+        "items": [
+            {
+                "orden": 1,
+                "item": "Revisión de vibración y consumo del motor",
+                "hallazgo": "Cumplida, todo en orden",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 2,
+                "item": "Revisión de acoples y empaques del sistema de presurizado",
+                "hallazgo": "Todo en orden",
+                "accionRecomendada": "Requiere revisión y cambio de empaque periódicamente",
+                "materiales": []
+            },
+            {
+                "orden": 3,
+                "item": "Revisión de componentes eléctricos",
+                "hallazgo": "Cumplida",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 4,
+                "item": "Revisión de válvulas",
+                "hallazgo": "Se requiere reemplazo de válvulas",
+                "accionRecomendada": "",
+                "materiales": [
+                    {
+                        "descripcion": "Valvula de compuerta 1\/2\"",
+                        "cantidad": "3",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "válvula de paso rápido 3\/4\"",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Válvula de compuerta 3\/4\"",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 5,
+                "item": "Revisión de medidores de presión (instrumentos)",
+                "hallazgo": "Cumplida",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 6,
+                "item": "Revisión de tuberías y pulmones de recepción de aire",
+                "hallazgo": "Cumplida",
+                "accionRecomendada": "",
+                "materiales": []
+            }
+        ],
+        "timestamp": "2026-03-26T12:34:08.214Z"
+    },
+    {
+        "id": 1774529515571,
+        "areaNombre": "Laboratorio",
+        "fecha": "2026-02-20",
+        "prioridad": "Media",
+        "titulo": "Inspección al Laboratorio",
+        "estado": "Pendiente",
+        "items": [
+            {
+                "orden": 1,
+                "item": "Revisión exhaustiva de puertas y ventanas",
+                "hallazgo": "La puerta principal necesita cuadrarse. Los marcos de las ventanas necesitan ser restaurados debido al deterioro",
+                "accionRecomendada": "Planificar actividad",
+                "materiales": []
+            },
+            {
+                "orden": 2,
+                "item": "Verificación y ajuste de cerraduras",
+                "hallazgo": "La cerradura de la puerta principal necesita reemplazo, y la puerta trasera o salida de emergencia necesita una cerradura empotrada",
+                "accionRecomendada": "Sustituir las cerraduras anteriores por las requeridas cuando estas se encuentre en el stock",
+                "materiales": [
+                    {
+                        "descripcion": "Cerradura de pomo",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Cerradura empotrada",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 3,
+                "item": "Inspección del sistema de alumbrado (interior y exterior)",
+                "hallazgo": "El cuarto de aguas residuales requiere la reparación del alumbrado, y el lado del tanque de agua suave requiere un faro Led",
+                "accionRecomendada": "Planificar actividad con la brevedad posible",
+                "materiales": [
+                    {
+                        "descripcion": "Tubos led 1,20 mts",
+                        "cantidad": "19",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Faro Led",
+                        "cantidad": "0",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 4,
+                "item": "Evaluación del estado de paredes y pisos",
+                "hallazgo": "Las paredes del cuarto residual requieren ser frisadas",
+                "accionRecomendada": "Planificar actividad",
+                "materiales": []
+            },
+            {
+                "orden": 5,
+                "item": "Revisión completa de áreas de baños (damas y caballeros)",
+                "hallazgo": "Revisión cumplida, todo en norma",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 6,
+                "item": "Inspección de escritorios y sillas de oficina",
+                "hallazgo": "Se deben reemplazar 4 sillas de escritorio que se encuentran deterioradas",
+                "accionRecomendada": "Pedirlas para hacer el reemplazo",
+                "materiales": [
+                    {
+                        "descripcion": "Sillas de oficina",
+                        "cantidad": "04",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 7,
+                "item": "Revisión de interruptores y conexiones eléctricas",
+                "hallazgo": "Se debe realizar el cambio de 8 toma corrientes",
+                "accionRecomendada": "Planificar el reemplazo para cuando estos se encuentren en stock",
+                "materiales": [
+                    {
+                        "descripcion": "Tomacoriente doble 110v",
+                        "cantidad": "08",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 8,
+                "item": "Evaluación del funcionamiento de los sistemas de aire acondicionado",
+                "hallazgo": "En buen estado",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 9,
+                "item": "Inspección de la fachada externa",
+                "hallazgo": "La fachada necesita limpieza y pintura, que las tuberías fuera de servicio sean desmanteladas y la reparación de los drenajes de aire acondicionado",
+                "accionRecomendada": "Planificar actividades",
+                "materiales": []
+            },
+            {
+                "orden": 10,
+                "item": "Revision de lavaderos y tuberias",
+                "hallazgo": "Se debe realizar el reemplazo e instalación de dos fregaderos con sus llaves que se encuentran en deterioro",
+                "accionRecomendada": "Planificar reemplazo cuando los fregaderos se encuentren en stock",
+                "materiales": [
+                    {
+                        "descripcion": "Fregadero doble tina",
+                        "cantidad": "02",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Llave de fregadero doble",
+                        "cantidad": "02",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 11,
+                "item": "Revision de campana de succion",
+                "hallazgo": "Campanas en buen estado",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 12,
+                "item": "Revision de calentadores de melaza",
+                "hallazgo": "Buen estado",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 13,
+                "item": "Revision de neveras",
+                "hallazgo": "B",
+                "accionRecomendada": "Buen estado",
+                "materiales": []
+            },
+            {
+                "orden": 14,
+                "item": "Revision de sistema de aire",
+                "hallazgo": "Buen estado",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 15,
+                "item": "Revision de agua suave",
+                "hallazgo": "Reemplazo de tubería de agua suave",
+                "accionRecomendada": "Planificar",
+                "materiales": []
+            }
+        ],
+        "timestamp": "2026-03-26T12:51:55.571Z"
+    },
+    {
+        "id": 1774530079722,
+        "areaNombre": "Area de químicos y resección de extracciones",
+        "fecha": "2026-02-07",
+        "prioridad": "Media",
+        "titulo": "Inspección",
+        "estado": "Pendiente",
+        "items": [
+            {
+                "orden": 1,
+                "item": "Revisión de vibraciones en motores y bombas",
+                "hallazgo": "No completada",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 2,
+                "item": "Revisión del consumo de energía de los equipos",
+                "hallazgo": "No completada",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 3,
+                "item": "Revisión exhaustiva de válvulas y tuberías",
+                "hallazgo": "Completada",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 4,
+                "item": "Revisión del estado de los tanques",
+                "hallazgo": "Se encuentra fuga en nivel D-18",
+                "accionRecomendada": "Planificar la corrección de la fuga",
+                "materiales": []
+            },
+            {
+                "orden": 5,
+                "item": "Revisión de componentes eléctricos",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 6,
+                "item": "Revisión del cableado eléctrico",
+                "hallazgo": "Completada",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 7,
+                "item": "Revisión de luminarias en el área",
+                "hallazgo": "Tanques de Extracciones requiere cambio de luminaria",
+                "accionRecomendada": "",
+                "materiales": [
+                    {
+                        "descripcion": "Bombilla Led 40W",
+                        "cantidad": "7",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 8,
+                "item": "Revisión de circuitos de seguridad en el área de químicos",
+                "hallazgo": "Completado",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 9,
+                "item": "Revisión de diques de seguridad",
+                "hallazgo": "Las piscinas se encuentran perforadas hacia el exterior, los diques de seguridad no poseen válvulas",
+                "accionRecomendada": "Planificar",
+                "materiales": [
+                    {
+                        "descripcion": "valvula 2\" pase rapido A\/I",
+                        "cantidad": "3",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 10,
+                "item": "Revisión de válvulas de desagüe de diques de seguridad",
+                "hallazgo": "Completado",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 11,
+                "item": "Revisión de ventosas de la tanquería de almacenamiento de alcohol de bajo grado (extracciones)",
+                "hallazgo": "Completado. No posee ventosas, solo respiradero",
+                "accionRecomendada": "",
+                "materiales": []
+            }
+        ],
+        "timestamp": "2026-03-26T13:01:19.722Z"
+    },
+    {
+        "id": 1774532665059,
+        "areaNombre": "Bombas del área de despacho de producto terminado",
+        "fecha": "2026-02-26",
+        "prioridad": "Media",
+        "titulo": "Inspección a las Bombas del área de despacho de producto terminado",
+        "estado": "Pendiente",
+        "items": [
+            {
+                "orden": 1,
+                "item": "Revisión de vibración de los motores y bombas en las áreas de receptores y despacho de producto terminado (3 motores y bombas)",
+                "hallazgo": "No completada",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 2,
+                "item": "Revisión exhaustiva del cableado y componentes eléctricos",
+                "hallazgo": "Se debe mejorar la tubería deteriorada de alarma de nivel",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 3,
+                "item": "Revisión minuciosa de válvulas y tuberías",
+                "hallazgo": "Se detectó fuga en despacho de producto desnaturalizado, se requiere cambio de válvulas",
+                "accionRecomendada": "",
+                "materiales": [
+                    {
+                        "descripcion": "Válvula 1\/2",
+                        "cantidad": "2",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 4,
+                "item": "Revisión de los niveles de medición de la tanquería",
+                "hallazgo": "Completada",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 5,
+                "item": "Revisión del sistema de iluminación en el área",
+                "hallazgo": "Completada",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 6,
+                "item": "Revisión de los sistemas de aterramiento de la tanquería",
+                "hallazgo": "Completada",
+                "accionRecomendada": "",
+                "materiales": []
+            }
+        ],
+        "timestamp": "2026-03-26T13:44:25.059Z"
+    },
+    {
+        "id": 1774535040422,
+        "areaNombre": "Torres de Enfriamiento",
+        "fecha": "2026-03-26",
+        "prioridad": "Media",
+        "titulo": "Inspección a las Torres de Enfriamiento",
+        "estado": "Pendiente",
+        "items": [
+            {
+                "orden": 1,
+                "item": "Lavado de paneles",
+                "hallazgo": "Cumplida",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 2,
+                "item": "Vaciado de piscinas para extracción de lodos",
+                "hallazgo": "Cumplida",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 3,
+                "item": "Revisión de empaques",
+                "hallazgo": "Cumplida",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 4,
+                "item": "Chequeo de válvulas",
+                "hallazgo": "Se requiere reemplazar Válvulas por deterioro",
+                "accionRecomendada": "Planificar actividad cuando las válvulas se encuentren en stock",
+                "materiales": [
+                    {
+                        "descripcion": "Válvula de 6\"",
+                        "cantidad": "4",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Válvulas de 8\"",
+                        "cantidad": "3",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Válvula de 10\"",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 5,
+                "item": "Inspección de puntos de corrosión en la estructura",
+                "hallazgo": "Se requiere aplicar soldadura en piso de estructura del ventilador, cambiar codo en línea de descarga de la bomba \"D\" de fermentación y aplicar pintura",
+                "accionRecomendada": "Planificar",
+                "materiales": [
+                    {
+                        "descripcion": "Codo 8\"",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 6,
+                "item": "Revisión de aspersores",
+                "hallazgo": "En buen estado",
+                "accionRecomendada": "Limpiar periódicamente",
+                "materiales": []
+            },
+            {
+                "orden": 7,
+                "item": "Revisión de equipos medición de temperatura",
+                "hallazgo": "Se necesitan termómetros de 10 a 120°C para la medición de temperatura de las torres",
+                "accionRecomendada": "",
+                "materiales": [
+                    {
+                        "descripcion": "Termometro de 10 a 120 °C",
+                        "cantidad": "3",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 8,
+                "item": "Chequeo de líneas de alimentación de químicos",
+                "hallazgo": "Se requiere cambiar tubería por deterioro",
+                "accionRecomendada": "Planificar",
+                "materiales": [
+                    {
+                        "descripcion": "Tubería de 1\/2\"",
+                        "cantidad": "30",
+                        "unidad": "mts"
+                    },
+                    {
+                        "descripcion": "Válvulas de 1\/2\"",
+                        "cantidad": "3",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Codo 1\/2 SS",
+                        "cantidad": "12",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Tee 1\/2 SS",
+                        "cantidad": "3",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 9,
+                "item": "Chequeo de reductores (lubricación, vibraciones, conexiones de motores, motores, acoples, aspas)",
+                "hallazgo": "Se requiere reemplazo del motor del Ventilador #2, reparación del Piñón de Ataque, ventilador de Torre Auxiliar, Fabricación de Línea de niveles de aceite de la caja reductora",
+                "accionRecomendada": "",
+                "materiales": [
+                    {
+                        "descripcion": "Tubo de 1\" galva",
+                        "cantidad": "3",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Uniones de 1\" galva",
+                        "cantidad": "3",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Codo 1\" galva",
+                        "cantidad": "3",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 10,
+                "item": "Chequeo de succiones de bombas de empuje (check, válvulas, motores, acoples, vibraciones, consumos de voltaje).",
+                "hallazgo": "Se requieren Válvulas check entre brida para la succión de las bombas por fin de vida útil",
+                "accionRecomendada": "",
+                "materiales": [
+                    {
+                        "descripcion": "Válvulas Check 8\"",
+                        "cantidad": "4",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 11,
+                "item": "Revisión de cableado, tuberías y componentes eléctricos",
+                "hallazgo": "Reemplazo de contactor del Ventilador #3",
+                "accionRecomendada": "",
+                "materiales": [
+                    {
+                        "descripcion": "Contactor 65 amp (Marca Siemens)",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    }
+                ]
+            }
+        ],
+        "timestamp": "2026-03-26T14:24:00.423Z"
+    },
+    {
+        "id": 1774536512121,
+        "areaNombre": "Generador electrico 1500KVA",
+        "fecha": "2026-02-27",
+        "prioridad": "Media",
+        "titulo": "Inspección al Generador de 1500 KVA",
+        "estado": "Pendiente",
+        "items": [
+            {
+                "orden": 1,
+                "item": "Revisión de niveles de aceite",
+                "hallazgo": "Nivel de aceite completo",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 2,
+                "item": "Revisión de combustible y filtros",
+                "hallazgo": "Nivel de tanque de gasoil de 20.000 litros en 75% de nivel. Filtro separador de agua fue reemplazado el 29\/12\/2025",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 3,
+                "item": "Revisión de refrigerante y radiador",
+                "hallazgo": "Nivel refrigerante completo y se requiere limpieza externa del radiador",
+                "accionRecomendada": "Planificar limpieza",
+                "materiales": []
+            },
+            {
+                "orden": 4,
+                "item": "Revisión de radiador de enfriamiento de aire de los turbos",
+                "hallazgo": "Se revisó visualmente y no se observa fuga",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 5,
+                "item": "Revisión de horas de trabajo para el servicio de cambio de lubricantes",
+                "hallazgo": "Reparar Display, se encuentra dañado y no se logra acceder a la información de cuantas horas lleva desde su último cambio",
+                "accionRecomendada": "Reparar el Display a la brevedad posible para lograr acceder a la información de sus horas de uso y poder llevar un mejor control. Planificar cuando los materiales necesarios se encuentren en stock",
+                "materiales": [
+                    {
+                        "descripcion": "Hilo de cobre esmaltado de 0.50 mm",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Hilo de cobre esmaltado de 0.09 mm",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Estaño en pasta",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Mascara UV para soldadura",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "flux",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "cinta kapton",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "botones pulsador smd",
+                        "cantidad": "20",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 6,
+                "item": "Revisión de correas del ventilador de succión de aire",
+                "hallazgo": "Correa en buen estado",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 7,
+                "item": "Revisión de filtros de aire",
+                "hallazgo": "Se requiere reemplazo de filtros de aires",
+                "accionRecomendada": "Planificar actividad",
+                "materiales": [
+                    {
+                        "descripcion": "Filtro de aire",
+                        "cantidad": "2",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 8,
+                "item": "Revisión de hermeticidad de cabina externa",
+                "hallazgo": "En buenas condiciones",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 9,
+                "item": "Revisión de amperaje de baterías para arranque automático",
+                "hallazgo": "Batería en buen estado. Voltaje bueno",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 10,
+                "item": "Limpieza y lavado externo e interno del contenedor",
+                "hallazgo": "Se realizó limpieza con excepción del techo externo",
+                "accionRecomendada": "",
+                "materiales": []
+            }
+        ],
+        "timestamp": "2026-03-26T14:48:32.121Z"
+    },
+    {
+        "id": 1774537116165,
+        "areaNombre": "Bombas del Desaireador",
+        "fecha": "2026-03-26",
+        "prioridad": "Media",
+        "titulo": "Inspección de Bombas del Desaireador",
+        "estado": "Pendiente",
+        "items": [
+            {
+                "orden": 1,
+                "item": "Chequeo del sistema de alternado de bombas",
+                "hallazgo": "Se requiere reemplazo de Relé Alternador por deterioro",
+                "accionRecomendada": "",
+                "materiales": [
+                    {
+                        "descripcion": "Relé alternador 220V",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 2,
+                "item": "Revisión de válvulas y conexiones",
+                "hallazgo": "Se requiere reemplazo de Válvulas mariposas de 3\" en la Tubería de agua suave",
+                "accionRecomendada": "",
+                "materiales": [
+                    {
+                        "descripcion": "válvula mariposa 3\" HN",
+                        "cantidad": "5",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 3,
+                "item": "Revisión de tuberías",
+                "hallazgo": "Se requiere cambio en línea de descarga corrida",
+                "accionRecomendada": "",
+                "materiales": [
+                    {
+                        "descripcion": "Tubería 3\" HN 6 mts SCH 40",
+                        "cantidad": "4",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Tubería 2\" HN 6 mts SCH 40",
+                        "cantidad": "4",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Brida 3\" HN",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Válvula pase rápido 2\" HN",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Unión 2\" HN",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 4,
+                "item": "Revisión de acoples",
+                "hallazgo": "Operativos",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 5,
+                "item": "Revisión de puntos de lubricación",
+                "hallazgo": "Operativos",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 6,
+                "item": "Revisión de conexiones eléctricas",
+                "hallazgo": "Se requiere reemplazo de tubería Liquid Tight",
+                "accionRecomendada": "",
+                "materiales": [
+                    {
+                        "descripcion": "Tubería Liquid Tight de 3\/4\"",
+                        "cantidad": "",
+                        "unidad": ""
+                    }
+                ]
+            },
+            {
+                "orden": 7,
+                "item": "Revisión de la válvula de cierre automático de la válvula de llenado del tanque",
+                "hallazgo": "Realizar mantenimiento a la Válvula de llenado de control de nivel",
+                "accionRecomendada": "Planificar el mantenimiento",
+                "materiales": []
+            },
+            {
+                "orden": 8,
+                "item": "Revisión de bomba y motor en temas de vibración y consumo",
+                "hallazgo": "Se requiere cambio de eje o reemplazo de la bomba",
+                "accionRecomendada": "Planificar el cambio de eje",
+                "materiales": []
+            }
+        ],
+        "timestamp": "2026-03-26T14:58:36.165Z"
+    },
+    {
+        "id": 1774546353279,
+        "areaNombre": "Caldera",
+        "fecha": "2026-03-26",
+        "prioridad": "Media",
+        "titulo": "Inspección a la Caldera",
+        "estado": "Pendiente",
+        "items": [
+            {
+                "orden": 1,
+                "item": "Revisión exhaustiva de los equipos de medición de presión de agua",
+                "hallazgo": "Requiere reemplazo de manómetro de aire de 0 a 100 PSI. Se cambió el nivel superior de la caldera",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 2,
+                "item": "Inspección y ajuste de los acoples entre motor y bomba",
+                "hallazgo": "Operativa",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 3,
+                "item": "Revisión del estado y funcionamiento de las válvulas",
+                "hallazgo": "Se requieren cambio de válvulas deterioradas",
+                "accionRecomendada": "",
+                "materiales": [
+                    {
+                        "descripcion": "Válvula de purga 2\"",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Válvula de purga del Domo superior",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Válvula de 3\/4\"",
+                        "cantidad": "2",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Válvula de 1\/2\"",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Válvula de 1\" toda soldable",
+                        "cantidad": "2",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 4,
+                "item": "Verificación de componentes eléctricos: cableado, tubería, conexiones",
+                "hallazgo": "Ventilador de la caldera requiere reemplazo de contactor, lo demás normal, operativo",
+                "accionRecomendada": "",
+                "materiales": [
+                    {
+                        "descripcion": "contactor 75 amp marca siemens",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 5,
+                "item": "Análisis de vibración y consumo eléctrico de los equipos",
+                "hallazgo": "Operativo",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 6,
+                "item": "Corrección de fugas identificadas",
+                "hallazgo": "Había una fuga en el nivel superior y fue corregida",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 7,
+                "item": "Lubricación de bombas y motores",
+                "hallazgo": "Se lubrica periódicamente",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 8,
+                "item": "Revisión del sistema de enfriamiento de motores (verificación del estado de las aspas)",
+                "hallazgo": "Operativas",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 9,
+                "item": "Revisión de las conexiones de alimentación de químicos",
+                "hallazgo": "Se requiere cambio de tubería a SS",
+                "accionRecomendada": "",
+                "materiales": [
+                    {
+                        "descripcion": "Válvulas de 1\/2\" H\/N",
+                        "cantidad": "2",
+                        "unidad": ""
+                    },
+                    {
+                        "descripcion": "tee 1\" HN",
+                        "cantidad": "1",
+                        "unidad": ""
+                    },
+                    {
+                        "descripcion": "bushing 1\" a 3\/4\" H\/N",
+                        "cantidad": "1",
+                        "unidad": ""
+                    },
+                    {
+                        "descripcion": "uniones 3\/4\" H\/N",
+                        "cantidad": "2",
+                        "unidad": ""
+                    },
+                    {
+                        "descripcion": "codo 90° 3\/4\" H\/N",
+                        "cantidad": "5",
+                        "unidad": ""
+                    },
+                    {
+                        "descripcion": "tubo 6 mts 1\" H\/N",
+                        "cantidad": "2",
+                        "unidad": ""
+                    },
+                    {
+                        "descripcion": "válvula de compuerta 3\/4\" H\/N",
+                        "cantidad": "1",
+                        "unidad": ""
+                    },
+                    {
+                        "descripcion": "Válvula Check 3\/4\" SS",
+                        "cantidad": "1",
+                        "unidad": ""
+                    }
+                ]
+            }
+        ],
+        "timestamp": "2026-03-26T17:32:33.279Z"
+    },
+    {
+        "id": 1774553929590,
+        "areaNombre": "Planta de Suavizacion de Agua",
+        "fecha": "2026-02-04",
+        "prioridad": "Media",
+        "titulo": "Inspección a la Planta de Suavización de Agua",
+        "estado": "Pendiente",
+        "items": [
+            {
+                "orden": 1,
+                "item": "Revisión de motores y bombas: Inspección de vibración y lubricación",
+                "hallazgo": "Todo en orden, requiere pintura y limpieza",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 2,
+                "item": "Revisión del consumo de energía",
+                "hallazgo": "Cumplido",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 3,
+                "item": "Revisión de acoples",
+                "hallazgo": "Cumplido",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 4,
+                "item": "Revisión de válvulas y tuberías",
+                "hallazgo": "Se requiere realizar el mantenimiento del sistema de agua suave, lo que incluye el reemplazo de la válvula check de 3” en la Bomba A y de la manguera de vida del tanque. También es necesario cambiar las válvulas de drenaje de 2” en el filtro #1 y el suavizador #2, la válvula mariposa de 3” del suavizador #1 y la check de 1 ½”. Finalmente, se debe sustituir un tramo de 6 metros de tubería de 4” de hierro negro junto con su válvula mariposa en la descarga del tanque de salmuera, además de planificar el cambio o mantenimiento de empaques generales.",
+                "accionRecomendada": "Planificar las actividades necesarias una vez que se confirme la recepción de todos los repuestos",
+                "materiales": [
+                    {
+                        "descripcion": "Válvula check 3\"",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "manguera de nivel",
+                        "cantidad": "4",
+                        "unidad": "mts"
+                    },
+                    {
+                        "descripcion": "Válvula paso rápido 2\"",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Válvula mariposa 2\"",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Válvula mariposa 3\"",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Válvula check 1 y 1\/2\"",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Válvula mariposa 4\"",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Tuberia HN 6mts 4\"",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 5,
+                "item": "Corrección de fugas de agua en tanques (bocas de visita superiores e inferiores)",
+                "hallazgo": "Cumplido",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 6,
+                "item": "Revisión de la válvula neumática en el tanque pulmón (parte superior)",
+                "hallazgo": "Válvula de llenado en buen estado",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 7,
+                "item": "Revisión de manómetros (medidores de presión de tanques tipo filtros del sistema de suavización)",
+                "hallazgo": "se requiere reemplazo de manómetros de 0-100 PSI filtro #2",
+                "accionRecomendada": "",
+                "materiales": [
+                    {
+                        "descripcion": "manómetros de 0-100 PSI",
+                        "cantidad": "2",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 8,
+                "item": "Revisión del alumbrado del área",
+                "hallazgo": "Luminaria de Tanque de agua suave deteriorada",
+                "accionRecomendada": "",
+                "materiales": [
+                    {
+                        "descripcion": "Tubos Led 400W",
+                        "cantidad": "2",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 9,
+                "item": "Revisión de la estructura",
+                "hallazgo": "Reemplazo de base de filtros y suavizadores",
+                "accionRecomendada": "Planificar",
+                "materiales": []
+            }
+        ],
+        "timestamp": "2026-03-26T19:38:49.590Z"
+    },
+    {
+        "id": 1774619411525,
+        "areaNombre": "Area de Destileria",
+        "fecha": "2026-03-27",
+        "prioridad": "Media",
+        "titulo": "Inspección de la Destilería",
+        "estado": "Pendiente",
+        "items": [
+            {
+                "orden": 1,
+                "item": "Revisión exhaustiva de líneas de aire comprimido",
+                "hallazgo": "Se requiere desmantelar la tubería de aire comprimido de 2\" no operativa en la parte alta de los semilleros",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 2,
+                "item": "Revisión de purgadores de humedad",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 3,
+                "item": "Revisión de válvulas neumáticas",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 4,
+                "item": "Revisión de controladores de válvulas y comparación de apertura de las mismas",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 5,
+                "item": "Revisión de tuberías, visores y válvulas en las columnas",
+                "hallazgo": "Se requiere en planta baja: reemplazo de nivel de columna destrozadora (vidrio), reemplazos de válvulas de perfiles de extracción columna B, modificación de tubería de vinaza tanquilla, Desmantelar tubería fuera de servicio. Reemplazo de Tubería de 3\", 6# y 10\" de agua (caja de agua bajante) y de manqueras de nivel 3\/4 en el Tanque F-12 en el 3er piso. Reemplazo de Válvula de compuerta de la Columna B en la Destilería. Reemplazo de tubería de entrada al condensador E-2, 10 rompe vacío de 3\" para columnas en Planta baja de Condensadores. Desmantelar tubería de ácido de 1\/2\" y reemplazar válvula de 1 y 1\/2\" melaza diluida en Parte alta de semilleros.",
+                "accionRecomendada": "Planificar actividades",
+                "materiales": [
+                    {
+                        "descripcion": "Vidrio del nivel",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Tubería de 3” SCH-40 6,40mts",
+                        "cantidad": "5",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Tubería de 6” SCH-40 6,40mts",
+                        "cantidad": "5",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Tubería de 10” SCH-40",
+                        "cantidad": "30",
+                        "unidad": "mts"
+                    },
+                    {
+                        "descripcion": "Manguera de nivel 3\/4",
+                        "cantidad": "3",
+                        "unidad": "mts"
+                    },
+                    {
+                        "descripcion": "Tuberia 4\" H\/N SCH-40 6 mts",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Rompe vacío de 3”",
+                        "cantidad": "10",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Válvula de 1 y ½”",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Válvula mariposa de 4”",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 6,
+                "item": "Revisión de UPS de alimentación a equipos electrónicos",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 7,
+                "item": "Revisión de luminarias",
+                "hallazgo": "Se requiere la adecuación y cambio de Luminaria en la Planta baja, 3er piso, Destilería, Planta baja de condensadores, parte alta de semilleros, condensadores y caja de agua",
+                "accionRecomendada": "",
+                "materiales": [
+                    {
+                        "descripcion": "Luminarias led antiexplosivas 60 W",
+                        "cantidad": "29",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 8,
+                "item": "Revisión de instrumentos de medición de temperatura y presión en condensadores y columnas de destilación",
+                "hallazgo": "Calibración de termómetros en los condensadores. Reemplazo de medidor de flujo de agua y revisión de control de mosto en la Destilería. Reemplazo de termómetro parte baja de semillero 13-B y Mantenimiento a puesta tierra de Columna Q en el 3er piso.",
+                "accionRecomendada": "Planificar",
+                "materiales": [
+                    {
+                        "descripcion": "Medidor de flujo de agua 2\"",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 9,
+                "item": "Revisión de tuberías sanitarias",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 10,
+                "item": "Revisión de tuberías en líneas de enfriamiento",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 11,
+                "item": "Revisión de caja de agua",
+                "hallazgo": "Requiere limpieza y pintura, reemplazo de grating y base, reemplazo de Baranda y pasa manos, tapa ciega a condulent 3\/4",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 12,
+                "item": "Revisión de ventosas en la parte superior de las columnas",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 13,
+                "item": "Revisión de válvulas de alimentación de mosto a columna destrozadora",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 14,
+                "item": "Revisión de medidores de agua y alcohol",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 15,
+                "item": "Revisión de tuberías de vapor",
+                "hallazgo": "Se requiere colocación de volante en la válvula de 12\" Distribuidora de Vapor",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 16,
+                "item": "Revisión de tanque \"te prima\" y válvulas en manifor de recolección de extracciones",
+                "hallazgo": "Reemplazo de Manifold",
+                "accionRecomendada": "",
+                "materiales": [
+                    {
+                        "descripcion": "Válvulas de compuerta 2”",
+                        "cantidad": "4",
+                        "unidad": "pza"
+                    }
+                ]
+            }
+        ],
+        "timestamp": "2026-03-27T13:50:11.525Z"
+    },
+    {
+        "id": 1774876617824,
+        "areaNombre": "Reactores",
+        "fecha": "2026-02-12",
+        "prioridad": "Media",
+        "titulo": "Inspección a los Reactores",
+        "estado": "Pendiente",
+        "items": [
+            {
+                "orden": 1,
+                "item": "Revision de escalera de acceso",
+                "hallazgo": "Operativa y en buen estado. Falta pintura",
+                "accionRecomendada": "",
+                "materiales": [
+                    {
+                        "descripcion": "Pintura amarilla",
+                        "cantidad": "3",
+                        "unidad": "galones"
+                    }
+                ]
+            },
+            {
+                "orden": 2,
+                "item": "Pasamanos y guardas de seguridad",
+                "hallazgo": "Reaparación de guarda en borde del reactor",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 3,
+                "item": "Chequeo de motores de vinaza a tanquilla #1",
+                "hallazgo": "Motor operativo, falta guarda. Motor de la bomba de vinaza del reactor a tanquilla B requiere contactor de 25 AMP y térmico de 12 a 18 AMP (no posee, prende por un breaker). Motor de tanquilla a efluente requiere contactor de 25 AMP, térmico de 12 a 18 AMP (no posee, prende por breaker directo)",
+                "accionRecomendada": "",
+                "materiales": [
+                    {
+                        "descripcion": "contactor de 25 AMP",
+                        "cantidad": "2",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "térmico de 12 a 18 AMP",
+                        "cantidad": "2",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 4,
+                "item": "Chequeo de bomba de vinaza a tanquilla #1",
+                "hallazgo": "Bomba operativa, falta la guarda o protector coupling. Bomba de tanquilla a efluentes, una operativa, falta de otra bomba y motor de esa tanquilla 1 y 2",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 5,
+                "item": "Chequeo de rejillas y drenaje",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 6,
+                "item": "Recubrimiento de tuberia de gas a caldera",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            }
+        ],
+        "timestamp": "2026-03-30T13:16:57.824Z"
+    },
+    {
+        "id": 1774878729441,
+        "areaNombre": "Comedor",
+        "fecha": "2026-03-30",
+        "prioridad": "Media",
+        "titulo": "Inspección al Comedor",
+        "estado": "Pendiente",
+        "items": [
+            {
+                "orden": 1,
+                "item": "Limpieza de tanquilla atrapa grasa",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 2,
+                "item": "Limpieza de campana de succión de vapores",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 3,
+                "item": "Revisión de artefactos eléctricos",
+                "hallazgo": "Se requiere tapa ciega a cajetines eléctricos en el área, cambio de interruptores de luminaria de cuarto de nevera por deterioro, mejora de iluminación en oficina de comedor, mejorar iluminación en depósito de víveres, reemplazar tomacorrientes de comedor y conectar extractor de oficina",
+                "accionRecomendada": "",
+                "materiales": [
+                    {
+                        "descripcion": "Cable 12",
+                        "cantidad": "1",
+                        "unidad": "rollo"
+                    },
+                    {
+                        "descripcion": "Tomacorrientes 110V",
+                        "cantidad": "15",
+                        "unidad": "pza"
+                    },
+                    {
+                        "descripcion": "Encendido de cocina",
+                        "cantidad": "1",
+                        "unidad": "pza"
+                    }
+                ]
+            },
+            {
+                "orden": 4,
+                "item": "Revisión de congeladores y neveras de enfriamiento",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 5,
+                "item": "Revisión de luminarias",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 6,
+                "item": "Revisión general del área",
+                "hallazgo": "Se requiere reemplazo de 4 válvulas de 3\/4\" de los fregaderos, fabricación de dos puertas en oficina y depósito de víveres, Culminación de pisos de oficina de comedor, pintura de oficina de comedor",
+                "accionRecomendada": "",
+                "materiales": [
+                    {
+                        "descripcion": "Pintura Seda Blanco",
+                        "cantidad": "2",
+                        "unidad": "cuñetes"
+                    }
+                ]
+            },
+            {
+                "orden": 7,
+                "item": "Revisión de cocinas industriales",
+                "hallazgo": "Se requiere reparación de encendido de cocina, chequeo de nevera frenox (refrigeración, chequeo de sensores)",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 8,
+                "item": "Revisión de ventiladores de succión",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 9,
+                "item": "Revisión de los equipos de aire acondicionado",
+                "hallazgo": "Se requiere turbina para aire acondicionado de 24.000 BTU",
+                "accionRecomendada": "",
+                "materiales": []
+            }
+        ],
+        "timestamp": "2026-03-30T13:52:09.441Z"
+    },
+    {
+        "id": 1774880376880,
+        "areaNombre": "Sistema de cuba volante, alimentación de agua caliente y bombeo de vinaza",
+        "fecha": "2026-02-24",
+        "prioridad": "Media",
+        "titulo": "Inspección a Bomba Wuakesha",
+        "estado": "Pendiente",
+        "items": [
+            {
+                "orden": 1,
+                "item": "Chequeo de vibración y consumo de energía de motores y bombas",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 2,
+                "item": "Chequeo de acoples",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 3,
+                "item": "Chequeo de nivel de lubricación",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 4,
+                "item": "Chequeo de válvulas de paso rápido y check",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 5,
+                "item": "Chequeo de tubería",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 6,
+                "item": "Chequeo de componentes eléctricos de los circuitos asociados",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 7,
+                "item": "Chequeo de tanquería",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 8,
+                "item": "Chequeo de estructura",
+                "hallazgo": "Se requiere limpieza y pintura a la bomba y tubería",
+                "accionRecomendada": "",
+                "materiales": [
+                    {
+                        "descripcion": "Pintura amarilla",
+                        "cantidad": "3",
+                        "unidad": "galones"
+                    },
+                    {
+                        "descripcion": "Pintura verde",
+                        "cantidad": "3",
+                        "unidad": "galones"
+                    },
+                    {
+                        "descripcion": "Pintura azul",
+                        "cantidad": "3",
+                        "unidad": "galones"
+                    }
+                ]
+            },
+            {
+                "orden": 9,
+                "item": "Chequeo de manómetros de presión",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 10,
+                "item": "Chequeo de empaques de bomba",
+                "hallazgo": "Se requiere cambio de sello mecánico",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 11,
+                "item": "Chequeo de cableado y tubería",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 12,
+                "item": "Megado de motores",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 13,
+                "item": "Chequeo de sistemas de enfriamiento de empaques de las bombas",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 14,
+                "item": "Chequeo de intercambiadores de calor de la planta de recolección de agua caliente",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            },
+            {
+                "orden": 15,
+                "item": "Limpieza de la tanquilla recolectora de vinaza",
+                "hallazgo": "",
+                "accionRecomendada": "",
+                "materiales": []
+            }
+        ],
+        "timestamp": "2026-03-30T14:19:36.880Z"
+    }
+]

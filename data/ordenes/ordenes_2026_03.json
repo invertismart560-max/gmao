@@ -1,0 +1,963 @@
+{
+  "meta": {
+    "archivo_origen": "ordenes.dbf",
+    "fecha_procesamiento": "2026-03-30 12:29:17",
+    "total_registros": 2993,
+    "ordenes_filtradas": 87
+  },
+  "resumen": {
+    "total_ordenes": 87,
+    "pendientes": 33,
+    "completadas": 54,
+    "porcentaje_completado": 62.1
+  },
+  "distribucion": {
+    "por_estado": {
+      "COMPLETADA": 54,
+      "PENDIENTE": 33
+    },
+    "por_area": {
+      "96_Destilacion Columnas": 16,
+      "60_Servicios Industriales": 15,
+      "30_Fermentacion": 14,
+      "41_Dilucion": 4,
+      "78_Comedor": 4,
+      "07_Planta Trat Efluentes": 4,
+      "01_Administracion": 3,
+      "43_Area 43": 3,
+      "08_Area 08": 2,
+      "11_Area 11": 2
+    },
+    "por_departamento": {
+      "PR_PRODUCCIÓN": 69,
+      "ST_INFORMACION Y TECNOL": 4,
+      "CI_COMEDOR INDUSTRIAL": 4,
+      "AL_ALMACÉN": 3,
+      "SS_SERVICIO DE SEGURIDA": 3,
+      "GC_GESTION DE LA CALIDA": 2,
+      "GP_GERENCIA DE PLANTA": 1,
+      "TH_TALENTO HUMANO": 1
+    },
+    "por_prioridad": {
+      "NORMAL": 78,
+      "URGENTE": 9
+    }
+  },
+  "areas_criticas": [
+    {
+      "codigo": "96",
+      "area": "Destilacion Columnas",
+      "cantidad": 16
+    },
+    {
+      "codigo": "60",
+      "area": "Servicios Industriales",
+      "cantidad": 15
+    },
+    {
+      "codigo": "30",
+      "area": "Fermentacion",
+      "cantidad": 14
+    },
+    {
+      "codigo": "41",
+      "area": "Dilucion",
+      "cantidad": 4
+    },
+    {
+      "codigo": "78",
+      "area": "Comedor",
+      "cantidad": 4
+    }
+  ],
+  "ordenes_urgentes": [
+    {
+      "numot": "3080",
+      "fecha": "16/03/2026",
+      "area": "Area 12",
+      "departamento": "ALMACÉN",
+      "descripcion": "SE SOLICITA DE SU ACONSTUMBRADO APOYO REALIZAR MANTENIMIENTO Y PINTURA DE POTON ",
+      "prioridad": "URGENTE"
+    },
+    {
+      "numot": "3082",
+      "fecha": "16/03/2026",
+      "area": "Servicios Industriales",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CHEQUEAR  LA P-6005A  . PRESENTA FUGA DE AGUA POR LOS SELLO(  BOMBA  \"A\" DE ALIM",
+      "prioridad": "URGENTE"
+    }
+  ],
+  "detalle_ordenes": [
+    {
+      "numot": "3038",
+      "fecha": "04/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "08",
+      "area_nombre": "Area 08",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "REPARAR TANQUILLA   DE VINAZA",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3039",
+      "fecha": "04/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "06",
+      "area_nombre": "Laboratorio",
+      "departamento": "INFORMACION Y TECNOLOGIA",
+      "descripcion": "COLOCACION DE CABLE UTP DESDE SWICTH EN CONTROL DE CALIDAD HASTA ROUTER EN SERVICIO MEDICO",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3040",
+      "fecha": "04/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "01",
+      "area_nombre": "Administracion",
+      "departamento": "GERENCIA DE PLANTA",
+      "descripcion": "CAMBIO LUMINARIA EN EL BAÑO DE LOS CABALLEROS, ESTÁN QUEMADAS LAS EXISTENTES",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3041",
+      "fecha": "04/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR  FUGA  DE   ALCOHOL EN LA TUBERIA DE VAPORES  ALCOHOLICOS  DE  LA CALDERETA",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3042",
+      "fecha": "04/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "DESTAPAR  LOS REGISTROS  DE LA COILUMNA   DESTROZADORA DE MOSTO",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3043",
+      "fecha": "04/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "DESTAPAR BOCA DE VISITA DE LA CUBA F12-7",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3044",
+      "fecha": "04/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "30",
+      "area_nombre": "Fermentacion",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "VALVULA  DE INOCULO DE LA CUBA  F12-1  PRESENTA  FISURA",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3045",
+      "fecha": "04/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "41",
+      "area_nombre": "Dilucion",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CHEQUEAR LA P-1001A  DEL CUARTO  DE BOMBA  -  BOMBEO DEFICIENTE",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3046",
+      "fecha": "04/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "REALIZAR LIMPIEZA  DEL ROTAMETRO  DE LA COLUMNA DE RON",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3047",
+      "fecha": "04/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "01",
+      "area_nombre": "Administracion",
+      "departamento": "GESTION DE LA CALIDAD",
+      "descripcion": "REVISIÓN DEL AIRE ACONDICIONADO DE LA OFICINA DE GESTIÓN DE LA CALIDAD.",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3048",
+      "fecha": "04/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "60",
+      "area_nombre": "Servicios Industriales",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CHEQUEAR  LA VALVULA  DEL FLOTANTE  EN  EL COMPRESOR NASH",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3049",
+      "fecha": "04/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "11",
+      "area_nombre": "Area 11",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "REEM PLAZAR  MANGUERA DEL ACEITE  EN LA BOMBA  DEL TANQUE DE ACIDO",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3050",
+      "fecha": "04/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "60",
+      "area_nombre": "Servicios Industriales",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR  FUGA  EN LA PARTE INFERIOR  DEL SUAVIZADOR #2",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3051",
+      "fecha": "04/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "00",
+      "area_nombre": "Tanques Receptores",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA  DE ALCOHOL  EN LINEA  DEL MEDIDOR  FISCAL",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3052",
+      "fecha": "04/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "60",
+      "area_nombre": "Servicios Industriales",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA DEAGUA EN LA BOCA  DE VISITA  DEL FILTRO DE ARENA #1",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3053",
+      "fecha": "04/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CHEQUEAR VALVULA NEUMATICA DE ALIMENTACION DE VAPOR  A LA COLUMNA A",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3054",
+      "fecha": "05/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "78",
+      "area_nombre": "Comedor",
+      "departamento": "COMEDOR INDUSTRIAL",
+      "descripcion": "REPARACION DE LAMPARA LED EN EL AREA DE COCINA",
+      "prioridad": "URGENTE"
+    },
+    {
+      "numot": "3055",
+      "fecha": "05/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "60",
+      "area_nombre": "Servicios Industriales",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CHEQUEAR   SEPERTIN  ENFRIADOR  DEL TOMA MUESTRA  DE LA CALDERA .  SE PRESUME QUE ESTA PERFORADO  YA",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3056",
+      "fecha": "05/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "18",
+      "area_nombre": "Area 18",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": " CORREGIR FUGA EN EL NIVEL  DEL TANQUE  D19",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3057",
+      "fecha": "05/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "10",
+      "area_nombre": "Recepcion Materia Prima",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "REEMPLAZAR TECHO  DEL CUARTO DE BOMBA  DE  LA FOSA  10",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3058",
+      "fecha": "05/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "60",
+      "area_nombre": "Servicios Industriales",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR  FUGA  EN LA TUBERIA DE INYECCION DE QUIMICOS  AL  TANQUE DESAIRADOR",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3059",
+      "fecha": "05/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "60",
+      "area_nombre": "Servicios Industriales",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "REEMPLAZAR  EL  CONTROLADOR DE LA PRESION DE LA CALDERA",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3060",
+      "fecha": "05/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "78",
+      "area_nombre": "Comedor",
+      "departamento": "COMEDOR INDUSTRIAL",
+      "descripcion": "REPARACION DE FREGADERO DE COMEDOR FALTA LOS SIFONES",
+      "prioridad": "URGENTE"
+    },
+    {
+      "numot": "3061",
+      "fecha": "05/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "30",
+      "area_nombre": "Fermentacion",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA  . EN MANIFOLD .   DE ENTRADA  DE AIRE A LOS SEMILLEROS",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3062",
+      "fecha": "05/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "30",
+      "area_nombre": "Fermentacion",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA EN F12-6",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3063",
+      "fecha": "05/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "80",
+      "area_nombre": "Despacho",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA EN NIVEL DEL D10",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3064",
+      "fecha": "06/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "01",
+      "area_nombre": "Administracion",
+      "departamento": "TALENTO HUMANO",
+      "descripcion": "SE SOLICITA MANTENIMIENTO ( PINTURA) A LA OFICINA DE ADMINISTRACION",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3065",
+      "fecha": "10/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA EN BRIDA DE COLUMNA DE RON",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3066",
+      "fecha": "10/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "30",
+      "area_nombre": "Fermentacion",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA EN CUBA F12-9 POR LA TUBERIA DE DESAGUE",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3067",
+      "fecha": "10/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "REPARAR TUBERIA DE ELECTRICIDAD DE LA COLUMNA RECTIFICADORA",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3068",
+      "fecha": "10/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "REPARAR VALVULA DE LA COLUMNA  Q",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3069",
+      "fecha": "10/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "DESTAPAR  LINEA DE AIRE AL CONDENSADOR R",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3070",
+      "fecha": "10/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA DE VINAZA   EN LA P-4025B",
+      "prioridad": "URGENTE"
+    },
+    {
+      "numot": "3071",
+      "fecha": "10/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "60",
+      "area_nombre": "Servicios Industriales",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CHEQUEAR EL  CONTROL DE ENCENDIDO DE  LA  CALDERA - NO ENCIENDE EL PILOTO AL PRIMER INTENTO",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3072",
+      "fecha": "10/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "10",
+      "area_nombre": "Recepcion Materia Prima",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CHEQUEAR LA   P-1005,   PRESENTO BOMBEO DEFICIENTE  Y SE DISPARO 2 VECES",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3073",
+      "fecha": "10/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "60",
+      "area_nombre": "Servicios Industriales",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CHEQUEAR   EL  T-6103    PARA  AGREGAR LA  SAL  AL TANQUE SALMUERA",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3074",
+      "fecha": "10/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "30",
+      "area_nombre": "Fermentacion",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "REPARAR LAMINAS  DEL TECHO  DE LAS CUBAS  DE FERMENTACION",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3075",
+      "fecha": "16/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "27",
+      "area_nombre": "Area 27",
+      "departamento": "INFORMACION Y TECNOLOGIA",
+      "descripcion": "COLOCACIÓN DE FALTANTE DE TUBERIA DESDE CCM1 A PRODUCCIÓN Y PASAR EL CABLE UTP DESDE EL SWICTH EN CO",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3076",
+      "fecha": "16/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "27",
+      "area_nombre": "Area 27",
+      "departamento": "INFORMACION Y TECNOLOGIA",
+      "descripcion": "COLOCACIÓN DE TUBERIA PVC PARA LA DISTRIBUCIÓN DE CONEXIONES DE RED EN EL AREA DE PRODUCIÓN",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3077",
+      "fecha": "16/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "90",
+      "area_nombre": "Area 90",
+      "departamento": "INFORMACION Y TECNOLOGIA",
+      "descripcion": "COLOCACIÓN DE TUBERIA DESDE PRODUCCIÓN HASTA ALMACEN DE REPUESTOS Y PASAR CABLE UTP DESDE SWICTH EN ",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3078",
+      "fecha": "16/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "47",
+      "area_nombre": "Area 47",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CHEQUEAR LA P-6005A -   PRESENTA  BOMBEO  DEFICIENTE",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3079",
+      "fecha": "16/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "12",
+      "area_nombre": "Area 12",
+      "departamento": "ALMACÉN",
+      "descripcion": "REPARACION DE PORTON YA QUE SE ENCUENTRA DOBLADO",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3080",
+      "fecha": "16/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "12",
+      "area_nombre": "Area 12",
+      "departamento": "ALMACÉN",
+      "descripcion": "SE SOLICITA DE SU ACONSTUMBRADO APOYO REALIZAR MANTENIMIENTO Y PINTURA DE POTON DE ALMACEN DE DESECH",
+      "prioridad": "URGENTE"
+    },
+    {
+      "numot": "3081",
+      "fecha": "16/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "90",
+      "area_nombre": "Area 90",
+      "departamento": "ALMACÉN",
+      "descripcion": "REPARACION DE HORQUILLAS DEL MONTACARGA YA QUE ESTAN DOBLADAS Y  AL TRASLADAR LA CARGA ESTA EN DESNI",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3082",
+      "fecha": "16/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "60",
+      "area_nombre": "Servicios Industriales",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CHEQUEAR  LA P-6005A  . PRESENTA FUGA DE AGUA POR LOS SELLO(  BOMBA  \"A\" DE ALIMENTACION A LA CALDER",
+      "prioridad": "URGENTE"
+    },
+    {
+      "numot": "3083",
+      "fecha": "16/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "60",
+      "area_nombre": "Servicios Industriales",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": " CHEQUEAR LA VALVULA CHECK  DE LA P-6005A NO CIERRA  CUANDO SE COLOCA EN SERVICIO  LA P6005 B  ( BOM",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3084",
+      "fecha": "16/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "41",
+      "area_nombre": "Dilucion",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "REPARAR VALVULA  DE ALIMEMTACION   DE MELAZA  EN LA LINEA  DEL F-35 HACIA LA  P-6005A  ,  EL MANGO  ",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3085",
+      "fecha": "16/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "43",
+      "area_nombre": "Area 43",
+      "departamento": "SERVICIO DE SEGURIDAD Y S",
+      "descripcion": "SE REQUIERE LA VERIFICACION DE LA UNIDAD DEL  A/C DE LA OFICINA SSST, YA QUE LA MISMA AL PARECER PRE",
+      "prioridad": "URGENTE"
+    },
+    {
+      "numot": "3086",
+      "fecha": "16/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "80",
+      "area_nombre": "Despacho",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA EN EL NIVEL DEL TANQUE DE ALMACENAMIENTO DE ALCOHOL  D-13 EN LA UNION DE UNA ABRAZADER",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3087",
+      "fecha": "16/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "07",
+      "area_nombre": "Planta Trat Efluentes",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "REPARAR BOMBA \"B\" DE LA TANQUILLA DE VINAZA",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3088",
+      "fecha": "16/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "51",
+      "area_nombre": "Area 51",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "REPARAR FLOTANTE DE NIVEL DE AGUA DEL COMPRESOR NASH",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3089",
+      "fecha": "16/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "03",
+      "area_nombre": "Oficina Coordinador",
+      "departamento": "GESTION DE LA CALIDAD",
+      "descripcion": "PINTAR LA OFICINA DE GESTION DE LA CALIDAD PARA MEJORA DEL ESPACIO FISICO",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3090",
+      "fecha": "16/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "03",
+      "area_nombre": "Oficina Coordinador",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CHEQUEAR EL AIRE ACONDICIONADO  DE LA  OFICINA DEL COORDINADOR DE  PRODUCCION",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3091",
+      "fecha": "16/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "30",
+      "area_nombre": "Fermentacion",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA  EN LA PARTE INFERIOR   DEL SEMILLERO F13A",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3092",
+      "fecha": "16/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "08",
+      "area_nombre": "Area 08",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "REPARAR TUBERIA DE VINZA AUXILIAR A LA CANAL",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3093",
+      "fecha": "16/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "60",
+      "area_nombre": "Servicios Industriales",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "REPARAR VENTILADOR # 3 DE LA TORRE DE FERMENTACION",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3094",
+      "fecha": "16/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "41",
+      "area_nombre": "Dilucion",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA DE MELAZA DILUIDA DEL F9 A LAS CUBAS",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3095",
+      "fecha": "16/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "30",
+      "area_nombre": "Fermentacion",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "REPARAR BOMBA DE LA FOZA DE FERMENTACION",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3096",
+      "fecha": "16/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "78",
+      "area_nombre": "Comedor",
+      "departamento": "COMEDOR INDUSTRIAL",
+      "descripcion": "BOMBILLOS DEL AREA DE LA COCINA QUEMADOS",
+      "prioridad": "URGENTE"
+    },
+    {
+      "numot": "3097",
+      "fecha": "16/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR  FUGA   EN EL LADO   DE ALCOHOL   PARTE INTERNA DEL CONDENSADOR DE LA CALDERETA",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3098",
+      "fecha": "16/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "07",
+      "area_nombre": "Planta Trat Efluentes",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA EN BOMBA A DE FOSA DE VINAZA",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3099",
+      "fecha": "16/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "78",
+      "area_nombre": "Comedor",
+      "departamento": "COMEDOR INDUSTRIAL",
+      "descripcion": "NEVERA TIPO MOSTRADOR DAÑADA EN EL AREA DE COMEDOR",
+      "prioridad": "URGENTE"
+    },
+    {
+      "numot": "3100",
+      "fecha": "16/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "30",
+      "area_nombre": "Fermentacion",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": " REEMPLAZAR VALVULA (1 Y 1/2\")   EN LA LINEA PARA LA SEBA DE LA BOMBA  -  FOSA DE FERMENTACION",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3101",
+      "fecha": "16/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "43",
+      "area_nombre": "Area 43",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "REEMPLAZAR LAMPARA EN LA OFICINA   DEL COORDINADOR  DE PRODUCCION",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3102",
+      "fecha": "16/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "47",
+      "area_nombre": "Area 47",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR  FUGA DE QUIMICOS EN TUBERIA  DE DESTILACION",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3103",
+      "fecha": "20/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA EN LA TUBERIA  DE  DESCARGA  DE  VALVULA AUXILIAR  COLUMNA  DE RON",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3104",
+      "fecha": "20/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA  DE ALCOHOL EN LA  BRIDA    DE LA COLUMNA DE RON",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3105",
+      "fecha": "20/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "COREGIR FUGA DE ALCOHOL  EN LA TUBERIA  DE EXTRACCION DEL H2",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3106",
+      "fecha": "20/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "07",
+      "area_nombre": "Planta Trat Efluentes",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CHEQUEAR  BOMBA  A DE LA TANQUILLA DE EFLUENTES - PRESENTA BOMBEO DEFICIENTE",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3107",
+      "fecha": "20/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "07",
+      "area_nombre": "Planta Trat Efluentes",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA DE AGUA EN TUBERIA HACIA LOS REACTORES",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3108",
+      "fecha": "20/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "05",
+      "area_nombre": "Area 05",
+      "departamento": "SERVICIO DE SEGURIDAD Y S",
+      "descripcion": "SE REQUIERE LA REVISION Y REPARACION DEL LAVAMANO DEL SERVICIO MEDICO, EL MISMO PRESENTA DERRAME ALM",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3109",
+      "fecha": "24/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "30",
+      "area_nombre": "Fermentacion",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA EN LA PARTE  DEL  FONDO  DE LA CUBA  F12-3",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3110",
+      "fecha": "24/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "30",
+      "area_nombre": "Fermentacion",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA EN  LA TUBERIA DE DRENAJE DE LA CUBA F12-9",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3111",
+      "fecha": "24/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "30",
+      "area_nombre": "Fermentacion",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA DE MOSTO EN LA CUBA F-12-5. ( UN NIVEL DE LLENO 60%)",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3112",
+      "fecha": "24/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "60",
+      "area_nombre": "Servicios Industriales",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "DESTAPAR LINEA DE ACIDO SULFURICO  HACIA LA  TORRE  DE ENFRIAMIENTO",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3113",
+      "fecha": "24/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "11",
+      "area_nombre": "Area 11",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "REPARAR LOS SELLOS  DE LA  P-1202",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3114",
+      "fecha": "24/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "00",
+      "area_nombre": "Tanques Receptores",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "COLOCAR FLANCHE A LA LINEA DE ALIMENTACION DE ALCOHOL HACIA  TANQUE D9 ( MANIFOLD DE ENTRADA)",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3115",
+      "fecha": "24/03/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "43",
+      "area_nombre": "Area 43",
+      "departamento": "SERVICIO DE SEGURIDAD Y S",
+      "descripcion": "SE REQUIERE EL CAMBIO DEL HERRAJE DEL TANQUE DE POCETA  DE SEGURIDAD INDUSTRIAL YA QUE EL MECANISMO ",
+      "prioridad": "URGENTE"
+    },
+    {
+      "numot": "3116",
+      "fecha": "30/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "60",
+      "area_nombre": "Servicios Industriales",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "DESTAPAR LINEA DE ACIDO SULFURICO  EN LA TORRE DE ENFRIAMIENTO  DE DESTILACION",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3117",
+      "fecha": "30/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "REAPARAR LAMINA  DE ZIN DESPRENDIDA EN LA CALDERETA",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3118",
+      "fecha": "30/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "DESTAPAR CALDERETA",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3119",
+      "fecha": "30/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "30",
+      "area_nombre": "Fermentacion",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "COLOCAR PALANCA DE APERTURA Y CIERRE  DE LA VALVULA  DE VACIADO DE LA CUBA  F12-5",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3120",
+      "fecha": "30/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "30",
+      "area_nombre": "Fermentacion",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "COLOCAR PALANCA DE APERTURA  Y CIERRE DE LA VALVULA  DE VACIADO DE  LA CUBA F12-3",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3121",
+      "fecha": "30/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "30",
+      "area_nombre": "Fermentacion",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "COLOCAR PALANCA  DE APERTURA Y CIERRE DE LA VALVULA DE VACIADO DE LA CUBA F12-4",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3122",
+      "fecha": "30/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "60",
+      "area_nombre": "Servicios Industriales",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "ILUMINACION DEFICIENTE EN  EL  NIVEL  DEL DOMO CALDERA  LAMPARAS DAÑADAS",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3123",
+      "fecha": "30/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "60",
+      "area_nombre": "Servicios Industriales",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "REPARAR  UNO DE LOS SOPORTES VERTICALES  DE LA PLANTA  DE QUIMICOS",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3124",
+      "fecha": "30/03/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "41",
+      "area_nombre": "Dilucion",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA EN  LA TUBERIA DE SALIDA EN   BOMBA  DEL TANQUE  F-9",
+      "prioridad": "NORMAL"
+    }
+  ]
+}

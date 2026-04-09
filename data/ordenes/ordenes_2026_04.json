@@ -1,0 +1,401 @@
+{
+  "meta": {
+    "archivo_origen": "ordenes.dbf",
+    "fecha_procesamiento": "2026-04-08 07:50:32",
+    "total_registros": 3018,
+    "ordenes_filtradas": 25
+  },
+  "resumen": {
+    "total_ordenes": 25,
+    "pendientes": 25,
+    "completadas": 0,
+    "porcentaje_completado": 0.0
+  },
+  "distribucion": {
+    "por_estado": {
+      "PENDIENTE": 25
+    },
+    "por_area": {
+      "96_Destilacion Columnas": 7,
+      "01_Administracion": 5,
+      "30_Fermentacion": 4,
+      "78_Comedor": 3,
+      "47_Area 47": 3,
+      "06_Laboratorio": 1,
+      "07_Planta Trat Efluentes": 1,
+      "51_Area 51": 1
+    },
+    "por_departamento": {
+      "PR_PRODUCCIÓN": 16,
+      "MN_MANTENIMIENTO": 5,
+      "CI_COMEDOR INDUSTRIAL": 3,
+      "CC_CONTROL DE CALIDAD": 1
+    },
+    "por_prioridad": {
+      "URGENTE": 3,
+      "NORMAL": 9,
+      "CRITICA": 13
+    }
+  },
+  "areas_criticas": [
+    {
+      "codigo": "96",
+      "area": "Destilacion Columnas",
+      "cantidad": 7
+    },
+    {
+      "codigo": "01",
+      "area": "Administracion",
+      "cantidad": 5
+    },
+    {
+      "codigo": "30",
+      "area": "Fermentacion",
+      "cantidad": 4
+    },
+    {
+      "codigo": "78",
+      "area": "Comedor",
+      "cantidad": 3
+    },
+    {
+      "codigo": "47",
+      "area": "Area 47",
+      "cantidad": 3
+    }
+  ],
+  "ordenes_urgentes": [
+    {
+      "numot": "3125",
+      "fecha": "06/04/2026",
+      "area": "Comedor",
+      "departamento": "COMEDOR INDUSTRIAL",
+      "descripcion": "TANQUILLA EXTERNA DEL COMEDOR REVOSADA",
+      "prioridad": "URGENTE"
+    },
+    {
+      "numot": "3129",
+      "fecha": "07/04/2026",
+      "area": "Comedor",
+      "departamento": "COMEDOR INDUSTRIAL",
+      "descripcion": "CONGELADOR FRIGIDAIRE DAÑADO",
+      "prioridad": "URGENTE"
+    },
+    {
+      "numot": "3135",
+      "fecha": "07/04/2026",
+      "area": "Comedor",
+      "departamento": "COMEDOR INDUSTRIAL",
+      "descripcion": "VENTILADOR DE LA COCINA DAÑADO",
+      "prioridad": "URGENTE"
+    },
+    {
+      "numot": "3137",
+      "fecha": "07/04/2026",
+      "area": "Area 47",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "REEMPLAZAR EMPAQUES  DE LAS  VALVULAS  DEL  DOMO  INFERIOR DE LA CALDERA",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "3138",
+      "fecha": "07/04/2026",
+      "area": "Area 47",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA  EN EL NIVEL  DEL DOMO SUPERIOR DE LA CALDERA",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "3139",
+      "fecha": "08/04/2026",
+      "area": "Area 51",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CHEQUEAR LOS FLOTANTES  EN  EL  COMPRESOR NASH",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "3140",
+      "fecha": "08/04/2026",
+      "area": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA EN LA TUBERIA DE ENTRADA DE VAPOR  A LA COLUMNA  DESTROZADORA",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "3141",
+      "fecha": "08/04/2026",
+      "area": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "REALIZAR EL FLANCHADO  DE LOS CONDENSADORES  PARA LA LIMPIEZA  QUIMICA",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "3142",
+      "fecha": "08/04/2026",
+      "area": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA DE VAPORES ALCOHOLICOS  EN EL TOPE  DE LA COLUMNA  DESTROZADORA",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "3143",
+      "fecha": "08/04/2026",
+      "area": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA DE ALCOHOL   EN LA  BRIDA  DE LA COLUMNA  DE RON",
+      "prioridad": "CRITICA"
+    }
+  ],
+  "detalle_ordenes": [
+    {
+      "numot": "3125",
+      "fecha": "06/04/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "78",
+      "area_nombre": "Comedor",
+      "departamento": "COMEDOR INDUSTRIAL",
+      "descripcion": "TANQUILLA EXTERNA DEL COMEDOR REVOSADA",
+      "prioridad": "URGENTE"
+    },
+    {
+      "numot": "3126",
+      "fecha": "06/04/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "01",
+      "area_nombre": "Administracion",
+      "departamento": "MANTENIMIENTO",
+      "descripcion": "ACONDICIONAR OFICINA DE TALENTO HUMANO",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3127",
+      "fecha": "06/04/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA EN COLUMNA DE RON POR LA BRIDA",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3128",
+      "fecha": "06/04/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "47",
+      "area_nombre": "Area 47",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR VAVULA NEOMATICA DE ALIMENTACION DE AGUA A LA CALDERA",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3129",
+      "fecha": "07/04/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "78",
+      "area_nombre": "Comedor",
+      "departamento": "COMEDOR INDUSTRIAL",
+      "descripcion": "CONGELADOR FRIGIDAIRE DAÑADO",
+      "prioridad": "URGENTE"
+    },
+    {
+      "numot": "3130",
+      "fecha": "07/04/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "01",
+      "area_nombre": "Administracion",
+      "departamento": "MANTENIMIENTO",
+      "descripcion": "PINTAR OFICINA DE GERENCIA DE MANTENIMIENTO",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3131",
+      "fecha": "07/04/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "01",
+      "area_nombre": "Administracion",
+      "departamento": "MANTENIMIENTO",
+      "descripcion": "PINTAR PASILLOS DE EDIFICIO DE ADMINISTRACION.",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3132",
+      "fecha": "07/04/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "01",
+      "area_nombre": "Administracion",
+      "departamento": "MANTENIMIENTO",
+      "descripcion": "PINTAR MARCOS DE LAS VENTANAS DE OFICINA DE GERENCIA DE MANTENIMIENTO",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3133",
+      "fecha": "07/04/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "01",
+      "area_nombre": "Administracion",
+      "departamento": "MANTENIMIENTO",
+      "descripcion": "LIMPIEZA Y ACONDICIONAMIENTO DE BAÑO DE PRODUCCION",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3134",
+      "fecha": "07/04/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "06",
+      "area_nombre": "Laboratorio",
+      "departamento": "CONTROL DE CALIDAD",
+      "descripcion": "REPARAR ARGOLLA DE LA PUERTA DE LA CASETA DE LOS GASES DEL CROMATOGRAFO.",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3135",
+      "fecha": "07/04/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "78",
+      "area_nombre": "Comedor",
+      "departamento": "COMEDOR INDUSTRIAL",
+      "descripcion": "VENTILADOR DE LA COCINA DAÑADO",
+      "prioridad": "URGENTE"
+    },
+    {
+      "numot": "3136",
+      "fecha": "07/04/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "07",
+      "area_nombre": "Planta Trat Efluentes",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CHEQUEAR LAS   BOMBAS DOSIFICADORAS  DE LAS  PTR",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "3137",
+      "fecha": "07/04/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "47",
+      "area_nombre": "Area 47",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "REEMPLAZAR EMPAQUES  DE LAS  VALVULAS  DEL  DOMO  INFERIOR DE LA CALDERA",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "3138",
+      "fecha": "07/04/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "47",
+      "area_nombre": "Area 47",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA  EN EL NIVEL  DEL DOMO SUPERIOR DE LA CALDERA",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "3139",
+      "fecha": "08/04/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "51",
+      "area_nombre": "Area 51",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CHEQUEAR LOS FLOTANTES  EN  EL  COMPRESOR NASH",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "3140",
+      "fecha": "08/04/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA EN LA TUBERIA DE ENTRADA DE VAPOR  A LA COLUMNA  DESTROZADORA",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "3141",
+      "fecha": "08/04/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "REALIZAR EL FLANCHADO  DE LOS CONDENSADORES  PARA LA LIMPIEZA  QUIMICA",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "3142",
+      "fecha": "08/04/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA DE VAPORES ALCOHOLICOS  EN EL TOPE  DE LA COLUMNA  DESTROZADORA",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "3143",
+      "fecha": "08/04/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA DE ALCOHOL   EN LA  BRIDA  DE LA COLUMNA  DE RON",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "3144",
+      "fecha": "08/04/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "30",
+      "area_nombre": "Fermentacion",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CHEQUEAR INTERCAMBIADORES DE LA CUBAS DE FERMENTACION  PARA DETECTAR   ORIFICIOS   EN LAS PLACAS",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "3145",
+      "fecha": "08/04/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "REALIZAR  LA INSTALACION  DE AIRE  COMPRIMIDO  EN LA  TUBERIA  DE ENTRADA DE AGUA AL CONDENSADOR Z\"",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "3146",
+      "fecha": "08/04/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "30",
+      "area_nombre": "Fermentacion",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA DE MOSTO EN LA CUBA F12-2   PARTE SUPERIOR E INFERIOR",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "3147",
+      "fecha": "08/04/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "30",
+      "area_nombre": "Fermentacion",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA DE MOSTO EN LA PARTE  INFERIOR  Y SUPERIOR DE LA CUBA F12-1",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "3148",
+      "fecha": "08/04/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "30",
+      "area_nombre": "Fermentacion",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA DE MOSTO  EN TUBERIA DE DRENAJE  EN  LA CUBA F12-9",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "3149",
+      "fecha": "08/04/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "DESTAPAR BOCAS DE VISITA  DE LA COLUMNA  DESTROZADORA",
+      "prioridad": "CRITICA"
+    }
+  ]
+}

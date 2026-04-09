@@ -1,0 +1,471 @@
+{
+  "meta": {
+    "archivo_origen": "ordenes.dbf",
+    "fecha_procesamiento": "2026-03-13 22:31:41",
+    "total_registros": 2943,
+    "ordenes_filtradas": 38
+  },
+  "resumen": {
+    "total_ordenes": 38,
+    "pendientes": 3,
+    "completadas": 35,
+    "porcentaje_completado": 92.1
+  },
+  "distribucion": {
+    "por_estado": {
+      "COMPLETADA": 35,
+      "PENDIENTE": 3
+    },
+    "por_area": {
+      "96_Destilacion Columnas": 10,
+      "78_Comedor": 7,
+      "30_Fermentacion": 4,
+      "60_Servicios Industriales": 3,
+      "07_Planta Trat Efluentes": 2,
+      "00_Tanques Receptores": 2,
+      "52_Area 52": 2,
+      "80_Despacho": 2,
+      "27_Area 27": 1,
+      "41_Dilucion": 1
+    },
+    "por_departamento": {
+      "PR_PRODUCCIÓN": 29,
+      "CI_COMEDOR INDUSTRIAL": 7,
+      "MN_MANTENIMIENTO": 1,
+      "AD_ADMINISTRACION": 1
+    },
+    "por_prioridad": {
+      "NORMAL": 14,
+      "URGENTE": 7,
+      "CRITICA": 16,
+      "PROGRAMADA": 1
+    }
+  },
+  "areas_criticas": [
+    {
+      "codigo": "96",
+      "area": "Destilacion Columnas",
+      "cantidad": 10
+    },
+    {
+      "codigo": "78",
+      "area": "Comedor",
+      "cantidad": 7
+    },
+    {
+      "codigo": "30",
+      "area": "Fermentacion",
+      "cantidad": 4
+    },
+    {
+      "codigo": "60",
+      "area": "Servicios Industriales",
+      "cantidad": 3
+    },
+    {
+      "codigo": "07",
+      "area": "Planta Trat Efluentes",
+      "cantidad": 2
+    }
+  ],
+  "ordenes_urgentes": [
+    {
+      "numot": "2931",
+      "fecha": "09/01/2026",
+      "area": "Comedor",
+      "departamento": "COMEDOR INDUSTRIAL",
+      "descripcion": "REUBICACION DE NEVERA 4 PUERTAS DAÑADA DEL COMEDOR",
+      "prioridad": "URGENTE"
+    },
+    {
+      "numot": "2932",
+      "fecha": "09/01/2026",
+      "area": "Comedor",
+      "departamento": "COMEDOR INDUSTRIAL",
+      "descripcion": "REUBICACION DE COCINA INDUSTRIAL DEL COMEDOR",
+      "prioridad": "URGENTE"
+    }
+  ],
+  "detalle_ordenes": [
+    {
+      "numot": "2902",
+      "fecha": "06/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "78",
+      "area_nombre": "Comedor",
+      "departamento": "COMEDOR INDUSTRIAL",
+      "descripcion": "REPARACION DE SIFONES DE LOS FREGADEROS DE LA  COCINA DEL COMEDOR",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "2903",
+      "fecha": "06/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "60",
+      "area_nombre": "Servicios Industriales",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "REALIZAR REPARACION  DE ESCALERA  EN  LA TORRE DE ENFRIAMIENTO",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "2904",
+      "fecha": "06/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "60",
+      "area_nombre": "Servicios Industriales",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "REALIZAR REPARACION  DE LOS PASAMANOS  DE LA TORRE AUXILIAR",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "2905",
+      "fecha": "06/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "07",
+      "area_nombre": "Planta Trat Efluentes",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "REVISAR BOMBAS DE LA FOSA DE EFLUENTES ESTAN DEFICIENTES",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "2906",
+      "fecha": "06/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "27",
+      "area_nombre": "Area 27",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA EN ELNIVEL DEL RECEPTOR D15-C",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "2907",
+      "fecha": "06/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "41",
+      "area_nombre": "Dilucion",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA EN TUBERIA DE PURGA DEL DILUTOR D9",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "2908",
+      "fecha": "06/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "08",
+      "area_nombre": "Area 08",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA EN TUBERIA AUXILIAR DE VINAZA QUE VA A LA CANAL",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "2909",
+      "fecha": "06/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "78",
+      "area_nombre": "Comedor",
+      "departamento": "COMEDOR INDUSTRIAL",
+      "descripcion": "REPARACION DE SIFONES DE LOS FREGADEROS DE LA COCINA DEL COMEDOR",
+      "prioridad": "URGENTE"
+    },
+    {
+      "numot": "2910",
+      "fecha": "07/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "00",
+      "area_nombre": "Tanques Receptores",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "REEMPLAZAR  NIVEL DE VIDRIO  DEL TANQUE D11",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "2911",
+      "fecha": "07/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "00",
+      "area_nombre": "Tanques Receptores",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "REEMPLAZAR  EL NIVEL  DE VIDRIO  DEL D9",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "2912",
+      "fecha": "07/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "DESTAPAR LOS PLATOS  DE LA COLUMNA DESTROZADORA",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "2913",
+      "fecha": "07/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "52",
+      "area_nombre": "Area 52",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "DESTAPAR  BOCA DE VISITA  DE LA CUBA VOLANTE",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "2914",
+      "fecha": "07/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "80",
+      "area_nombre": "Despacho",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CAMBIAR NIVEL EN TANQUE D10 MANGUERA VENCIDA",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "2915",
+      "fecha": "07/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "07",
+      "area_nombre": "Planta Trat Efluentes",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA EN TUBERIA DE BOMBA DE A CHIQUE EN FOSA DE EFLUENTES",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "2916",
+      "fecha": "07/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "47",
+      "area_nombre": "Area 47",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA  DEL  NIVEL  DEL DOMO   SUPERIOR  DE LA CALDERA",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "2917",
+      "fecha": "07/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA  EN REVERVIDOR",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "2918",
+      "fecha": "07/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "FLANCHAR  LOS CONDENSADORES  PARA REALIZAR LIMPIEZA  QUIMICA",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "2919",
+      "fecha": "07/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA  EN  VALVULA (3/4) DE EXTRACION DEL Z \"",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "2920",
+      "fecha": "07/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "80",
+      "area_nombre": "Despacho",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "REEMPLAZAR  TRAMO DE MANGUERA  EN  NIVEL  DEL TANQUE D12",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "2921",
+      "fecha": "07/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "30",
+      "area_nombre": "Fermentacion",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": " CHEQUEAR EL INTERCAMBIADOR  DE LA CUBA  F12-4",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "2922",
+      "fecha": "07/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "52",
+      "area_nombre": "Area 52",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA EN LA PARTE SUPERIOR DE LA CUBA VOLANTE",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "2923",
+      "fecha": "07/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA EN TUBERIA DE ENTRADA DE VAPOR A LA COLUMNA  RECTIFICADORA",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "2924",
+      "fecha": "07/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "REALIZAR CHEQUEO  A VALVULA NEUMATICA DE LA COLUMNA  DESTROZADORA",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "2925",
+      "fecha": "07/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "REALIZAR CHEQUEO  A VALVULA NEUMATICA DE LA COLUMNA  EP",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "2926",
+      "fecha": "07/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "REALIZAR CHEQUEO A VALVULA  NEUMATICA  DE LA COLUMNA RECTIFICADORA",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "2927",
+      "fecha": "07/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "FLANCHAR LA COLUMNA  DE RON  PARA REALIZAR  LIMPIEZA  QUIMICA",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "2928",
+      "fecha": "07/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "30",
+      "area_nombre": "Fermentacion",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR  FUGA  EN TUBERIA   DE  ENTRADA DE MELAZA DILUIDA DEL  SEMILLERO F13B",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "2929",
+      "fecha": "07/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "30",
+      "area_nombre": "Fermentacion",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA EN TUBERIA DE ENTRADA DE MELAZA  DILUDA AL F14",
+      "prioridad": "NORMAL"
+    },
+    {
+      "numot": "2930",
+      "fecha": "07/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "30",
+      "area_nombre": "Fermentacion",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA  EN TUBERIA DE DRENAJE DEL TANQUE F-15",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "2931",
+      "fecha": "09/01/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "78",
+      "area_nombre": "Comedor",
+      "departamento": "COMEDOR INDUSTRIAL",
+      "descripcion": "REUBICACION DE NEVERA 4 PUERTAS DAÑADA DEL COMEDOR",
+      "prioridad": "URGENTE"
+    },
+    {
+      "numot": "2932",
+      "fecha": "09/01/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "78",
+      "area_nombre": "Comedor",
+      "departamento": "COMEDOR INDUSTRIAL",
+      "descripcion": "REUBICACION DE COCINA INDUSTRIAL DEL COMEDOR",
+      "prioridad": "URGENTE"
+    },
+    {
+      "numot": "2933",
+      "fecha": "09/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "78",
+      "area_nombre": "Comedor",
+      "departamento": "COMEDOR INDUSTRIAL",
+      "descripcion": "MANTENIMIENTO FILTRO DE AGUA DEL COMEDOR",
+      "prioridad": "URGENTE"
+    },
+    {
+      "numot": "2934",
+      "fecha": "09/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "60",
+      "area_nombre": "Servicios Industriales",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA EN LA  LINEA DE INYECCION DE QUIMICOS AL TANQUE DESAIRADOR",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "2935",
+      "fecha": "19/01/2026",
+      "estado": "PENDIENTE",
+      "area_codigo": "40",
+      "area_nombre": "Destilacion",
+      "departamento": "MANTENIMIENTO",
+      "descripcion": "CALIBRAR MANOMETRO PATRON CON EMPRESA EXTERNA CERTIFICADA O CON SENCAMER",
+      "prioridad": "PROGRAMADA"
+    },
+    {
+      "numot": "2936",
+      "fecha": "19/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "96",
+      "area_nombre": "Destilacion Columnas",
+      "departamento": "PRODUCCIÓN",
+      "descripcion": "CORREGIR FUGA EN LA TUBERIA  DE ALCOHOL  DE LA COLUMNA DE RON HACIA  LA  EP",
+      "prioridad": "CRITICA"
+    },
+    {
+      "numot": "2937",
+      "fecha": "19/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "78",
+      "area_nombre": "Comedor",
+      "departamento": "COMEDOR INDUSTRIAL",
+      "descripcion": "REPARACION DE SIFONES DE LOS FREGADEROS DE COCINA",
+      "prioridad": "URGENTE"
+    },
+    {
+      "numot": "2938",
+      "fecha": "19/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "78",
+      "area_nombre": "Comedor",
+      "departamento": "COMEDOR INDUSTRIAL",
+      "descripcion": "DESTAPAR CENTRO PISOS DEV LA COCINA",
+      "prioridad": "URGENTE"
+    },
+    {
+      "numot": "2939",
+      "fecha": "19/01/2026",
+      "estado": "COMPLETADA",
+      "area_codigo": "01",
+      "area_nombre": "Administracion",
+      "departamento": "ADMINISTRACION",
+      "descripcion": "REVISION DE AIRE ACONDICIONADO DE LA OFICINA DE ADMINISTRACION EL CUAL PRESENTE GOTEO DE AGUA DENTRO",
+      "prioridad": "URGENTE"
+    }
+  ]
+}

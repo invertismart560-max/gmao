@@ -1,0 +1,461 @@
+[
+    {
+        "id": 1774272920480,
+        "nombre": "Recuperación del Sistema de Tuberías de Vapor",
+        "fechaInicio": "2026-03-23",
+        "estado": "Pendiente",
+        "descripcion": "El sistema de vapor que alimenta las cubas de fermentación presenta un deterioro generalizado manifestado en corrosión, fugas activas y caídas de presión. Se propone una recuperación integral que incluye el reemplazo de líneas de distribución, válvulas y accesorios. Esta intervención está orientada a optimizar la eficiencia térmica, garantizar la estabilidad del proceso y generar una reducción significativa en el consumo energético.",
+        "materiales": [
+            {
+                "descripcion": "Codos 90° 4\" (SCH40)",
+                "cantidad": "20",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Codo 45°\t4” (SCH40)",
+                "cantidad": "8",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Válvula tipo Compuerta\t1 ½” 150 PSI (SCH40)",
+                "cantidad": "15",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Te 4” (SCH40)",
+                "cantidad": "10",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Brida tipo slip-On  4” 150 PSI",
+                "cantidad": "20",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Tubería 1 ½” (SCH40)",
+                "cantidad": "65 mts",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Tornillos 5\/8” * 3” HN",
+                "cantidad": "80",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Tuercas 5\/8” HN",
+                "cantidad": "80",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Empacadura con Malla 1\/8”",
+                "cantidad": "1",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            }
+        ],
+        "consumibles": [
+            {
+                "descripcion": "Electrodos 60\/10 1\/8”",
+                "cantidad": "100 kg",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Oxigeno",
+                "cantidad": "20 pza",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Acetileno",
+                "cantidad": "10 pza",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Disco para esmerilar",
+                "cantidad": "20 pza",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Pintura Alta temperatura",
+                "cantidad": "10 galones",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            }
+        ],
+        "timestamp": "2026-03-23T13:35:20.480Z"
+    },
+    {
+        "id": 1774274689067,
+        "nombre": "Reconstrucción de la Cuba Volante",
+        "fechaInicio": "2026-03-23",
+        "estado": "Pendiente",
+        "descripcion": "La Cuba Volante presenta un desgaste avanzado en su estructura metálica derivado de procesos de corrosión y fatiga térmica. Los trabajos de recuperación comprenden la sustitución de láminas, la aplicación de refuerzos estructurales y la ejecución de soldaduras especializadas. Asimismo, se contempla la rehabilitación integral de pasamanos, garantizando la hermeticidad, seguridad operativa y durabilidad del activo.",
+        "materiales": [
+            {
+                "descripcion": "Lámina 1\/4” calibre 6.35 mm",
+                "cantidad": "9 pza",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Vigas IPN 100 mm * 6.10 Metros",
+                "cantidad": "28 pza",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Lamina 3\/8” 120 * 240 calibre 8 mm",
+                "cantidad": "20 pza",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            }
+        ],
+        "consumibles": [
+            {
+                "descripcion": "Electrodos 60\/10 1\/8”",
+                "cantidad": "50 kg",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Oxigeno",
+                "cantidad": "20 pza",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Acetileno",
+                "cantidad": "10 pza",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Disco para esmerilar",
+                "cantidad": "20 pza",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Pintura Anticorrosiva",
+                "cantidad": "16 galones",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Tanitec",
+                "cantidad": "8 galones",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Pintura Epoxica Industrial",
+                "cantidad": "16 galones",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            }
+        ],
+        "timestamp": "2026-03-23T14:04:49.067Z"
+    },
+    {
+        "id": 1774275923492,
+        "nombre": "Reparaciones en el Área de Fermentación",
+        "fechaInicio": "2026-03-23",
+        "estado": "Pendiente",
+        "descripcion": "El proyecto se centrará en el área de Fermentación, contemplando el reemplazo integral de las líneas de agua de 4” y 8”. Actualmente, estas tuberías presentan un deterioro crítico por corrosión, fugas recurrentes y obstrucciones internas que comprometen la continuidad del proceso.\n\nEsta sustitución tiene como objetivo optimizar la eficiencia hidráulica, estabilizar la presión de suministro y eliminar pérdidas técnicas, asegurando un sistema de distribución confiable y eficiente.",
+        "materiales": [
+            {
+                "descripcion": "Tubería de agua 4” (SCH40)",
+                "cantidad": "125 mts",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Tubería de agua 8” (SCH40)",
+                "cantidad": "80 mts",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Codos 90° 4” (SCH40)",
+                "cantidad": "30 pza",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Codos 45° 4” (SCH40)",
+                "cantidad": "25 pza",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Bridas 4” tipo Slip On 150 PSI",
+                "cantidad": "20 pza",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Tornillos para bridas 5\/8” * 3”",
+                "cantidad": "120 pza",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Tuercas 5\/8\"",
+                "cantidad": "120 pza",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            }
+        ],
+        "consumibles": [
+            {
+                "descripcion": "Electrodos 60\/10 1\/8”",
+                "cantidad": "50 kg",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Oxigeno",
+                "cantidad": "20 bombonas",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Acetileno",
+                "cantidad": "10 bombonas",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Disco para esmerilar",
+                "cantidad": "20 pza",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Pintura Anticorrosiva",
+                "cantidad": "15 galones",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            }
+        ],
+        "timestamp": "2026-03-23T14:25:23.492Z"
+    },
+    {
+        "id": 1774377302736,
+        "nombre": "Requerimientos para reconstrucción de Condensadores Z´y L´",
+        "fechaInicio": "2026-03-24",
+        "estado": "Pendiente",
+        "descripcion": "\"Se ha diagnosticado un deterioro externo severo en la carcasa y soporte estructural de los condensadores de alcohol Z' y L'. Este daño compromete la integridad mecánica y la eficiencia térmica de las unidades, representando un riesgo crítico para la continuidad operativa y el rendimiento del proceso de destilación.\n\nAnte esta condición, se establece la necesidad imperativa de una reconstrucción integral de la envolvente externa de ambos equipos, cuya ejecución debe priorizarse durante la parada de planta Junio 2026 para mitigar riesgos de falla.\"",
+        "materiales": [
+            {
+                "descripcion": "Laminas 3\/16” Acero Inoxidable 120 * 240 cm",
+                "cantidad": "6 pza",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Lamina ½” HN 120 * 240 cm",
+                "cantidad": "2 pza",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Brida 1 ½",
+                "cantidad": "4 pza",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Brida 2”",
+                "cantidad": "4 pza",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Brida 3”",
+                "cantidad": "6 pza",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Brida 4”",
+                "cantidad": "5 pza",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Brida 6”",
+                "cantidad": "3 pza",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            }
+        ],
+        "consumibles": [
+            {
+                "descripcion": "Electrodos R91 309",
+                "cantidad": "40 kg",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Oxigeno",
+                "cantidad": "5 bombonas",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Acetileno",
+                "cantidad": "3 bombonas",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Disco para esmerilar 7”",
+                "cantidad": "5 pza",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Disco de corte 7” * 1\/8 * 7\/8",
+                "cantidad": "20 pza",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Disco de corte ultrafino 7”",
+                "cantidad": "20 pza",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            }
+        ],
+        "timestamp": "2026-03-24T18:35:02.736Z"
+    },
+    {
+        "id": 1774377755165,
+        "nombre": "Reparación del Sistema Contra Incendios",
+        "fechaInicio": "2026-03-24",
+        "estado": "Pendiente",
+        "descripcion": "El Departamento de Mantenimiento ejecuta la rehabilitación del sistema contra incendios con recursos propios para optimizar costos y tiempos de respuesta. Tras la exitosa puesta en marcha de la bomba Jockey, se presurizó la red detectando un deterioro generalizado que requiere el reemplazo de 120 metros lineales de tubería. Por su parte, el motor de combustión se encuentra en condiciones óptimas (50 psi de aceite) y bajo mantenimiento preventivo, mientras que el sistema automático está siendo optimizado técnicamente para restaurar el encendido por presión. Actualmente, se procede con la limpieza y desbloqueo del bombeo principal, afectado por acumulación de lodo y óxido, con el objetivo de lograr la operatividad total del sistema en el corto plazo.",
+        "materiales": [
+            {
+                "descripcion": "Tuberia de 8\"",
+                "cantidad": "12 mts",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Tuberia de 6\"",
+                "cantidad": "120 mts",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Codos de 90° 6\"",
+                "cantidad": "8 pza",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Valvula check 6\"",
+                "cantidad": "1 pza",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Codos de 45° 6\"",
+                "cantidad": "2 pza",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Reduccion de 8 a 6\"",
+                "cantidad": "1 pza",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            },
+            {
+                "descripcion": "Bridas de 8\"",
+                "cantidad": "2 pza",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            }
+        ],
+        "consumibles": [
+            {
+                "descripcion": "N\/A",
+                "cantidad": "N\/A",
+                "costoUnitario": 0,
+                "costoTotal": 0,
+                "estatus": "Pendiente"
+            }
+        ],
+        "timestamp": "2026-03-24T18:42:35.165Z"
+    }
+]
